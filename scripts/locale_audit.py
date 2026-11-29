@@ -44,6 +44,16 @@ ALLOWLIST = {
     'processing.adfgvx.variants.adfgx',
     'processing.adfgvx.variants.adfgvx',
     'learning.autokey.origin',
+    # "France, 1895" is the same in French.
+    'learning.bifid.era',
+    # Same word in French; matches glossary.*.name above.
+    'categories.substitution.shortName',
+    'categories.transposition.shortName',
+    # Latin term, kept as in the category names
+    # ("Chiffrements à tabula recta", "Шифри tabula recta").
+    'categories.tabula-recta.shortName',
+    # "Latin" is also the French word; the bracket is the board's key.
+    'processing.vic.alphabets.latin',
     # The author's name is a proper name, identical in every locale.
     'learning.review.author',
 }
@@ -124,14 +134,33 @@ def leaves(tree, prefix=''):
         yield prefix, tree
 
 
+PLURAL_SUFFIXES = ('_one', '_other')
+
+
+def resolve(tree, key):
+    node = tree
+    for part in key.split('.'):
+        if not isinstance(node, dict) or part not in node:
+            return None
+        node = node[part]
+    return node
+
+
+def present(tree, key):
+    node = resolve(tree, key)
+    if isinstance(node, str) and node.strip():
+        return True
+    # i18next plurals: t('x', { count }) reads x_one / x_other.
+    return all(
+        isinstance(resolve(tree, key + suffix), str)
+        and resolve(tree, key + suffix).strip()
+        for suffix in PLURAL_SUFFIXES
+    )
+
+
 def defined(locale_trees, key):
     for locale, tree in locale_trees.items():
-        node = tree
-        for part in key.split('.'):
-            if not isinstance(node, dict) or part not in node:
-                return False, locale
-            node = node[part]
-        if not isinstance(node, str) or not node.strip():
+        if not present(tree, key):
             return False, locale
     return True, None
 
