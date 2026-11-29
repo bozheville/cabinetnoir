@@ -2689,6 +2689,150 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/nihilist/practice"/>
   </url>
   <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/direct</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/direct</loc>
+    <lastmod>2026-11-01T12:18:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/direct</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/direct"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/direct"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/reverse</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/reverse</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/reverse</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/reverse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/reverse"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/cryptanalysis</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/cryptanalysis</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/cryptanalysis</loc>
+    <lastmod>2026-10-29T10:44:30+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/cryptanalysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/cryptanalysis"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/learn</loc>
+    <lastmod>2026-11-25T13:46:40+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/learn</loc>
+    <lastmod>2026-11-25T13:46:40+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/learn</loc>
+    <lastmod>2026-11-25T13:46:40+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/learn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/learn"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/history</loc>
+    <lastmod>2026-11-13T13:30:05+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/history</loc>
+    <lastmod>2026-11-13T13:30:05+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/history</loc>
+    <lastmod>2026-11-13T13:30:05+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/history"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/history"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/encoder/bifid/practice</loc>
+    <lastmod>2026-11-21T12:48:37+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/fr/encoder/bifid/practice</loc>
+    <lastmod>2026-11-21T12:48:37+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+  </url>
+  <url>
+    <loc>https://cabinetnoir.eu/ua/encoder/bifid/practice</loc>
+    <lastmod>2026-11-21T12:48:37+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/bifid/practice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabinetnoir.eu/encoder/bifid/practice"/>
+  </url>
+  <url>
     <loc>https://cabinetnoir.eu/encoder/adfgvx/direct</loc>
     <lastmod>2026-11-13T11:53:49+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/adfgvx/direct"/>
