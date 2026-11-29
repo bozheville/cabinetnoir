@@ -19,3 +19,21 @@ describe('vigenere-mixed-demo', () => {
     expect(fit!).toBeGreaterThan(ALPHABET_FIT_THRESHOLD);
   });
 });
+
+describe('bifid challenges', () => {
+  it('each decrypts with its own key and period', async () => {
+    const { bifidDecrypt, cleanBifidText } = await import('@encryptors/Bifid/bifid-crypt');
+    const cases: [string, string, number][] = [
+      ['bifid-demo', 'DELASTELLE', 10],
+      ['bifid-easy-1', 'PEMBERLEY', 6],
+      ['bifid-medium-1', 'WHALING', 8],
+      ['bifid-hard-1', 'ELSINORE', 7],
+    ];
+    for (const [id, key, period] of cases) {
+      const challenge = getChallenge(id)!;
+      expect(cleanBifidText(challenge.answer).length).toBeGreaterThanOrEqual(200);
+      expect(bifidDecrypt({ input: challenge.ciphertext, key, period }))
+        .toBe(cleanBifidText(challenge.answer));
+    }
+  });
+});

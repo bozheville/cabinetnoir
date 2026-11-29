@@ -1143,6 +1143,88 @@
         "title": "Calculs de clé — le programme papier-crayon",
         "summary": "Tableaux de {{a}} × {{b}} colonnes ; le groupe-clé est à {{insertAt}} groupe(s) de la fin ; {{pad}} lettre(s) de bourrage à la fin."
       }
+    },
+    "bifid": {
+      "title": "Chiffre bifide",
+      "short_title": "Bifide",
+      "directAction": "Chiffrer",
+      "reverseAction": "Déchiffrer",
+      "messageLabel": "Cryptogramme",
+      "modeLabel": "Chiffre",
+      "modes": {
+        "bifid": "Bifide (carré 5×5)",
+        "trifid": "Trifide (cube 3×3×3)"
+      },
+      "keyLabel": "Mot-clé",
+      "periodLabel": "Période",
+      "settings": {
+        "key_placeholder": "Mot-clé (facultatif)",
+        "periodWhole": "Message entier",
+        "periodValue": "Période {{count}}",
+        "layer": "Couche {{layer}}",
+        "squareHint": "Le carré à clé : I et J partagent une case. Chaque lettre devient sa ligne et sa colonne.",
+        "cubeHint": "Le cube à clé : 27 symboles, les 26 lettres et +. Chaque lettre devient sa couche, sa ligne et sa colonne."
+      },
+      "workings": {
+        "plain": "Texte clair",
+        "bifidRows": {
+          "0": "Ligne",
+          "1": "Colonne"
+        },
+        "trifidRows": {
+          "0": "Couche",
+          "1": "Ligne",
+          "2": "Colonne"
+        },
+        "regrouped": "Lu en ligne",
+        "cipher": "Texte chiffré",
+        "hint": "Le premier bloc. On écrit les nombres sous chaque lettre, on les lit ligne par ligne, puis on recoupe la suite en groupes.",
+        "tooLong": "Le premier bloc dépasse {{count}} lettres : il n’est pas dessiné ici. Choisissez une période plus courte pour voir le détail."
+      },
+      "cracker": {
+        "hints": {
+          "toggles": {
+            "periodRanking": "Classer les périodes"
+          }
+        },
+        "tooltips": {
+          "toggle": {
+            "periodRanking": "Trier les cartes de période selon l’allure anglaise des paires de lettres, avec une barre pour chacune."
+          },
+          "periodCards": "Chaque carte est une longueur de bloc. La barre montre à quel point les paires de lettres qu’elle relie ressemblent à des paires anglaises.",
+          "startKeyword": "Un mot qui, selon vous, ouvre le carré. Laissez vide pour partir d’un carré aléatoire.",
+          "search": "Lance une longue recherche aléatoire depuis le carré actuel, environ un quart de seconde. Cliquez encore si l’aperçu n’est pas lisible.",
+          "improve": "Essaie les 300 échanges de deux cases et garde le meilleur."
+        },
+        "wizard": {
+          "steps": {
+            "period": "Période",
+            "square": "Carré",
+            "done": "Terminé"
+          },
+          "shortText": "Sous 200 lettres, la recherche du carré s’arrête souvent sur un mauvais carré. Collez un texte plus long si possible.",
+          "period": {
+            "hint": "Le bifide travaille par blocs. Choisissez la longueur du bloc : la bonne relie les lettres comme les paires de lettres de l’anglais.",
+            "tooShort": "Trop peu de lettres pour tester les longueurs de bloc. Collez un cryptogramme plus long."
+          },
+          "square": {
+            "hint": "Longueur de bloc : {{period}}. Il reste à trouver le carré. Partez d’un mot-clé ou d’un carré aléatoire, puis cherchez jusqu’à ce que l’aperçu soit lisible.",
+            "keywordPlaceholder": "Mot-clé, si vous en devinez un",
+            "startKeyword": "Partir de ce mot-clé",
+            "startRandom": "Partir d’un carré aléatoire",
+            "search": "Chercher un meilleur carré",
+            "improve": "Améliorer d’un pas",
+            "searching": "Recherche…",
+            "score": "Ressemblance avec l’anglais : {{score}}/100",
+            "noImprovement": "Aucun échange simple n’aide plus. Relancez la recherche ou échangez deux cases à la main.",
+            "swapHint": "Cliquez sur deux cases pour les échanger. Vous pouvez toujours revenir en arrière."
+          },
+          "done": {
+            "keyLabel": "Carré retrouvé, ligne par ligne ({{period}}) :",
+            "keyword": "Le carré semble construit sur un mot-clé. Mot-clé : {{keyword}}"
+          }
+        }
+      }
     }
   },
   "message": "Message",
@@ -1264,7 +1346,9 @@
         "cluster": "Groupe",
         "keystream": "Flux de clé",
         "worksheetLine": "Ligne",
-        "worksheetValue": "Valeur"
+        "worksheetValue": "Valeur",
+        "rowColumn": "Ligne et colonne",
+        "rereadPair": "Paire lue en ligne"
       }
     },
     "tryInTool": "Essayer dans l'outil",
@@ -1448,6 +1532,15 @@
         "1953-nickel": "À Brooklyn, un livreur de journaux laisse tomber une pièce creuse. Dedans, un microfilm couvert de groupes de cinq chiffres. Le FBI ne parvient pas à le lire.",
         "1957-defection": "Reino Häyhänen passe à l'Ouest à Paris et livre ses clés. Le FBI lit le message du nickel et arrête son chef, Rudolf Abel.",
         "1961-kahn": "David Kahn décrit tout le système dans « Number One From Moscow » et le juge le meilleur chiffre mnémonique jamais rendu public."
+      },
+      "bifid": {
+        "1859-chase": "Pliny Earle Chase, savant américain, publie un chiffre qui découpe les lettres en chiffres. Delastelle le lira plus tard.",
+        "1893-pamphlet": "Delastelle publie à Paris une brochure intitulée Cryptographie nouvelle.",
+        "1895-revue": "La Revue du Génie civil publie le nouveau chiffre de Delastelle sous le titre « cryptographie nouvelle ». C’est le bifide.",
+        "1901-manuscript": "Retraité du port de Saint-Malo, Delastelle achève en mai un traité de 160 pages.",
+        "1902-traite": "Delastelle meurt en avril. Trois mois plus tard, Gauthier-Villars publie son Traité élémentaire de cryptographie, avec le trifide et le chiffre à quatre carrés.",
+        "1967-kahn": "Dans The Codebreakers, David Kahn qualifie le bifide de « système d’une importance considérable en cryptologie ».",
+        "today-aca": "L’American Cryptogram Association propose toujours des énigmes en bifide et en trifide, de 125 à 150 lettres en général."
       }
     },
     "challenge": {
@@ -1857,6 +1950,26 @@
         "hint2": "La date est le 22 juin 1941 ; le numéro personnel est 8.",
         "hint3": "Le groupe-clé est 39614.",
         "hint4": "Le message a été coupé en deux : activez l’option et coupez à 20."
+      },
+      "bifid-demo": {
+        "title": "Le commis de Saint-Malo",
+        "hint1": "Choisissez la période classée en tête, puis cherchez jusqu’à ce que l’aperçu soit lisible."
+      },
+      "bifid-easy-1": {
+        "title": "Une vérité universellement reconnue",
+        "hint1": "La période est 6.",
+        "hint2": "Le mot-clé du carré est le nom d’un grand domaine du roman : PEMBERLEY."
+      },
+      "bifid-medium-1": {
+        "title": "Appelez-moi Ismaël",
+        "hint1": "La période est paire. Fiez-vous au classement des périodes.",
+        "hint2": "Si l’aperçu est à moitié lisible, relancez la recherche depuis ce carré."
+      },
+      "bifid-hard-1": {
+        "title": "Le prince de Danemark",
+        "hint1": "La période est impaire, son signal est donc plus faible. Regardez les trois premières cartes.",
+        "hint2": "La période est 7.",
+        "hint3": "Le mot-clé du carré est un château : ELSINORE."
       }
     },
     "tooltips": {
@@ -1944,6 +2057,11 @@
         "bisect": "Étape facultative : couper le message à une position convenue et inverser les deux moitiés avant de chiffrer.",
         "cutIndex": "Où couper. Votre correspondant a besoin de ce nombre lui aussi.",
         "workings": "Montrer tout le calcul de la clé : les lignes A à S, l’échiquier et la largeur des tableaux."
+      },
+      "bifid": {
+        "mode": "Le bifide utilise un carré 5×5 et deux nombres par lettre. Le trifide utilise un cube 3×3×3 et trois.",
+        "key": "Le mot-clé remplit les premières cases, puis le reste de l’alphabet suit. Vide, il donne le carré ordinaire.",
+        "period": "Le nombre de lettres par bloc. Les deux correspondants doivent utiliser la même période."
       }
     },
     "caesar": {
@@ -2047,6 +2165,15 @@
       "origin": "Renseignement soviétique (KGB) ; utilisé par Reino Häyhänen, nom de code « VICTOR », dans l'affaire du nickel creux",
       "furtherReading": {
         "kahn": "David Kahn, « Number One From Moscow » (CIA, Studies in Intelligence)"
+      }
+    },
+    "bifid": {
+      "description": "Chiffrez et déchiffrez avec le bifide et le trifide de Delastelle, suivez chaque étape d’un bloc et cassez le bifide avec un assistant guidé.",
+      "era": "France, 1895",
+      "origin": "Félix Delastelle, cryptographe amateur à Saint-Malo",
+      "furtherReading": {
+        "trifid": "Wikipédia : le chiffre trifide (en anglais)",
+        "practical": "Practical Cryptography : cryptanalyse du chiffre bifide (en anglais)"
       }
     }
   },
@@ -2230,6 +2357,14 @@
     "product-cipher": {
       "name": "Chiffre produit",
       "definition": "Un chiffre qui empile des étapes de substitution et de transposition. Casser une couche laisse encore les autres."
+    },
+    "block": {
+      "name": "Bloc",
+      "definition": "Un morceau de longueur fixe du message, chiffré à part. Dans le bifide, la longueur du bloc s’appelle la période."
+    },
+    "trifid": {
+      "name": "Chiffre trifide",
+      "definition": "Le bifide en trois dimensions de Delastelle : un cube 3×3×3 de 27 symboles donne à chaque lettre trois coordonnées au lieu de deux."
     }
   },
   "home": {
@@ -2259,15 +2394,16 @@
       "builtTitle": "Ce qui est construit",
       "nextTitle": "Ce qui arrive",
       "built": {
-        "ciphers": "Seize pages de chiffres avec onglets d'apprentissage guidés — outil, apprendre, histoire, pratique",
-        "cryptanalysis": "Assistants de cryptanalyse guidée pour Vigenère, Beaufort, Autokey, ADFGVX, Affine, Playfair, Alberti, Keyword, Columnar et Rail fence",
+        "ciphers": "Vingt-deux pages de chiffres avec onglets d'apprentissage guidés — outil, apprendre, histoire, pratique",
+        "cryptanalysis": "Assistants de cryptanalyse guidée pour Vigenère, Beaufort, Autokey, ADFGVX, Affine, Playfair, Alberti, Keyword, Columnar, Rail fence, Polybe, Nihiliste et bifide",
         "challenges": "Défis pratiques avec indices adaptés à la difficulté — en trois langues",
         "saknussemm": "L’œuf de Pâques Arne Saknussemm — le parchemin runique du « Voyage au centre de la Terre »",
-        "vic": "Le chiffre VIC — le chiffre manuel infrangible de la guerre froide, avec sa fiche de clé papier-crayon complète"
+        "vic": "Le chiffre VIC — le chiffre manuel infrangible de la guerre froide, avec sa fiche de clé papier-crayon complète",
+        "bifid": "Le chiffre bifide et sa variante trifide, avec un assistant qui retrouve la période et le carré"
       },
       "next": {
         "substitution": "Le chiffre par substitution homophonique — des nombres à la place des lettres fréquentes",
-        "nihilist": "Le chiffre Nihiliste — des nombres combinés à un mot-clé"
+        "hill": "Le chiffre de Hill : des blocs de lettres multipliés par une matrice clé"
       }
     },
     "identify": {
@@ -2324,7 +2460,8 @@
       "polybius": "Carré de Polybe",
       "beaufort": "Beaufort",
       "autokey": "Autokey",
-      "vic": "VIC"
+      "vic": "VIC",
+      "bifid": "Bifide"
     },
     "reasons": {
       "transpositionShape": "Les fréquences des lettres correspondent exactement à l'anglais (indice de coïncidence {{ic}}) — les lettres ont été déplacées, pas remplacées.",
@@ -2359,7 +2496,9 @@
       "beaufortSlices": "Les tranches périodiques s'ajustent aux décalages inverses (Beaufort), pas aux directs",
       "autokeyAperiodic": "Aucune période, mais des suites de lettres ressemblent à l'anglais simple (autokey ou clé courante)",
       "vicGroups": "Des chiffres en groupes de cinq — la présentation radio-espion classique d’un chiffre manuel comme VIC.",
-      "vicNotSums": "Les groupes de chiffres ne se lisent pas comme une suite de sommes nihilistes — des groupes uniformes, pas des additions."
+      "vicNotSums": "Les groupes de chiffres ne se lisent pas comme une suite de sommes nihilistes — des groupes uniformes, pas des additions.",
+      "bifidPeriod": "Les lettres distantes de {{period}} forment des paires comme celles de l’anglais : la structure en blocs du bifide.",
+      "bifidHasJ": "La lettre J apparaît. Le bifide confond J et I, ce ne peut donc pas être du bifide."
     },
     "metrics": {
       "letters": {
@@ -2584,7 +2723,7 @@
       "name": "Chiffrements produits",
       "shortName": "Produit",
       "oneLiner": "Substitution et transposition combinées.",
-      "description": "Les chiffres produits combinent substitution et transposition : ADFGVX, Nihiliste et VIC. Les chiffres de campagne de 14-18, le chiffre manuel de la guerre froide — et comment deux d’entre eux sont tombés."
+      "description": "Les chiffres produits combinent substitution et transposition : Nihiliste, bifide, ADFGVX et VIC. Des chiffres manuels, de la Russie des années 1880 à la guerre froide, et comment on les a cassés."
     },
     "codes-and-encodings": {
       "name": "Codes et encodages",
@@ -2600,14 +2739,6 @@
       "homophonic": {
         "name": "Substitution homophonique",
         "oneLiner": "Plusieurs symboles par lettre fréquente."
-      },
-      "bifid": {
-        "name": "Chiffre bifide",
-        "oneLiner": "Coordonnées séparées puis réappariées."
-      },
-      "straddlingCheckerboard": {
-        "name": "Damier à cheval (VIC)",
-        "oneLiner": "Lettres en un ou deux chiffres (VIC)."
       },
       "baconian": {
         "name": "Chiffre de Bacon",

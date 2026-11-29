@@ -220,6 +220,7 @@ const LOOKS = {
   saknussemm: { tone: 'navy', ornament: 'lozenge', frame: 'fan' },
   product: { tone: 'slate', ornament: 'arcs', frame: 'rivet' },
   nihilist: { tone: 'slate', ornament: 'ziggurat', frame: 'fan' },
+  bifid: { tone: 'slate', ornament: 'herringbone', frame: 'notched' },
   adfgvx: { tone: 'slate', ornament: 'fluting', frame: 'keystone' },
   vic: { tone: 'slate', ornament: 'stepTiles', frame: 'double' },
   'codes-and-encodings': { tone: 'olive', ornament: 'stepTiles', frame: 'notched' },

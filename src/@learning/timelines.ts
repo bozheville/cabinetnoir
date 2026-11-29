@@ -298,6 +298,43 @@ export const TIMELINES: Record<string, TimelineEvent[]> = {
       sourceUrl: 'https://en.wikipedia.org/wiki/VIC_cipher',
     },
   ],
+  bifid: [
+    {
+      year: '1859',
+      textKey: 'learning.timeline.bifid.1859-chase',
+      sourceUrl: 'https://en.wikipedia.org/wiki/F%C3%A9lix_Delastelle',
+    },
+    {
+      year: '1893',
+      textKey: 'learning.timeline.bifid.1893-pamphlet',
+      sourceUrl: 'https://archive.org/details/BR43743',
+    },
+    {
+      year: '1895',
+      textKey: 'learning.timeline.bifid.1895-revue',
+      sourceUrl: 'https://en.wikipedia.org/wiki/F%C3%A9lix_Delastelle',
+    },
+    {
+      year: '1901',
+      textKey: 'learning.timeline.bifid.1901-manuscript',
+      sourceUrl: 'https://en.wikipedia.org/wiki/F%C3%A9lix_Delastelle',
+    },
+    {
+      year: '1902',
+      textKey: 'learning.timeline.bifid.1902-traite',
+      sourceUrl: 'https://archive.org/details/8VSUP3207b',
+    },
+    {
+      year: '1967',
+      textKey: 'learning.timeline.bifid.1967-kahn',
+      sourceUrl: 'https://en.wikipedia.org/wiki/The_Codebreakers',
+    },
+    {
+      year: 'Today',
+      textKey: 'learning.timeline.bifid.today-aca',
+      sourceUrl: 'https://www.cryptogram.org/resource-area/cipher-types/',
+    },
+  ],
   vic: [
     {
       year: '1941–43',

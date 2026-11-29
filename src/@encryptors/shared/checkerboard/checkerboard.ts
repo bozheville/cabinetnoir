@@ -1,5 +1,6 @@
 // Shared straddling checkerboard: the substitution heart of the VIC
-// cipher (and later the standalone straddling-checkerboard cipher).
+// cipher. There is no standalone checkerboard cipher on purpose: on its
+// own it is a plain one-alphabet substitution into digits.
 //
 // The board: 10 columns labelled by a mixed digit sequence (VIC's Line
 // S), a top row of frequent letters with a few blank cells, and one

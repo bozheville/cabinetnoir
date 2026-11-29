@@ -38,6 +38,13 @@ import {
   noCarryAdd,
 } from '@encryptors/Nihilist/nihilist-crypt';
 import {
+  bifidEncrypt,
+  bifidSquare,
+  blockRows,
+  blocksOf,
+  cleanBifidText,
+} from '@encryptors/Bifid/bifid-crypt';
+import {
   deriveVicKeys,
   vicKeyHandoff,
 } from '@encryptors/Vic/vic-crypt';
@@ -686,6 +693,51 @@ const buildNihilistExample = (
   };
 };
 
+// Bifid: one row per letter. Within each block the letter's own
+// coordinates sit next to the pair re-read from the block's row-then-
+// column stream at the same position, and the cipher letter that pair
+// names. The key carries "KEYWORD/period" for the tool.
+const buildBifidExample = (
+  id: string,
+  input: string,
+  key: string,
+  period: number,
+): WorkedExample => {
+  const square = bifidSquare(key);
+  const letters = cleanBifidText(input);
+  const cipher = bifidEncrypt({ input: letters, key, period });
+  const rows: string[][] = [];
+  let offset = 0;
+  for (const block of blocksOf(letters, period)) {
+    const coords = blockRows(block, square, 'bifid');
+    const stream = coords.flat();
+    block.split('').forEach((letter, index) => {
+      rows.push([
+        letter,
+        `${coords[0][index]}${coords[1][index]}`,
+        `${stream[index * 2]}${stream[index * 2 + 1]}`,
+        cipher[offset + index],
+      ]);
+    });
+    offset += block.length;
+  }
+  return {
+    id,
+    cipher: 'bifid',
+    input: letters,
+    key: `${key}/${period}`,
+    alphabet: square,
+    mode: 'encrypt',
+    columns: [
+      { key: 'plain', labelKey: EXAMPLE_COLUMN_LABELS.plain },
+      { key: 'coords', labelKey: 'learning.example.columns.rowColumn' },
+      { key: 'pair', labelKey: 'learning.example.columns.rereadPair' },
+      { key: 'result', labelKey: EXAMPLE_COLUMN_LABELS.result },
+    ],
+    rows,
+  };
+};
+
 // Saknussemm: the example walks the reversed stream through the grid
 // one cluster at a time — each row adds one column's letters, in print
 // order. The key carries the shape ("width/perLine") for the tool.
@@ -769,6 +821,7 @@ const EXAMPLES: Record<string, WorkedExample> = {
   'polybius-basic': buildPolybiusExample('polybius-basic', 'ATTACKATDAWN', ''),
   'polybius-keyed': buildPolybiusExample('polybius-keyed', 'ATTACKATDAWN', 'SPARTAN'),
   'nihilist-basic': buildNihilistExample('nihilist-basic', 'ATTACKATDAWN', '', 'RUSSIA'),
+  'bifid-basic': buildBifidExample('bifid-basic', 'FLEEATONCE', 'DELASTELLE', 5),
   'enigma-basic': buildEnigmaExample('enigma-basic', 'AAAAA', 'AAA'),
   'saknussemm-basic': buildSaknussemmExample('saknussemm-basic', 'SNEFFELS', 3, 2),
   'vic-basic': buildVicExample('vic-basic'),

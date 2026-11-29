@@ -25,6 +25,7 @@ import {
   Beaufort,
   Autokey,
   Nihilist,
+  Bifid,
   Adfgvx,
   Saknussemm,
   Vic,
@@ -124,6 +125,7 @@ const EncryptionSettings: React.FC<EncryptionSettingsProps> = ({
     algorithm === 'beaufort' ? Beaufort :
     algorithm === 'autokey' ? Autokey :
     algorithm === 'nihilist' ? Nihilist :
+    algorithm === 'bifid' ? Bifid :
     algorithm === 'adfgvx' ? Adfgvx :
     algorithm === 'morse' ? Morse :
     algorithm === 'rot13' ? Rot13 :

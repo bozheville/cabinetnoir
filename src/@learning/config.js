@@ -39,6 +39,7 @@ const CIPHER_LADDER = [
   'vigenere',
   'autokey',
   'nihilist',
+  'bifid',
   'adfgvx',
   'vic',
   'alberti',
@@ -624,6 +625,49 @@ const learningConfig = {
       },
     ],
   },
+  // Bifid: Delastelle's split-and-re-pair cipher on one Polybius square;
+  // the tool also runs his Trifid (a 3x3x3 cube). The cracker breaks
+  // Bifid only; Breaking-it explains why Trifid is left out.
+  bifid: {
+    tabs: LEARNING_TABS,
+    sections: {
+      learn: ['how-it-works', 'guides', 'breaking-it', 'glossary'],
+      history: ['history'],
+      practice: ['challenges'],
+    },
+    atGlance: {
+      type: 'learning.types.fractionation',
+      difficulty: 'learning.difficulty.hard',
+      era: 'learning.bifid.era',
+      origin: 'learning.bifid.origin',
+      modes: ['encrypt', 'decrypt', 'cryptanalysis'],
+    },
+    glossary: [
+      'plaintext',
+      'ciphertext',
+      'key',
+      'polybius-square',
+      'fractionation',
+      'block',
+      'trifid',
+      'product-cipher',
+      'cryptanalysis',
+    ],
+    furtherReading: [
+      {
+        url: 'https://en.wikipedia.org/wiki/Bifid_cipher',
+        labelKey: 'learning.furtherReading.wikipedia',
+      },
+      {
+        url: 'https://en.wikipedia.org/wiki/Trifid_cipher',
+        labelKey: 'learning.bifid.furtherReading.trifid',
+      },
+      {
+        url: 'http://practicalcryptography.com/cryptanalysis/stochastic-searching/cryptanalysis-bifid-cipher/',
+        labelKey: 'learning.bifid.furtherReading.practical',
+      },
+    ],
+  },
   adfgvx: {
     tabs: LEARNING_TABS,
     sections: {
@@ -726,6 +770,8 @@ const RELATED_CIPHER_PAIRS = [
   ['playfair', 'polybius'],
   ['polybius', 'nihilist'], ['polybius', 'adfgvx'],
   ['nihilist', 'adfgvx'],
+  ['polybius', 'bifid'], ['nihilist', 'bifid'], ['adfgvx', 'bifid'],
+  ['playfair', 'bifid'],
   ['adfgvx', 'columnar'],
   ['nihilist', 'vic'],
   ['adfgvx', 'vic'],

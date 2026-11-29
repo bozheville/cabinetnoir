@@ -71,10 +71,11 @@ const Roadmap: React.FC = () => {
     'home.roadmap.built.challenges',
     'home.roadmap.built.saknussemm',
     'home.roadmap.built.vic',
+    'home.roadmap.built.bifid',
   ];
   const next = [
     'home.roadmap.next.substitution',
-    'home.roadmap.next.nihilist',
+    'home.roadmap.next.hill',
   ];
 
   return (

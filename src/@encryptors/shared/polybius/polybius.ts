@@ -1,5 +1,5 @@
 // Shared Polybius square: the 5x5 (or 6x6) coordinate grid used by the
-// Polybius cipher, Nihilist, tap code, ADFGVX and later Bifid.
+// Polybius cipher, Nihilist, tap code, ADFGVX and Bifid.
 //
 // Pure string in / string out, no React, no i18n — the same contract as
 // the shared transposition and analysis cores. The square is a 25/36

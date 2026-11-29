@@ -51,6 +51,7 @@ const SHARED_ENGINES = {
   railFence: ['src/@encryptors/shared/transposition'],
   polybius: ['src/@encryptors/shared/polybius'],
   nihilist: ['src/@encryptors/shared/polybius'],
+  bifid: ['src/@encryptors/shared/polybius'],
   adfgvx: ['src/@encryptors/shared/polybius'],
   vic: ['src/@encryptors/shared/checkerboard', 'src/@encryptors/shared/transposition'],
 };

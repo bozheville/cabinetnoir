@@ -130,6 +130,13 @@ describe('categories data model', () => {
     expect(comingSoon).not.toContain('baconian'); // codes family, not substitution
   });
 
+  it('lists Bifid as a live product member, not coming soon', () => {
+    const product = getMembers('product');
+    expect(product.live).toEqual(['nihilist', 'bifid', 'adfgvx', 'vic']);
+    expect(product.comingSoon).toEqual([]);
+    expect(getMembers('polybius-square').live).toContain('bifid');
+  });
+
   it('isMemberOf checks direct and descendant membership', () => {
     expect(isMemberOf('vigenere', 'substitution')).toBe(true); // descendant of substitution
     expect(isMemberOf('vigenere', 'tabula-recta')).toBe(true); // direct

@@ -15,6 +15,7 @@ export { default as Vigenere } from './Vigenere';
 export { default as Beaufort } from './Beaufort';
 export { default as Autokey } from './Autokey';
 export { default as Nihilist } from './Nihilist';
+export { default as Bifid } from './Bifid';
 export { default as Adfgvx } from './Adfgvx';
 export { default as Rot13 } from './Rot13';
 export { default as Saknussemm } from './Saknussemm';

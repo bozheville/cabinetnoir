@@ -1,5 +1,5 @@
 // Shared Polybius square: engine math + renderer + decipher tooling,
-// used by Polybius, Nihilist, ADFGVX, tap code and later Bifid.
+// used by Polybius, Nihilist, ADFGVX, Bifid and tap code.
 export {
   buildSquare,
   squareAlphabet,

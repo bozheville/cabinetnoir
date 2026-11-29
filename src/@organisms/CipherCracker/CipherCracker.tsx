@@ -11,6 +11,7 @@ import KeywordCryptanalysis from '@encryptors/Keyword/Cryptanalysis';
 import ColumnarCryptanalysis from '@encryptors/Columnar/Cryptanalysis';
 import RailFenceCryptanalysis from '@encryptors/RailFence/Cryptanalysis';
 import NihilistCryptanalysis from '@encryptors/Nihilist/Cryptanalysis';
+import BifidCryptanalysis from '@encryptors/Bifid/Cryptanalysis';
 import PolybiusCryptanalysis from '@encryptors/Polybius/Cryptanalysis';
 
 interface CipherCrackerProps {
@@ -34,6 +35,7 @@ const CRACKERS: Record<string, React.ComponentType<{ input: string; onInputChang
   columnar: ColumnarCryptanalysis,
   railFence: RailFenceCryptanalysis,
   nihilist: NihilistCryptanalysis,
+  bifid: BifidCryptanalysis,
   polybius: PolybiusCryptanalysis,
 };
 

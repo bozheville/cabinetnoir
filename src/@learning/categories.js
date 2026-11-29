@@ -39,6 +39,7 @@ const CIPHER_CATEGORIES = {
   vigenere: ['tabula-recta'],
   autokey: ['tabula-recta'],
   nihilist: ['product', 'polybius-square'],
+  bifid: ['product', 'polybius-square'],
   adfgvx: ['product', 'polybius-square', 'transposition'],
   vic: ['product', 'transposition'],
   alberti: ['disks-and-rotors'],
@@ -52,8 +53,6 @@ const CIPHER_CATEGORIES = {
 const COMING_SOON = {
   hill: ['polygraphic'],
   homophonic: ['substitution'],
-  bifid: ['product', 'polybius-square'],
-  straddlingCheckerboard: ['product'],
   baconian: ['codes-and-encodings'],
   tapCode: ['codes-and-encodings', 'polybius-square'],
 };

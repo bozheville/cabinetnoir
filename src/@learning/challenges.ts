@@ -21,6 +21,7 @@ import {
   nihilistEncrypt,
   nihilistKeyNumbers,
 } from '@encryptors/Nihilist/nihilist-crypt';
+import { bifidEncrypt } from '@encryptors/Bifid/bifid-crypt';
 import {
   SAKNUSSEMM_DEFAULTS,
   SAKNUSSEMM_PARCHMENT_PLAIN,
@@ -693,6 +694,55 @@ const buildNihilistChallenge = (
   listOnPractice,
 });
 
+// Bifid: the square keyword and the period travel in the hints. The
+// texts run past 200 letters, the length the square search needs;
+// every one was checked to solve within a few searches.
+const BIFID_DEMO_PLAINTEXT =
+  'THE PORT OF SAINT MALO WAKES BEFORE DAWN. CARTS ROLL DOWN TO THE QUAY, '
+  + 'THE FISHING BOATS COME BACK WITH THE TIDE AND THE CLERKS COUNT EVERY '
+  + 'BARREL THAT GOES INTO THE WAREHOUSE. ONE OF THOSE CLERKS SPENT HIS '
+  + 'EVENINGS AT HOME WORKING ON CIPHERS, AND IN THE END HE WROTE A WHOLE '
+  + 'BOOK ABOUT THEM';
+const BIFID_EASY_PLAINTEXT =
+  'IT IS A TRUTH UNIVERSALLY ACKNOWLEDGED THAT A SINGLE MAN IN POSSESSION '
+  + 'OF A GOOD FORTUNE MUST BE IN WANT OF A WIFE. HOWEVER LITTLE KNOWN THE '
+  + 'FEELINGS OR VIEWS OF SUCH A MAN MAY BE ON HIS FIRST ENTERING A '
+  + 'NEIGHBOURHOOD, THIS TRUTH IS SO WELL FIXED IN THE MINDS OF THE '
+  + 'SURROUNDING FAMILIES';
+const BIFID_MEDIUM_PLAINTEXT =
+  'CALL ME ISHMAEL. SOME YEARS AGO, NEVER MIND HOW LONG PRECISELY, HAVING '
+  + 'LITTLE OR NO MONEY IN MY PURSE, AND NOTHING PARTICULAR TO INTEREST ME '
+  + 'ON SHORE, I THOUGHT I WOULD SAIL ABOUT A LITTLE AND SEE THE WATERY '
+  + 'PART OF THE WORLD. IT IS A WAY I HAVE OF DRIVING OFF THE SPLEEN AND '
+  + 'REGULATING THE CIRCULATION';
+const BIFID_HARD_PLAINTEXT =
+  'TO BE OR NOT TO BE, THAT IS THE QUESTION: WHETHER TIS NOBLER IN THE '
+  + 'MIND TO SUFFER THE SLINGS AND ARROWS OF OUTRAGEOUS FORTUNE, OR TO TAKE '
+  + 'ARMS AGAINST A SEA OF TROUBLES AND BY OPPOSING END THEM. TO DIE, TO '
+  + 'SLEEP, NO MORE, AND BY A SLEEP TO SAY WE END THE HEARTACHE AND THE '
+  + 'THOUSAND NATURAL SHOCKS THAT FLESH IS HEIR TO';
+
+const buildBifidChallenge = (
+  id: string,
+  key: string,
+  period: number,
+  plaintext: string,
+  difficulty: ChallengeDifficulty,
+  hints: string[],
+  listOnPractice?: boolean,
+): Challenge => ({
+  id,
+  cipher: 'bifid',
+  titleKey: `learning.challenges.${id}.title`,
+  ciphertext: bifidEncrypt({ input: plaintext, key, period }),
+  difficulty,
+  keyLength: period,
+  hints,
+  answer: plaintext,
+  mode: 'decrypt',
+  listOnPractice,
+});
+
 // VIC: the four secrets travel in the hints (there is no cracker —
 // the challenge is to run the decrypt tool like Häyhänen's recipient).
 // The hard challenge adds the bisection with its agreed cut index.
@@ -1331,6 +1381,49 @@ export const CHALLENGES: Record<string, Challenge> = {
       'learning.challenges.nihilist-hard-1.hint1',
       'learning.challenges.nihilist-hard-1.hint2',
       'learning.challenges.nihilist-hard-1.hint3',
+    ],
+  ),
+  'bifid-demo': buildBifidChallenge(
+    'bifid-demo',
+    'DELASTELLE',
+    10,
+    BIFID_DEMO_PLAINTEXT,
+    'easy',
+    ['learning.challenges.bifid-demo.hint1'],
+    false,
+  ),
+  'bifid-easy-1': buildBifidChallenge(
+    'bifid-easy-1',
+    'PEMBERLEY',
+    6,
+    BIFID_EASY_PLAINTEXT,
+    'easy',
+    [
+      'learning.challenges.bifid-easy-1.hint1',
+      'learning.challenges.bifid-easy-1.hint2',
+    ],
+  ),
+  'bifid-medium-1': buildBifidChallenge(
+    'bifid-medium-1',
+    'WHALING',
+    8,
+    BIFID_MEDIUM_PLAINTEXT,
+    'medium',
+    [
+      'learning.challenges.bifid-medium-1.hint1',
+      'learning.challenges.bifid-medium-1.hint2',
+    ],
+  ),
+  'bifid-hard-1': buildBifidChallenge(
+    'bifid-hard-1',
+    'ELSINORE',
+    7,
+    BIFID_HARD_PLAINTEXT,
+    'hard',
+    [
+      'learning.challenges.bifid-hard-1.hint1',
+      'learning.challenges.bifid-hard-1.hint2',
+      'learning.challenges.bifid-hard-1.hint3',
     ],
   ),
   'beaufort-demo': buildBeaufortChallenge(

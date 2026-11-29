@@ -28,15 +28,16 @@
       "builtTitle": "What's built",
       "nextTitle": "What's next",
       "built": {
-        "ciphers": "Sixteen cipher pages with guided learning tabs — tool, learn, history, practice",
-        "cryptanalysis": "Guided cryptanalysis wizards for Vigenère, Beaufort, Autokey, ADFGVX, Affine, Playfair, Alberti, Keyword, Columnar and Rail fence",
+        "ciphers": "Twenty-two cipher pages with guided learning tabs — tool, learn, history, practice",
+        "cryptanalysis": "Guided cryptanalysis wizards for Vigenère, Beaufort, Autokey, ADFGVX, Affine, Playfair, Alberti, Keyword, Columnar, Rail fence, Polybius, Nihilist and Bifid",
         "challenges": "Practice challenges with difficulty-matched hint presets — in three languages",
         "saknussemm": "The Arne Saknussemm easter egg — the runic parchment from “Journey to the Centre of the Earth”",
-        "vic": "The VIC cipher — the unbreakable Cold War hand cipher, with its full pencil-and-paper key worksheet"
+        "vic": "The VIC cipher — the unbreakable Cold War hand cipher, with its full pencil-and-paper key worksheet",
+        "bifid": "The Bifid cipher with its Trifid variant, and a guided cracker that recovers the period and the square"
       },
       "next": {
         "substitution": "The homophonic substitution cipher — numbers replacing the frequent letters",
-        "nihilist": "The Nihilist cipher — numbers combined with a keyword"
+        "hill": "The Hill cipher: blocks of letters multiplied by a key matrix"
       }
     },
     "identify": {
@@ -93,7 +94,8 @@
       "polybius": "Polybius square",
       "beaufort": "Beaufort",
       "autokey": "Autokey",
-      "vic": "VIC"
+      "vic": "VIC",
+      "bifid": "Bifid"
     },
     "reasons": {
       "transpositionShape": "The letter frequencies match English exactly (index of coincidence {{ic}}) — the letters were moved, not replaced.",
@@ -128,7 +130,9 @@
       "beaufortSlices": "Periodic slices fit reflected shifts (Beaufort), not plain ones.",
       "autokeyAperiodic": "No period, but letter runs look like plain English (autokey or running key).",
       "vicGroups": "Digits in five-figure groups — the classic spy-radio presentation of a hand cipher like VIC.",
-      "vicNotSums": "The digit groups parse as no Nihilist sum sequence — the digits behave like uniform groups, not additive numbers."
+      "vicNotSums": "The digit groups parse as no Nihilist sum sequence — the digits behave like uniform groups, not additive numbers.",
+      "bifidPeriod": "Letters {{period}} apart pair up like English letter pairs: the block structure of Bifid.",
+      "bifidHasJ": "The letter J appears. Bifid merges J into I, so this cannot be Bifid."
     },
     "metrics": {
       "letters": {
@@ -1313,6 +1317,88 @@
         "title": "Key workings — the pencil-and-paper schedule",
         "summary": "Tables {{a}} × {{b}} wide; the keygroup sits {{insertAt}} group(s) from the end; {{pad}} filler letter(s) at the end."
       }
+    },
+    "bifid": {
+      "title": "Bifid cipher",
+      "short_title": "Bifid",
+      "directAction": "Encrypt",
+      "reverseAction": "Decrypt",
+      "messageLabel": "Cryptogram",
+      "modeLabel": "Cipher",
+      "modes": {
+        "bifid": "Bifid (5×5 square)",
+        "trifid": "Trifid (3×3×3 cube)"
+      },
+      "keyLabel": "Keyword",
+      "periodLabel": "Period",
+      "settings": {
+        "key_placeholder": "Keyword (optional)",
+        "periodWhole": "Whole message",
+        "periodValue": "Period {{count}}",
+        "layer": "Layer {{layer}}",
+        "squareHint": "The keyed square: I and J share a cell. Every letter becomes its row and column.",
+        "cubeHint": "The keyed cube: 27 symbols, the 26 letters and +. Every letter becomes its layer, row and column."
+      },
+      "workings": {
+        "plain": "Plaintext",
+        "bifidRows": {
+          "0": "Row",
+          "1": "Column"
+        },
+        "trifidRows": {
+          "0": "Layer",
+          "1": "Row",
+          "2": "Column"
+        },
+        "regrouped": "Read across",
+        "cipher": "Ciphertext",
+        "hint": "The first block. Write the numbers under each letter, read them row by row, then cut the stream back into groups.",
+        "tooLong": "The first block is longer than {{count}} letters, so it is not drawn here. Pick a shorter period to see the workings."
+      },
+      "cracker": {
+        "hints": {
+          "toggles": {
+            "periodRanking": "Rank the periods"
+          }
+        },
+        "tooltips": {
+          "toggle": {
+            "periodRanking": "Sort the period cards by how English the letter pairs look, with a bar for each."
+          },
+          "periodCards": "Each card is a block length. The bar shows how much the letter pairs it ties together look like English pairs.",
+          "startKeyword": "A word you think starts the square. Leave it empty to start from a random square.",
+          "search": "Run a long random search from the current square, about a quarter of a second. Click again if the preview is still not English.",
+          "improve": "Try all 300 swaps of two cells and keep the best one."
+        },
+        "wizard": {
+          "steps": {
+            "period": "Period",
+            "square": "Square",
+            "done": "Done"
+          },
+          "shortText": "Below 200 letters the square search often settles on a wrong square. Paste a longer text if you can.",
+          "period": {
+            "hint": "Bifid works in blocks. Pick the block length: the right one ties letters together the way English pairs of letters go.",
+            "tooShort": "Too few letters to test block lengths. Paste a longer cryptogram."
+          },
+          "square": {
+            "hint": "Block length: {{period}}. Now find the square. Start from a keyword or a random square, then search until the preview reads as English.",
+            "keywordPlaceholder": "Keyword, if you have a guess",
+            "startKeyword": "Start from this keyword",
+            "startRandom": "Start from a random square",
+            "search": "Search for a better square",
+            "improve": "Improve one step",
+            "searching": "Searching…",
+            "score": "English-likeness: {{score}}/100",
+            "noImprovement": "No single swap helps any more. Run the search again or swap two cells by hand.",
+            "swapHint": "Click two cells to swap them. You can always swap them back."
+          },
+          "done": {
+            "keyLabel": "Recovered square, row by row ({{period}}):",
+            "keyword": "The square looks keyword-built. Keyword: {{keyword}}"
+          }
+        }
+      }
     }
   },
   "message": "Message",
@@ -1434,7 +1520,9 @@
         "cluster": "Cluster",
         "keystream": "Keystream",
         "worksheetLine": "Line",
-        "worksheetValue": "Value"
+        "worksheetValue": "Value",
+        "rowColumn": "Row and column",
+        "rereadPair": "Pair read across"
       }
     },
     "tryInTool": "Try it in the tool",
@@ -1618,6 +1706,15 @@
         "1953-nickel": "A Brooklyn paperboy drops a hollow nickel. Inside is microfilm with ten columns of five-digit groups. The FBI cannot read it.",
         "1957-defection": "Reino Häyhänen defects in Paris and hands over his keys. The FBI reads the nickel message and arrests his boss, Rudolf Abel.",
         "1961-kahn": "David Kahn describes the full system in \"Number One From Moscow\" and calls it the finest mnemonic cipher ever made public."
+      },
+      "bifid": {
+        "1859-chase": "Pliny Earle Chase, an American scholar, publishes a cipher that splits letters into digits. Delastelle later reads about it.",
+        "1893-pamphlet": "Delastelle publishes a booklet called Cryptographie nouvelle in Paris.",
+        "1895-revue": "The Revue du Génie civil prints Delastelle’s new cipher under the title “cryptographie nouvelle”. This is the Bifid.",
+        "1901-manuscript": "Retired from the port of Saint-Malo, Delastelle finishes a 160-page treatise in May.",
+        "1902-traite": "Delastelle dies in April. Three months later Gauthier-Villars publishes his Traité élémentaire de cryptographie, with the Trifid and the four-square ciphers.",
+        "1967-kahn": "David Kahn’s The Codebreakers calls the Bifid a “system of considerable importance in cryptology”.",
+        "today-aca": "The American Cryptogram Association still sets Bifid and Trifid puzzles, usually 125 to 150 letters long."
       }
     },
     "challenge": {
@@ -2027,6 +2124,26 @@
         "hint2": "The date is 22 June 1941; the personal number is 8.",
         "hint3": "The keygroup is 39614.",
         "hint4": "The message was bisected: turn on bisection and cut at 20."
+      },
+      "bifid-demo": {
+        "title": "The Saint-Malo clerk",
+        "hint1": "Pick the period the cards rank first, then search until the preview reads as English."
+      },
+      "bifid-easy-1": {
+        "title": "A truth universally acknowledged",
+        "hint1": "The period is 6.",
+        "hint2": "The square keyword is the name of a large house in the novel: PEMBERLEY."
+      },
+      "bifid-medium-1": {
+        "title": "Call me Ishmael",
+        "hint1": "The period is even. Trust the period ranking.",
+        "hint2": "If the preview is half readable, run the search again from that square."
+      },
+      "bifid-hard-1": {
+        "title": "The Danish prince",
+        "hint1": "The period is odd, so its signal is weaker. Check the top three cards.",
+        "hint2": "The period is 7.",
+        "hint3": "The square keyword is a castle: ELSINORE."
       }
     },
     "tooltips": {
@@ -2114,6 +2231,11 @@
         "bisect": "Optional extra step: cut the message at an agreed position and swap the two halves before encrypting.",
         "cutIndex": "Where to cut. Your recipient needs this number too.",
         "workings": "Show the whole key calculation: worksheet lines A to S, the checkerboard and the table widths."
+      },
+      "bifid": {
+        "mode": "Bifid uses a 5×5 square and two numbers per letter. Trifid uses a 3×3×3 cube and three.",
+        "key": "The keyword fills the first cells, then the rest of the alphabet follows. Empty gives the plain square.",
+        "period": "How many letters go into each block. Both sides need the same period."
       }
     },
     "caesar": {
@@ -2217,6 +2339,15 @@
       "origin": "Soviet intelligence (KGB); used by Reino Häyhänen, code name \"VICTOR\", in the Hollow Nickel Case",
       "furtherReading": {
         "kahn": "David Kahn, \"Number One From Moscow\" (CIA, Studies in Intelligence)"
+      }
+    },
+    "bifid": {
+      "description": "Encrypt and decrypt with Delastelle’s Bifid and Trifid ciphers, see every step of a block, and break Bifid with a guided cracker.",
+      "era": "France, 1895",
+      "origin": "Félix Delastelle, an amateur cryptographer in Saint-Malo",
+      "furtherReading": {
+        "trifid": "Wikipedia: the Trifid cipher",
+        "practical": "Practical Cryptography: cryptanalysis of the Bifid cipher"
       }
     }
   },
@@ -2400,6 +2531,14 @@
     "product-cipher": {
       "name": "Product cipher",
       "definition": "A cipher that stacks substitution and transposition steps. Breaking one layer still leaves the others."
+    },
+    "block": {
+      "name": "Block",
+      "definition": "A fixed-length piece of the message that is enciphered on its own. In Bifid the block length is called the period."
+    },
+    "trifid": {
+      "name": "Trifid cipher",
+      "definition": "Delastelle’s three-dimensional Bifid: a 3×3×3 cube of 27 symbols gives every letter three coordinates instead of two."
     }
   },
   "seo": {
@@ -2584,7 +2723,7 @@
       "name": "Product ciphers",
       "shortName": "Product",
       "oneLiner": "Substitution and transposition, combined.",
-      "description": "Product ciphers combine substitution with transposition: ADFGVX, Nihilist and VIC. The WWI field ciphers, the Cold War hand cipher, and how two of them were broken."
+      "description": "Product ciphers combine substitution with transposition: Nihilist, Bifid, ADFGVX and VIC. Hand ciphers from 1880s Russia to the Cold War, and how they were broken."
     },
     "codes-and-encodings": {
       "name": "Codes and encodings",
@@ -2600,14 +2739,6 @@
       "homophonic": {
         "name": "Homophonic substitution",
         "oneLiner": "Many symbols per frequent letter."
-      },
-      "bifid": {
-        "name": "Bifid cipher",
-        "oneLiner": "Coordinates split and re-paired."
-      },
-      "straddlingCheckerboard": {
-        "name": "Straddling checkerboard (VIC)",
-        "oneLiner": "Letters to one or two digits (VIC)."
       },
       "baconian": {
         "name": "Baconian cipher",
