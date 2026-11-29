@@ -17,6 +17,9 @@ import {
   IC_RANDOM,
   MAX_DISTINCT_PLAYFAIR,
   ALBERTI_MAX_DISTINCT,
+  BIFID_MAX_DIRECT_FIT,
+  BIFID_PAIR_RATIO,
+  BIFID_PAIR_STRENGTH,
   MIN_DIGIT_PAIRS,
   NIHILIST_IN_RANGE_RATIO,
   PERIOD_GAIN,
@@ -66,6 +69,20 @@ export const evaluateRules = (profile: TextProfile, rules: Rule[]): RuleFire[] =
     })
     .filter((fire): fire is NonNullable<typeof fire> => fire !== null);
 
+// Bifid fingerprint: letters only, no J, at most 25 letters, and letter
+// pairs half a block apart that are far more English-bigram-like than
+// neighbouring letters. Plain English and substitutions peak at
+// neighbouring letters, so the ratio rules them out; a transposition
+// keeps the English letter counts exactly, which Bifid output only
+// approaches by chance.
+const bifidShaped = (profile: TextProfile): boolean => profile.bifidPeriod !== null
+  && !profile.hasJ
+  && !profile.digitsOnly
+  && profile.distinctLetters.length <= MAX_DISTINCT_PLAYFAIR
+  && profile.directChiScore < BIFID_MAX_DIRECT_FIT
+  && profile.bifidPeriodStrength >= BIFID_PAIR_STRENGTH
+  && profile.bifidPeriodRatio >= BIFID_PAIR_RATIO;
+
 const family = (fam: Family): RuleTarget => ({ kind: 'family', family: fam });
 const cipher = (id: string): RuleTarget => ({ kind: 'cipher', id });
 
@@ -76,6 +93,7 @@ export const FAMILY_RULES: Rule[] = [
   // English exactly and the IC is English-like.
   rule('transpositionShape', family('transposition'), 45,
     (profile) => (isEnglishLikeIc(profile.ic) && profile.directChiScore >= CHI_FIT_GOOD
+      && !bifidShaped(profile)
       ? { ic: Math.round(profile.ic * 1000) / 1000 }
       : null)),
 
@@ -91,6 +109,7 @@ export const FAMILY_RULES: Rule[] = [
   // IC, so the IC must sit in the English band.
   rule('substitutionShape', family('substitution'), 45,
     (profile) => (isEnglishLikeIc(profile.ic)
+      && !bifidShaped(profile)
       && profile.sortedChiScore >= CHI_FIT_GOOD
       && profile.directChiScore < CHI_FIT_GOOD
       ? {}
@@ -110,6 +129,7 @@ export const FAMILY_RULES: Rule[] = [
   rule('periodicPolyalphabetic', family('polyalphabetic'), 45,
     (profile) => (profile.periodIcGain >= PERIOD_GAIN
       && profile.bestPeriodAverageIC >= PERIOD_SLICE_IC
+      && !bifidShaped(profile)
       && profile.bestPeriod !== null
       ? { period: profile.bestPeriod, gain: Math.round(profile.periodIcGain * 1000) / 1000 }
       : null)),
@@ -141,9 +161,11 @@ export const FAMILY_RULES: Rule[] = [
       ? {}
       : null)),
 
-  // Block excluded: odd length rules out every digraph cipher.
+  // Block excluded: odd length rules out every digraph cipher. Bifid
+  // re-pairs inside blocks and keeps any length, so its period
+  // fingerprint lifts the veto.
   rule('blockOddLength', family('block'), -25,
-    (profile) => (!profile.evenLength && !profile.digitsOnly
+    (profile) => (!profile.evenLength && !profile.digitsOnly && !bifidShaped(profile)
       ? {}
       : null)),
 
@@ -260,6 +282,9 @@ export const CIPHER_RULES: Rule[] = [
       const playfairLike = profile.evenLength
         && !profile.hasDoubledDigraph
         && !profile.hasJ;
+      if (bifidShaped(profile)) {
+        return null;
+      }
       if (profile.distinctLetters.length <= ALBERTI_MAX_DISTINCT
         && profile.sortedChiScore >= CHI_FIT_GOOD
         && profile.directChiScore < CHI_FIT_GOOD
@@ -319,6 +344,18 @@ export const CIPHER_RULES: Rule[] = [
 
   // Playfair excluded: the letter J cannot appear in its output.
   rule('playfairHasJ', cipher('playfair'), -40,
+    (profile) => (profile.hasJ ? {} : null)),
+
+  // Bifid: some block length ties letter pairs together the way English
+  // bigrams do (the period test of the Bifid cracker). Weighted to stand
+  // alone: odd-length Bifid gets no blockStructure support.
+  rule('bifidPeriod', cipher('bifid'), 60,
+    (profile) => (bifidShaped(profile)
+      ? { period: profile.bifidPeriod ?? 0 }
+      : null)),
+
+  // Bifid excluded: J cannot appear in its output (I and J share a cell).
+  rule('bifidHasJ', cipher('bifid'), -40,
     (profile) => (profile.hasJ ? {} : null)),
 
   // ADFGVX excluded: any letter outside the fractionation set.

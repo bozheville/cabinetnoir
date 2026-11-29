@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { identify } from './identify';
 import { nihilistEncrypt } from '@encryptors/Nihilist/nihilist-crypt';
 import { vicEncrypt } from '@encryptors/Vic/vic-crypt';
+import { bifidEncrypt } from '@encryptors/Bifid/bifid-crypt';
 
 const longEnglish =
   'THEQUICKBROWNFOXJUMPSOVERTHELAZYDOGANDTHENHERANINTOTHEWOODSWHERETHEHENSROOSTALLDAYLONGUNTILTHEFARMERCAMEHOMEPASTTHEOLDMILLANDDOWNTHELANE'.repeat(2);
@@ -59,6 +60,27 @@ describe('identify()', () => {
       const found = findCandidate(identify(ciphertext), 'nihilist');
       expect(found?.candidate.confidence).toBe('veryLikely');
     }
+  });
+
+  it('identifies Bifid as very likely, with its period, odd length or not', () => {
+    for (const [length, period] of [[260, 10], [251, 7]]) {
+      const ciphertext = bifidEncrypt({
+        input: longEnglish.slice(0, length),
+        key: 'DELASTELLE',
+        period,
+      });
+      const result = identify(ciphertext);
+      const found = findCandidate(result, 'bifid');
+      expect(result.families[0].family).toBe('block');
+      expect(found?.candidate.confidence).toBe('veryLikely');
+      expect(found?.candidate.params).toMatchObject({ period });
+    }
+  });
+
+  it('does not suggest Bifid for a shifted text', () => {
+    const found = findCandidate(identify(shiftText(longEnglish, 7)), 'bifid');
+    expect(found?.candidate.confidence).not.toBe('veryLikely');
+    expect(found?.candidate.confidence).not.toBe('possible');
   });
 
   it('identifies a real VIC ciphertext as very likely — and not as Nihilist', () => {

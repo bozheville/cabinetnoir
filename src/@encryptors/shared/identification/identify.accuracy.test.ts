@@ -24,6 +24,7 @@ import { keywordEncrypt } from '@encryptors/Keyword/keyword-crypt';
 import { homophonicEncrypt } from './__fixtures__/reference';
 import { nihilistEncrypt } from '@encryptors/Nihilist/nihilist-crypt';
 import { polybiusEncrypt } from '@encryptors/Polybius/polybius-crypt';
+import { bifidEncrypt } from '@encryptors/Bifid/bifid-crypt';
 
 const SOURCE =
   'It was the best of times, it was the worst of times, it was the age of '
@@ -91,6 +92,7 @@ const ENCRYPTORS: Record<string, (text: string) => string> = {
   adfgvx: (text) => adfgvxEncrypt(text, 'SECRET', 'CARGO'),
   nihilist: (text) => nihilistEncrypt({ input: text, key: 'RUSSIA' }),
   polybius: (text) => polybiusEncrypt({ input: text, keyword: '' }),
+  bifid: (text) => bifidEncrypt({ input: text, key: 'DELASTELLE', period: 7 }),
 };
 
 const LENGTHS = [50, 100, 200, 500];

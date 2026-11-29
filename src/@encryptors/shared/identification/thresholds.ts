@@ -38,6 +38,16 @@ export const CAESAR_GAP = 10;
 // Playfair / digraph structure.
 export const MAX_DISTINCT_PLAYFAIR = 25;
 
+// Bifid: the best in-block pair coincidence (×625, random ≈ 1, English
+// bigrams ≈ 10.6) must stand out by this strength, (score − 1) × √pairs,
+// and beat the adjacent-pair score by this factor. Measured: Bifid 40–95,
+// short Alberti texts below 25.
+export const BIFID_PAIR_STRENGTH = 35;
+export const BIFID_PAIR_RATIO = 1.3;
+// Above this direct fit the letters are English as they stand: a
+// transposition, never Bifid.
+export const BIFID_MAX_DIRECT_FIT = 85;
+
 // ADFGVX: the fractionated letter set.
 export const ADFGVX_LETTERS = ['A', 'D', 'F', 'G', 'V', 'X'];
 

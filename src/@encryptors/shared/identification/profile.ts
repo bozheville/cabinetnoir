@@ -1,4 +1,5 @@
 import { normalize } from '@encryptors/shared/analysis/normalize';
+import { rankPeriods } from '@encryptors/Bifid/analysis/period';
 import { isNihilistSum, parseNihilistNumbers } from '@encryptors/Nihilist/nihilist-crypt';
 import {
   ALPHABET_LENGTH,
@@ -111,6 +112,17 @@ export interface TextProfile {
   hasDoubledDigraph: boolean;
   // Playfair never emits J.
   hasJ: boolean;
+
+  // Bifid block structure: the best period by in-block letter-pair
+  // coincidence (Bifid analysis), its score, and how far it beats the
+  // plain adjacent-pair score (period 2). Substitution and transposition
+  // texts peak at adjacent pairs; Bifid peaks at its own period. The
+  // strength weighs the excess over random by the sample size,
+  // (score − 1) × √pairs, so a few lucky pairs in a short text do not
+  // count as structure.
+  bifidPeriod: number | null;
+  bifidPeriodStrength: number;
+  bifidPeriodRatio: number;
 
   // ADFGVX(/ADFGX) fractionation: every letter from the ADFGVX set.
   adfgvxSet: boolean;
@@ -295,6 +307,12 @@ export const profileText = (input: string): TextProfile => {
     }
   }
   const hasJ = letters.includes('J');
+  const bifidRanking = hasJ ? [] : rankPeriods(letters);
+  const bifidBest = bifidRanking[0] ?? null;
+  const adjacentPairs = bifidRanking.find((candidate) => candidate.period === 2);
+  const bifidPeriodRatio = bifidBest && adjacentPairs && adjacentPairs.score > 0
+    ? bifidBest.score / adjacentPairs.score
+    : 0;
   const adfgvxSet = letterCount > 0
     && letters.split('').every((letter) => ADFGVX_LETTERS.includes(letter));
 
@@ -402,6 +420,11 @@ export const profileText = (input: string): TextProfile => {
     evenLength,
     hasDoubledDigraph,
     hasJ,
+    bifidPeriod: bifidBest && bifidBest.period !== 2 ? bifidBest.period : null,
+    bifidPeriodStrength: bifidBest
+      ? Math.max(0, bifidBest.score - 1) * Math.sqrt(bifidBest.pairs)
+      : 0,
+    bifidPeriodRatio,
     adfgvxSet,
     digitPairs,
     polybiusLike,
