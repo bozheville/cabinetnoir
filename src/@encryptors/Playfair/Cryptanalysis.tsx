@@ -8,13 +8,12 @@ import Tooltip from '@atoms/Tooltip';
 import { CipherText, Minion } from '@typography';
 import { engraved } from '@theme/mixins';
 import { normalize } from '@encryptors/shared/analysis';
-import { CrackerInput, CrackerWizardFrame, ShortTextWarning } from '@encryptors/shared/cracker';
+import { CrackerInput, CrackerWizardFrame, ShortTextWarning, SwapSquareGrid } from '@encryptors/shared/cracker';
 import { setKeyHandoff } from '@learning/keyHandoff';
 
 import { playfairDecrypt } from './playfair-encryption';
 import { autoImprove, improveOnce, keyToSquare, randomSquare, scoreSquare, squareToKey } from './cracker/hillclimb';
 import DigraphPanel from './cracker/DigraphPanel';
-import SquareGrid from './cracker/SquareGrid';
 
 const PaneRoot = styled.div`
   display: flex;
@@ -226,7 +225,12 @@ const PlayfairCryptanalysis: React.FC<{
                   {t('processing.playfair.cracker.improve.noImprovement')}
                 </Note>
               )}
-              <SquareGrid square={square} selected={selectedCells} onSelect={selectCell} />
+              <SwapSquareGrid
+                square={square}
+                selected={selectedCells}
+                onSelect={selectCell}
+                swapHint={t('processing.playfair.cracker.improve.swapHint')}
+              />
               <Block $marginTop={12}>
                 <Note>{t('processing.cracker.wizard.previewTitle')}</Note>
                 <MonoText>

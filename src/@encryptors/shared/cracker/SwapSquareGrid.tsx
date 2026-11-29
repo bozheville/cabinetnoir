@@ -1,12 +1,12 @@
-import { useTranslation } from 'next-i18next';
 import React from 'react';
 import styled from 'styled-components';
 
 import { Minion } from '@typography';
-import { cellHighlight } from '@encryptors/shared/cracker/highlight';
+import { cellHighlight } from './highlight';
 
-// The 5×5 key square. Click two cells to swap them — every swap is
-// manual and reversible; the auto-improve passes stay separate.
+// The 5×5 key square of the hill-climbing crackers (Playfair, Bifid).
+// Click two cells to swap them — every swap is manual and reversible;
+// the auto-improve passes stay separate.
 const PanelRoot = styled.div`
   margin-top: 12px;
 `;
@@ -46,30 +46,28 @@ interface SquareGridProps {
   // Indices of the two currently selected cells (for a manual swap).
   selected: number[];
   onSelect: (index: number) => void;
+  // Translated line above the grid explaining the manual swap.
+  swapHint: string;
 }
 
-const SquareGrid: React.FC<SquareGridProps> = ({ square, selected, onSelect }) => {
-  const { t } = useTranslation('common');
+const SwapSquareGrid: React.FC<SquareGridProps> = ({ square, selected, onSelect, swapHint }) => (
+  <PanelRoot>
+    <SwapHint>{swapHint}</SwapHint>
+    <Grid data-guide="square-grid">
+      {square.map((letter, index) => (
+        <Cell
+          key={`${letter}-${index}`}
+          type="button"
+          $selected={selected.includes(index)}
+          onClick={() => onSelect(index)}
+        >
+          {letter}
+        </Cell>
+      ))}
+    </Grid>
+  </PanelRoot>
+);
 
-  return (
-    <PanelRoot>
-      <SwapHint>{t('processing.playfair.cracker.improve.swapHint')}</SwapHint>
-      <Grid data-guide="square-grid">
-        {square.map((letter, index) => (
-          <Cell
-            key={`${letter}-${index}`}
-            type="button"
-            $selected={selected.includes(index)}
-            onClick={() => onSelect(index)}
-          >
-            {letter}
-          </Cell>
-        ))}
-      </Grid>
-    </PanelRoot>
-  );
-};
+SwapSquareGrid.displayName = 'SwapSquareGrid';
 
-SquareGrid.displayName = 'SquareGrid';
-
-export default SquareGrid;
+export default SwapSquareGrid;

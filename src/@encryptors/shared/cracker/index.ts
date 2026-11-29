@@ -14,6 +14,7 @@ export { default as ShortTextWarning, MIN_RELIABLE_LETTERS } from './ShortTextWa
 export { default as AssignmentBoard } from './AssignmentBoard';
 export { default as PartialStream } from './PartialStream';
 export { default as CombinationStrip } from './CombinationStrip';
+export { default as SwapSquareGrid } from './SwapSquareGrid';
 export { useAssignmentHistory } from './useAssignmentHistory';
 export { defineHints, applyPreset, toggleHint } from './hintSettings';
 export {
