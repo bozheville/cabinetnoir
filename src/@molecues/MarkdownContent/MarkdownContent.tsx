@@ -83,6 +83,18 @@ const Wrapper = styled.div`
     background-color: ${({ theme }) => theme.paper.parchment};
   }
 
+  // Alphabet-style tables carry many narrow columns; shrink them so a
+  // 13-column mirror table fits a 375 px viewport without scrolling.
+  ${({ theme }) => theme.breakpoints.small} {
+    table {
+      font-size: 13px;
+    }
+
+    th, td {
+      padding: 2px 4px;
+    }
+  }
+
   a {
     color: ${({ theme }) => theme.metal.copper.dark};
     text-decoration: underline;

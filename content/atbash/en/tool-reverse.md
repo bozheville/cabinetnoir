@@ -29,6 +29,19 @@ alphabet, which has 30 letters, `IVEVIHVNV` gives `QCUCQRCMC`. With
 the Russian or Ukrainian alphabet the output is empty, because no
 Latin letter survives.
 
+## The Atbash mirror table
+
+The mirror is the whole cipher. Find the ciphertext letter in the
+second row; its plaintext partner sits above.
+
+|A|B|C|D|E|F|G|H|I|J|K|L|M|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Z|Y|X|W|V|U|T|S|R|Q|P|O|N|
+
+|N|O|P|Q|R|S|T|U|V|W|X|Y|Z|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|M|L|K|J|I|H|G|F|E|D|C|B|A|
+
 ## Not sure it is Atbash?
 
 - [How the Atbash cipher works and why it is broken at once](/encoder/atbash/learn),

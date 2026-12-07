@@ -30,6 +30,19 @@ allemand, qui compte 30 lettres, `IVEVIHVNV` donne `QCUCQRCMC`. Avec
 l'alphabet russe ou ukrainien, le résultat est vide : aucune lettre
 latine ne passe.
 
+## La table miroir d'Atbash
+
+Le miroir est tout le chiffre. Trouvez la lettre chiffrée dans la
+seconde ligne ; sa lettre claire se trouve au-dessus.
+
+|A|B|C|D|E|F|G|H|I|J|K|L|M|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Z|Y|X|W|V|U|T|S|R|Q|P|O|N|
+
+|N|O|P|Q|R|S|T|U|V|W|X|Y|Z|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|M|L|K|J|I|H|G|F|E|D|C|B|A|
+
 ## Pas sûr que ce soit de l'Atbash ?
 
 - [Le fonctionnement du chiffre Atbash et pourquoi il tombe aussitôt](/encoder/atbash/learn),
