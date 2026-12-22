@@ -1,0 +1,2753 @@
+{
+  "welcome": "Verschlüsseler",
+  "name": "Cabinet Noir",
+  "home": {
+    "title": "Decoder für klassische Chiffren: moderne Werkzeuge für alte Arten, die Wahrheit zu verbergen",
+    "subtitle": "Lerne Kryptografie, indem du echte Chiffren Schritt für Schritt knackst.",
+    "hero": {
+      "beginner": "Neu bei Chiffren? Fang mit den Klassikern an und arbeite dich hoch. Zu jeder Chiffre gibt es eine Anleitung und ein Werkzeug zum Knacken.",
+      "expert": "Du kennst dich schon aus? Dann geh direkt zum Werkzeug. Alle Chiffren der Sammlung, ohne Tracking und ohne Konto.",
+      "ctaPrimary": "Chiffre wählen",
+      "ctaIdentify": "Bestimmen"
+    },
+    "startHere": {
+      "label": "Hier starten",
+      "text": "Noch nie etwas verschlüsselt? Beginne mit der Caesar-Verschlüsselung, der klassischen ersten Chiffre. Du lernst, indem du Nachrichten knackst.",
+      "cta": "Caesar-Verschlüsselung lernen"
+    },
+    "ladder": {
+      "title": "Die Chiffren-Leiter",
+      "subtitle": "Steig vom Einfachsten bis zur Enigma auf. Jede Stufe hat ein Werkzeug und einen Kurs.",
+      "tool": "Werkzeug",
+      "learn": "Lernen",
+      "utilitiesNote": "Nicht für Papier und Bleistift, aber praktisch in der digitalen Welt: Base64",
+      "easterEggNote": "Abseits der Leiter, eine versteckte Seite: Arne Saknussemms Runenpergament"
+    },
+    "roadmap": {
+      "title": "Der Fahrplan",
+      "builtTitle": "Was es schon gibt",
+      "nextTitle": "Was als Nächstes kommt",
+      "built": {
+        "ciphers": "22 Chiffren-Seiten mit Lern-Reitern: Werkzeug, Lernen, Geschichte, Übung",
+        "cryptanalysis": "Geführte Kryptoanalyse für Vigenère, Beaufort, Autokey, ADFGVX, Affine Chiffre, Playfair, Alberti, Schlüsselwort-Chiffre, Spaltentransposition, Gartenzaun, Polybios, Nihilisten und Bifid",
+        "challenges": "Übungsaufgaben mit Hinweisen passend zur Schwierigkeit, in vier Sprachen",
+        "saknussemm": "Das Easter Egg um Arne Saknussemm: das Runenpergament aus „Reise zum Mittelpunkt der Erde“",
+        "vic": "Die VIC-Chiffre: das ungebrochene Handverfahren des Kalten Kriegs, mit dem vollständigen Schlüssel-Arbeitsblatt für Papier und Bleistift",
+        "bifid": "Die Bifid-Chiffre mit ihrer Trifid-Variante und ein geführter Knacker, der Periode und Quadrat findet"
+      },
+      "next": {
+        "substitution": "Die homophone Substitution: Zahlen ersetzen die häufigen Buchstaben",
+        "hill": "Die Hill-Chiffre: Buchstabenblöcke, mit einer Schlüsselmatrix multipliziert"
+      }
+    },
+    "identify": {
+      "title": "Chiffre bestimmen",
+      "subtitle": "Du hast einen Geheimtext und weißt nicht, welche Chiffre es ist? Das Werkzeug misst Häufigkeiten, Periodizität und Struktur. Dann ordnet es die wahrscheinlichen Chiffren und begründet das."
+    },
+    "audiences": {
+      "curious": "Neugierig?",
+      "student": "Im Studium?"
+    }
+  },
+  "identify": {
+    "title": "Chiffren-Bestimmung",
+    "headerTitle": "Bestimmen",
+    "subtitle": "Füge einen Geheimtext ein, und das Werkzeug misst, was es messen kann: Buchstabenhäufigkeiten, Periodizität, Struktur. Dann ordnet es die wahrscheinlichen Chiffrenfamilien und konkreten Chiffren. Jedes Urteil wird begründet.",
+    "inputPlaceholder": "Geheimtext hier einfügen…",
+    "inputLabel": "Zu bestimmender Geheimtext",
+    "upload": "TXT-Datei hochladen",
+    "uploadTooLarge": "Die Datei ist zu groß (höchstens 100 KB).",
+    "uploadFailed": "Die Datei ließ sich nicht lesen.",
+    "tooShort": "Zu wenig Text für eine Analyse. Nötig sind mindestens 20 Buchstaben.",
+    "unreliable": "Nur {{letters}} Buchstaben zur Auswertung. Nimm die Rangliste unten als Hinweis, nicht als Urteil.",
+    "resultsHeading": "Kandidaten nach Rang",
+    "tryBreaking": "Jetzt knacken",
+    "roadmapBadge": "Noch nicht verfügbar",
+    "confidence": {
+      "veryLikely": "Sehr wahrscheinlich",
+      "possible": "Möglich",
+      "unlikely": "Unwahrscheinlich",
+      "ruledOut": "Ausgeschlossen"
+    },
+    "families": {
+      "substitution": "Substitution",
+      "polyalphabetic": "Polyalphabetisch",
+      "transposition": "Transposition",
+      "block": "Block (Bigramm)"
+    },
+    "ciphers": {
+      "caesar": "Caesar-Verschlüsselung",
+      "rot13": "ROT13",
+      "atbash": "Atbasch",
+      "affine": "Affine Chiffre",
+      "keyword": "Schlüsselwort-Chiffre",
+      "homophonic": "Homophone Substitution",
+      "vigenere": "Vigenère",
+      "alberti": "Alberti-Scheibe",
+      "enigma": "Enigma",
+      "railFence": "Gartenzaun",
+      "columnar": "Spaltentransposition",
+      "saknussemm": "Arne Saknussemms Pergament",
+      "playfair": "Playfair",
+      "adfgvx": "ADFGVX",
+      "nihilist": "Nihilisten",
+      "polybius": "Polybios-Quadrat",
+      "beaufort": "Beaufort",
+      "autokey": "Autokey",
+      "vic": "VIC",
+      "bifid": "Bifid"
+    },
+    "reasons": {
+      "transpositionShape": "Die Buchstabenhäufigkeiten passen genau zum Englischen (Koinzidenzindex {{ic}}). Die Buchstaben wurden also umgestellt, nicht ersetzt.",
+      "transpositionNotEnglish": "Die Buchstaben, wie sie dastehen, sind weit vom Englischen entfernt. Sie wurden also ersetzt, nicht umgestellt. Eine Transposition ist unwahrscheinlich.",
+      "substitutionShape": "Das Häufigkeitsprofil hat die englische Form, aber die Buchstaben stehen an falscher Stelle. Das spricht für eine feste Substitution.",
+      "substitutionNotShuffled": "Der Text liest sich in der ursprünglichen Buchstabenfolge schon wie Englisch. Es wurde keine Substitution angewendet.",
+      "periodicPolyalphabetic": "Jeder {{period}}. Buchstabe zeigt englische Häufigkeiten, der ganze Text aber nicht. Das ist das Kennzeichen einer periodischen polyalphabetischen Chiffre.",
+      "aperiodicPolyalphabetic": "Der Koinzidenzindex ({{ic}}) liegt nahe am Zufall, und es gibt keine periodische Struktur. Das spricht für einen laufenden Schlüssel oder eine Maschine.",
+      "polyalphabeticNotPeriodic": "Der Koinzidenzindex ist englisch, und die Teiltexte sehen bei jeder Periode gleich aus. Es gibt keine periodische polyalphabetische Struktur.",
+      "blockStructure": "Text gerader Länge mit wenigen verschiedenen Buchstaben. Das ist typisch für Blockchiffren mit Bigrammen (Buchstabenpaaren).",
+      "blockOddLength": "Eine ungerade Textlänge schließt jede Blockchiffre mit Bigrammen aus.",
+      "caesarBestShift": "Verschiebst du jeden Buchstaben um {{shift}} zurück, liest sich der Text wie Englisch.",
+      "rot13Shift": "Die beste Verschiebung ist genau 13. Das ist das Kennzeichen von ROT13.",
+      "atbashMirror": "Kehrst du das Alphabet um (A↔Z, B↔Y, …), liest sich der Text wie Englisch.",
+      "affineKey": "Mit dem affinen Schlüssel {{key}} (erst multiplizieren, dann verschieben) liest sich der Text wie Englisch.",
+      "keywordNoSimpleKey": "Eine Substitution passt, aber keine Verschiebung, Spiegelung oder affiner Schlüssel. Das Alphabet wurde wohl aus einem Schlüsselwort gebildet.",
+      "vigenereSlices": "Jeder Teiltext aus jedem {{period}}. Buchstaben lässt sich mit einer einfachen Verschiebung entschlüsseln. Das ist das Kennzeichen von Vigenère.",
+      "albertiMixedDisc": "Die Teiltexte lassen sich nicht einfach verschieben. Das spricht für eine Scheibe mit gemischtem Alphabet wie bei Alberti.",
+      "enigmaAperiodic": "Fast zufällige Buchstabenhäufigkeiten ohne periodische Struktur. Das ist typisch für Walzenmaschinen wie die Enigma. Die Sicherheit bleibt gering, denn gewöhnliches Rauschen sieht ähnlich aus.",
+      "railFenceUndo": "Löst du ein Zickzack mit {{rails}} Schienen auf, entstehen wieder englische Buchstabenpaare.",
+      "columnarWidth": "Liest du den Text in Spalten der Breite {{width}}, entstehen wieder englische Buchstabenpaare.",
+      "playfairDigraphs": "Text gerader Länge ohne doppeltes Paar, ohne J und mit höchstens 25 Buchstaben. Genau so sieht Playfair-Ausgabe aus.",
+      "playfairHasJ": "Der Buchstabe J kommt vor. Playfair ersetzt ihn, also kann es kein Playfair sein.",
+      "adfgvxSet": "Der Text nutzt nur die Buchstaben {{letters}}. Das ist das Fraktionierungsalphabet von ADFGVX.",
+      "adfgvxNotSet": "Es kommen Buchstaben außerhalb von ADFGVX vor. Es ist also keine fraktionierte ADFGVX-Nachricht.",
+      "nihilistDigits": "{{pairs}} Zahlen im klassischen Summenbereich der Nihilisten-Chiffre (22–110), auch dreistellige Summen.",
+      "nihilistDigitsDominant": "Nur Ziffern, und {{ratio}} % der Zahlen liegen im Summenbereich der Nihilisten-Chiffre (22–110).",
+      "nihilistBlockShape": "Nur Zahlen in der Ausgabe. Das ist die klassische schriftliche Form einer Blockchiffre wie der Nihilisten-Chiffre.",
+      "homophonicFlat": "{{symbols}} verschiedene Zeichen. Das sind mehr, als ein einfaches Substitutionsalphabet enthält.",
+      "knownText.saknussemm": "Das ist Arne Saknussemms Pergament aus Jules Vernes „Reise zum Mittelpunkt der Erde“. {{letters}} Buchstaben stimmen überein.",
+      "polybiusPairs": "Alle {{pairs}} Paare liegen im Bereich des Polybios-Quadrats (11–55).",
+      "beaufortSlices": "Die periodischen Teiltexte passen zu gespiegelten Verschiebungen (Beaufort), nicht zu einfachen.",
+      "autokeyAperiodic": "Keine Periode, aber Buchstabenfolgen sehen wie normales Englisch aus (Autokey oder laufender Schlüssel).",
+      "vicGroups": "Ziffern in Fünfergruppen. So sah ein Handverfahren wie VIC klassisch im Agentenfunk aus.",
+      "vicNotSums": "Die Zifferngruppen ergeben keine Summenfolge der Nihilisten-Chiffre. Die Ziffern verhalten sich wie gleichförmige Gruppen, nicht wie addierte Zahlen.",
+      "bifidPeriod": "Buchstaben im Abstand {{period}} bilden Paare wie im Englischen. Das ist die Blockstruktur von Bifid.",
+      "bifidHasJ": "Der Buchstabe J kommt vor. Bifid legt J mit I zusammen, also kann es kein Bifid sein."
+    },
+    "metrics": {
+      "letters": {
+        "label": "Buchstaben",
+        "hint": "Die Buchstaben aus der Eingabe. Ziffern, Satzzeichen und Leerzeichen werden vor der Analyse entfernt."
+      },
+      "ic": {
+        "label": "Koinzidenzindex",
+        "hint": "Die Wahrscheinlichkeit, dass zwei zufällige Buchstaben des Texts gleich sind. Englisch liegt bei etwa 0,067, Zufallsbuchstaben bei 0,038. Deutlich niedrigere Werte deuten auf polyalphabetische Chiffren."
+      },
+      "directChi": {
+        "label": "Direkte Passung",
+        "hint": "Wie englisch die Buchstabenhäufigkeiten des Texts sind, wie er dasteht, von 0 bis 100. Hoch bei niedriger sortierter Passung heißt: Die Buchstaben wurden umgestellt, nicht ersetzt."
+      },
+      "sortedChi": {
+        "label": "Sortierte Passung",
+        "hint": "Wie englisch die Form der Häufigkeiten ist, wenn beide Seiten sortiert sind, von 0 bis 100. Bleibt bei jeder monoalphabetischen Substitution hoch."
+      },
+      "caesar": {
+        "label": "Beste Verschiebung",
+        "hint": "Die Caesar-Verschiebung, mit der der Text am englischsten wirkt, samt Punktzahl. Ein großer Abstand zum Zweitplatzierten spricht für eine einfache Verschiebechiffre."
+      },
+      "period": {
+        "label": "Beste Periode",
+        "hint": "Die wahrscheinlichste Länge des sich wiederholenden Schlüssels, mit dem Koinzidenzindex der Teiltexte bei dieser Periode."
+      },
+      "distinct": {
+        "label": "Verschiedene Buchstaben",
+        "hint": "Wie viele verschiedene Buchstaben vorkommen. Playfair gibt nie ein J aus und nutzt höchstens 25 Buchstaben."
+      },
+      "digitPairs": {
+        "label": "Ziffernpaare",
+        "hint": "Zweistellige Gruppen in der Eingabe (gesamt und verschiedene). So sieht die Ausgabe von Chiffren auf Polybios-Basis aus, etwa der Nihilisten-Chiffre."
+      },
+      "symbols": {
+        "label": "Verschiedene Zeichen",
+        "hint": "Alle verschiedenen Zeichen in der Eingabe. Die homophone Substitution nutzt mehr Zeichen, als das Alphabet Buchstaben hat."
+      }
+    },
+    "headerEntry": "Welche Chiffre ist es? Bestimme sie",
+    "backEntry": "Nicht die richtige Chiffre? Bestimme sie"
+  },
+  "alphabet": {
+    "latin": "Lateinisch",
+    "german": "Deutsch",
+    "french": "Französisch",
+    "russian": "Russisch",
+    "ukrainian": "Ukrainisch"
+  },
+  "processing": {
+    "affine": {
+      "title": "Affine Chiffre",
+      "short_title": "Affin",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "cracker": {
+        "tooltips": {
+          "multiplierCards": "Alle zwölf gültigen Multiplikatoren, sortiert danach, wie englisch die beste Verschiebung für jeden aussieht. Wähle einen und passe im nächsten Schritt die Verschiebung an."
+        },
+        "wizard": {
+          "steps": {
+            "multiplier": "Multiplikator",
+            "shift": "Verschiebung",
+            "done": "Fertig"
+          },
+          "multiplier": {
+            "title": "Wähle den Multiplikator"
+          },
+          "shift": {
+            "title": "Wähle die Verschiebung",
+            "keyLetter": "Verschiebung (b)"
+          },
+          "done": {
+            "formula": "Gefundener Schlüssel: y = {{multiplier}}·x + {{shift}} (mod 26)"
+          }
+        }
+      }
+    },
+    "alberti": {
+      "title": "Alberti-Chiffre",
+      "short_title": "Alberti",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "increment_label": "Schrittweite",
+        "period_label": "Periodenlänge"
+      },
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "period": "Periode",
+            "discStep": "Scheibenschritt",
+            "done": "Fertig"
+          },
+          "period": {
+            "bestStep": "bester Schritt: {{step}}"
+          },
+          "done": {
+            "summary": "Gefundener Schlüssel: Scheibenschritt {{step}}, Periode {{period}}."
+          },
+          "assumption": "Die Scheiben sind die festen Scheiben des Tools. Unbekannt sind also nur Periode und Scheibenschritt. Das ist exakt, wenn alle Klartextbuchstaben auf der Scheibe stehen, wie bei den Übungsaufgaben. Sonst verschieben weggelassene Buchstaben die Abschnitte."
+        },
+        "tooltips": {
+          "periodCards": "Abschnittslängen, sortiert danach, wie englisch der beste Scheibenschritt für jede entschlüsselt. Wähle eine, danach kommt der Scheibenschritt.",
+          "stepCards": "Scheibendrehungen, sortiert danach, wie englisch sie bei der gewählten Periode klingen. Die Live-Vorschau bestätigt deine Wahl."
+        }
+      }
+    },
+    "atbash": {
+      "title": "Atbasch",
+      "short_title": "Atbasch",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm"
+    },
+    "caesar": {
+      "title": "Caesar-Verschlüsselung",
+      "short_title": "Caesar",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "rotation_label": "Verschiebung",
+        "keep_spaces": "Leerzeichen behalten",
+        "keep_case": "Groß-/Kleinschreibung behalten"
+      }
+    },
+    "keyword": {
+      "title": "Schlüsselwort-Chiffre",
+      "short_title": "Schlüsselwort",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "keyword_placeholder": "Schlüsselwort, z. B. KRYPTOS",
+        "free_alphabet": "Freies Alphabet",
+        "freeAlphabet_placeholder": "Alle 26 Buchstaben, beliebige Reihenfolge",
+        "continue_from_last": "Nach dem Schlüsselwort fortsetzen",
+        "keep_spaces": "Leerzeichen behalten",
+        "keep_case": "Groß-/Kleinschreibung behalten",
+        "alphabetHint": "Obere Zeile: Klartextalphabet. Untere Zeile: das Geheimtextalphabet, auf das es abgebildet wird.",
+        "freeAlphabetError": {
+          "empty": "Gib zuerst ein Alphabet ein: alle 26 Buchstaben in beliebiger Reihenfolge.",
+          "length": "Ein Alphabet braucht genau 26 Buchstaben. Dieses hat eine andere Anzahl (Leer- und Satzzeichen zählen nicht).",
+          "duplicates": "Jeder Buchstabe darf nur einmal vorkommen. In diesem Alphabet wiederholt sich ein Buchstabe."
+        }
+      },
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "count": "Buchstaben zählen",
+            "obvious": "Offensichtliche zuordnen",
+            "words": "Wörter finden",
+            "gaps": "Lücken füllen",
+            "done": "Fertig"
+          },
+          "count": {
+            "summary": "{{letters}} Buchstaben, {{distinct}} verschiedene Zeichen, nach Häufigkeit sortiert.",
+            "hint": "Vergleiche die Balken mit Englisch: Die höchsten Felder sollten E, T, A, O… sein. Wer zuerst die Form liest, rät später leichter."
+          },
+          "obvious": {
+            "hint": "Klicke auf ein leuchtendes Feld und wähle den Klartextbuchstaben, für den es deiner Meinung nach steht. Der Vorschlag unter einem Feld ist nur ein Hinweis, du entscheidest. Der Teiltext unten aktualisiert sich nach jedem Klick."
+          },
+          "words": {
+            "hint": "Sind ein paar Buchstaben platziert, werden ganze Wörter lesbar. Ein grüner Kandidat passt zu deinen bisherigen Zuordnungen. Klicke ihn an, um ihn zu platzieren.",
+            "none": "Noch passt kein Wortmuster. Geh zurück und ordne ein paar Buchstaben mehr zu, oder mach mit den Lücken weiter.",
+            "apply": "Dieses Wort platzieren: Jedes Zeichen des Geheimwortes bekommt einen Buchstaben.",
+            "doubles": "Doppelbuchstaben im Geheimtext ({{doubles}}): im Englischen meist LL, TT, SS, EE oder OO.",
+            "oneLetter": "Wörter aus einem Buchstaben ({{words}}): im Englischen nur A und I."
+          },
+          "gaps": {
+            "hint": "Fülle die übrigen Felder. Behalte den Teiltext im Blick: Liest sich eine Vermutung falsch, nimm sie zurück und probiere die zweitbeste."
+          },
+          "done": {
+            "alphabet": "Gefundenes Geheimtextalphabet (oben Klartext A → Z, darunter der Geheimtextbuchstabe):",
+            "keyword": "Das Schlüsselwort war wahrscheinlich: {{keyword}}",
+            "noKeyword": "Das Alphabet folgt keinem Schlüsselwort. Hier wurde ein gemischtes Alphabet benutzt.",
+            "incomplete": "Ordne jedem Zeichen des Geheimtexts einen Buchstaben zu, um „Ergebnis übernehmen“ freizuschalten.",
+            "fillNote": "Klartextbuchstaben, die im Text nie vorkommen, behalten ihre Standardbelegung. Aus diesem Text lassen sie sich nicht ermitteln."
+          }
+        },
+        "hints": {
+          "toggles": {
+            "suggestions": "Häufigkeitsvorschläge",
+            "patterns": "Wortmuster",
+            "doubles": "Doppelbuchstaben und Einbuchstabenwörter"
+          }
+        },
+        "tooltips": {
+          "suggestions": "Ordnet jedes freie Zeichen nach der englischen Häufigkeitsfolge ein. Nur ein Hinweis: Ohne deinen Klick wird nichts zugeordnet.",
+          "patterns": "Geheimwörter, deren Form zu einem häufigen englischen Wort passt (THE, AND…) und zu deinen Zuordnungen. Ein Klick auf einen Kandidaten platziert das Wort.",
+          "doubles": "Doppelbuchstaben und Wörter aus einem Buchstaben sind im Englischen starke Hinweise."
+        }
+      }
+    },
+    "columnar": {
+      "title": "Spaltentransposition",
+      "short_title": "Spalten",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "keyword_placeholder": "Schlüsselwort, z. B. ZEBRAS",
+        "second_keyword_placeholder": "Zweites Schlüsselwort",
+        "double_transposition": "Doppelte Transposition",
+        "incomplete_row": "Letzte Zeile unvollständig lassen",
+        "keep_spaces": "Leerzeichen behalten",
+        "gridHint": "Der Text zeilenweise geschrieben. Die Marken zeigen, in welcher Reihenfolge die Spalten gelesen werden."
+      },
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "width": "Spaltenzahl",
+            "order": "Spalten ordnen",
+            "done": "Fertig"
+          },
+          "width": {
+            "hint": "Der Geheimtext wurde in Spalten zerschnitten und gestapelt. Seine Länge muss durch die Spaltenzahl teilbar sein. Wähle einen Kandidaten: Der Wert zeigt, wie englisch die beste Spaltenanordnung aussieht.",
+            "card": "{{width}} Spalten × {{rows}} Zeilen"
+          },
+          "order": {
+            "hint": "Ziehe die Spaltenstreifen (oder wähle einen und nutze ‹ ›), bis sich die Zeilen wie Englisch lesen. Die Marken bewerten jedes Nachbarpaar. Auch eine falsche Reihenfolge zeigt alle richtigen Buchstaben.",
+            "reset": "Reihenfolge zurücksetzen",
+            "selected": "Spalte {{position}} ausgewählt",
+            "badge": "Paarwert: Spalten {{first}} → {{second}}",
+            "bestPartner": "Die umrandete Spalte ({{position}}) passt am besten hinter die ausgewählte. Schieb sie als Nächstes dorthin."
+          },
+          "done": {
+            "hint": "Das ist der gefundene Klartext (am Ende können Füllbuchstaben stehen). Klicke auf „Ergebnis übernehmen“, um im Reiter „Werkzeug“ mit derselben Spaltenreihenfolge zu entschlüsseln.",
+            "order": "Spaltenreihenfolge (zuerst gelesen → zuletzt): {{order}}"
+          }
+        },
+        "hints": {
+          "toggles": {
+            "badges": "Marken mit Paarwerten",
+            "bestPartner": "Besten Nachbarn umranden"
+          }
+        },
+        "tooltips": {
+          "badges": "Wie englisch zwei benachbarte Spalten zusammen aussehen. Hohe Werte sind grün. Niedrige bedeuten, dass das Paar wohl falsch ist.",
+          "bestPartner": "Umrandet die Spalte, die hinter der ausgewählten am besten abschneidet. Nur ein Hinweis: Den Zug machst du.",
+          "livePreview": "Der Klartext, den die aktuelle Spaltenreihenfolge ergibt. Er ändert sich, während du ziehst."
+        }
+      }
+    },
+    "railFence": {
+      "title": "Gartenzaun-Chiffre",
+      "short_title": "Gartenzaun",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "railsLabel": "{{count}} Schienen",
+        "offsetLabel": "Start auf Schiene {{value}}",
+        "keep_spaces": "Leerzeichen behalten",
+        "zigzagHint": "Die Buchstaben laufen über den Zaun. Gelesen werden die Schienen von oben nach unten."
+      },
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "try": "Schienenzahlen probieren",
+            "done": "Fertig"
+          },
+          "try": {
+            "hint": "Verschiebe die Schienenzahl (und den Versatz). Der Zaun wird neu gezeichnet, der Klartextkandidat aktualisiert sich. Lesen sich die Zeilen wie Englisch, hast du es. Die Anzeige misst nur, wie englisch jede Einstellung aussieht.",
+            "railsLabel": "Schienen: {{value}}",
+            "offsetLabel": "Versatz: {{value}}",
+            "meterLabel": "Ähnlichkeit mit Englisch",
+            "best": "die Anzeige ist am höchsten bei {{rails}} Schienen, Versatz {{offset}}"
+          },
+          "done": {
+            "hint": "Das ist der gefundene Klartext. Klicke auf „Ergebnis übernehmen“, um im Reiter „Werkzeug“ mit derselben Einstellung zu entschlüsseln.",
+            "setting": "Einstellung: {{rails}} Schienen, Versatz {{offset}}"
+          }
+        },
+        "hints": {
+          "toggles": {
+            "bestMark": "Beste Einstellung markieren"
+          }
+        },
+        "tooltips": {
+          "bestMark": "Markiert, wo die Anzeige über alle Schienenzahlen und Versätze am höchsten ist. Nur ein Hinweis: Den Regler bedienst du."
+        }
+      }
+    },
+    "enigma": {
+      "title": "Enigma-Maschine",
+      "short_title": "Enigma",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "keyLabel": "Schlüssel",
+      "rotors": "Walzen: I II III",
+      "reflector": "Umkehrwalze B"
+    },
+    "rot13": {
+      "title": "ROT13",
+      "short_title": "ROT13",
+      "directAction": "Kodieren",
+      "reverseAction": "Dekodieren",
+      "messageLabel": "Kodierte Nachricht"
+    },
+    "base64": {
+      "title": "Base64",
+      "short_title": "Base64",
+      "directAction": "Kodieren",
+      "reverseAction": "Dekodieren",
+      "messageLabel": "Kodierte Nachricht"
+    },
+    "morse": {
+      "title": "Morsecode (ITU)",
+      "short_title": "Morse",
+      "dot_symbol": "Punktzeichen",
+      "dash_symbol": "Strichzeichen",
+      "directAction": "Kodieren",
+      "reverseAction": "Dekodieren",
+      "messageLabel": "Kodierte Nachricht"
+    },
+    "vigenere": {
+      "title": "Vigenère-Verschlüsselung",
+      "short_title": "Vigenère",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "cracker": {
+        "keyLabel": "Schlüssel",
+        "alphabetLabel": "Alphabet",
+        "wizard": {
+          "steps": {
+            "keyLength": "Schlüssellänge",
+            "alphabet": "Alphabet",
+            "recovery": "Alphabet rekonstruieren",
+            "keyLetters": "Schlüsselbuchstaben",
+            "done": "Fertig"
+          },
+          "repeats": {
+            "title": "Wiederholte Folgen",
+            "gapsLabel": "Abstände",
+            "none": "Keine wiederholten Folgen gefunden. Nutze stattdessen die Karten mit den Schlüssellängen unten.",
+            "emptyInput": "Füge zuerst einen Geheimtext ein."
+          },
+          "keyLength": {
+            "otherLabel": "Andere Länge",
+            "otherPlaceholder": "1-20",
+            "selected": "Ausgewählt"
+          },
+          "keyLetters": {
+            "sliceLabel": "Teiltext {{index}} von {{total}}",
+            "lockedPrefix": "fest:",
+            "allLocked": "Alle Buchstaben sind gesetzt. Weiter zum nächsten Schritt.",
+            "manualTag": "manuell",
+            "yourKey": "Dein Schlüssel",
+            "keyHint": "Tippe einen Buchstaben, um ihn zu ersetzen. Lösche ihn, um das Feld freizugeben.",
+            "suggestedTag": "vorgeschlagen"
+          },
+          "cribs": {
+            "title": "Wahrscheinliche Wörter",
+            "inputLabel": "Wort, das du in der Nachricht vermutest",
+            "inputPlaceholder": "z. B. ATTACK",
+            "apply": "Anwenden",
+            "noMatches": "Das Wort passt bei dieser Schlüssellänge an keine Stelle.",
+            "conflictsNote": "widerspricht festen Buchstaben"
+          },
+          "alphabet": {
+            "title": "Welches Alphabet?",
+            "hint": "Vielleicht hat der Absender das Alphabet durchmischt, etwa mit einem Schlüsselwort. Das Werkzeug prüft jeden Teiltext bei seiner besten Verschiebung gegen Englisch. Mit dem richtigen Alphabet liest sich jeder Teiltext wie Englisch, mit einem falschen keiner.",
+            "knownLabel": "Alphabet, falls bekannt",
+            "fits": "Dieses Alphabet passt: Jeder Teiltext stimmt mit Englisch überein.",
+            "mixed": "Dieses Alphabet passt nicht. Der Absender hat wohl ein gemischtes Alphabet benutzt. Rekonstruiere es aus dem Geheimtext.",
+            "noVerdict": "Zu wenige Buchstaben pro Teiltext, um das Alphabet zu beurteilen.",
+            "unsupported": "Die Häufigkeitstabellen sind englisch. Prüfen lassen sich nur Umordnungen der 26 englischen Buchstaben. Rekonstruiere das Alphabet stattdessen aus dem Geheimtext.",
+            "fitScore": "Abweichung {{score}}",
+            "useKnown": "Dieses Alphabet nutzen",
+            "recover": "Rekonstruieren",
+            "learn": {
+              "mixedTitle": "Was ist ein gemischtes Alphabet?",
+              "mixed1": "Vigenère verschiebt jeden Buchstaben entlang eines Alphabets. Meist ist das einfach A–Z. Absender und Empfänger können aber jede Reihenfolge vereinbaren. Am häufigsten ist ein Schlüsselwortalphabet: erst das Schlüsselwort, dann die übrigen Buchstaben der Reihe nach.",
+              "plainLabel": "normal",
+              "keywordLabel": "Schlüsselwort KRYPTOS",
+              "mixed2": "Bei einem gemischten Alphabet passt das Häufigkeitsdiagramm im Schritt „Schlüsselbuchstaben“ nie, egal wie du es drehst. Die Balken stehen in falscher Reihenfolge und sind nicht nur verschoben. Deshalb musst du zuerst das Alphabet finden.",
+              "fitTitle": "Wie wird die Passung beurteilt?",
+              "fit": "Für jeden Teiltext probiert das Werkzeug alle 26 Verschiebungen entlang des Alphabets oben. Es behält die, die den englischen Buchstabenhäufigkeiten am nächsten kommt. Liegt selbst die beste Verschiebung jedes Teiltexts weit von Englisch entfernt, ist es nicht das Alphabet des Absenders. Der Abweichungswert ist dieser mittlere Abstand: Unter 1,4 passt das Alphabet."
+            }
+          },
+          "recovery": {
+            "title": "Alphabet rekonstruieren",
+            "hint": "Wähle zwei Teiltexte. Klicke einen Buchstaben im ersten Teiltext an. Dann klicke den Buchstaben im zweiten an, der für denselben Klartextbuchstaben steht. Häufige Buchstaben gehören zu häufigen. Jede Verknüpfung setzt zwei Buchstaben auf die Alphabetscheibe. Verknüpfungen fügen sich zum ganzen Alphabet zusammen.",
+            "firstColumn": "Erster Teiltext",
+            "secondColumn": "Zweiter Teiltext",
+            "columnHead": "Teiltext {{index}}",
+            "pickLetter": "Klicke einen Buchstaben im ersten Teiltext an.",
+            "pickPartner": "Klicke jetzt den Buchstaben im zweiten Teiltext an, der für denselben Klartextbuchstaben steht wie {{letter}}.",
+            "predicted": "Laut Scheibe gehört {{letter}} hier schon zu {{partner}}.",
+            "ringLabel": "Die Alphabetscheibe ({{placed}} von 26 platziert)",
+            "looseLabel": "Nicht platziert",
+            "meterLabel": "Liest sich wie Englisch",
+            "remove": "Diese Verknüpfung entfernen",
+            "conflicts": "Verknüpfungen, die der Scheibe widersprechen: {{count}}. Entferne sie oder die Verknüpfungen, mit denen sie kollidieren.",
+            "recovered": "Rekonstruiertes Alphabet:",
+            "keyword": "Ein Schlüsselwortalphabet mit dem Schlüsselwort {{keyword}}.",
+            "standard": "Doch das normale Alphabet A–Z.",
+            "unstraightened": "Kein Schlüsselwort erkennbar. Die Scheibe funktioniert trotzdem, nur lautet der Schlüssel anders.",
+            "learn": {
+              "whyTitle": "Warum das funktioniert",
+              "why0": "Zuerst wird der Text nach der Schlüssellänge in Teiltexte zerlegt. Bei einem Schlüssel aus 3 Buchstaben enthält Teiltext 1 die Buchstaben 1, 4, 7 …, Teiltext 2 die Buchstaben 2, 5, 8 … und so weiter. Die Verschlüsselung hat zwei Schichten: das geheime Alphabet und die Verschiebung durch den Schlüssel. Innerhalb eines Teiltexts sind beide für jeden Buchstaben gleich. Zusammen wirken sie wie ein fester Buchstabentausch: Jedes E in Teiltext 1 wird zum selben Geheimtextbuchstaben. Ein Tausch benennt Buchstaben um, ändert aber nicht, wie oft sie vorkommen. Der häufigste Geheimtextbuchstabe eines Teiltexts ist also wahrscheinlich immer noch E. Deshalb musst du den Text zuerst zerlegen. Mischst du die Teiltexte, wird aus E gleich mehrere Buchstaben.",
+              "why1": "Jeder Teiltext wird entlang desselben geheimen Alphabets verschoben, nur um einen anderen Betrag. Ein Klartextbuchstabe wird in zwei Teiltexten also zu verschiedenen Geheimtextbuchstaben. Im geheimen Alphabet liegen diese aber immer gleich weit auseinander. Ein Beispiel:",
+              "figure": {
+                "plain": "Klartext",
+                "first": "Teiltext 1",
+                "second": "Teiltext 2"
+              },
+              "why2": "Q–M, G–E und J–H liegen im Alphabet des Absenders je 24 Schritte auseinander. Du kennst dieses Alphabet noch nicht, brauchst es aber auch nicht. Jedes Paar, das du findest, sagt: „Diese zwei Buchstaben liegen einen festen Abstand auseinander.“ Verknüpfst du genug Paare, findet jeder Buchstabe seinen Platz auf einer Scheibe mit 26 Feldern.",
+              "why3": "Paare findest du über die Häufigkeit. Der häufigste Buchstabe in Teiltext 1 und der häufigste in Teiltext 2 stehen wahrscheinlich beide für E. Die zweithäufigsten stehen wahrscheinlich beide für T, und so weiter.",
+              "howTitle": "So gehst du vor",
+              "how1": "Behalte die beiden vorgeschlagenen Teiltexte, es sind die längsten. Klicke links den häufigsten Buchstaben an, dann rechts den häufigsten. Das ist deine erste Verknüpfung.",
+              "how2": "Arbeite dich die Listen hinunter: zweiter mit zweitem, dritter mit drittem. Die Scheibe füllt sich dabei.",
+              "how3": "Eine rote Verknüpfung widerspricht den anderen, also ist eine davon falsch. Entferne die, bei der du dir weniger sicher warst.",
+              "how4": "Wechsle nach etwa acht Verknüpfungen den zweiten Teiltext. Neue Teiltexte erreichen Buchstaben, an die das erste Paar nicht herankommt.",
+              "how5": "Seltene Buchstaben lassen sich schwer zuordnen. Setze die letzten von Hand oder lass sie weg. Der nächste Schritt funktioniert auch mit Lücken bei seltenen Buchstaben.",
+              "readMore": "Ausführliche Erklärung lesen",
+              "practice": "Am Übungskryptogramm ausprobieren",
+              "rotatedTitle": "Warum wirkt mein Alphabet gedreht oder durcheinander?",
+              "rotated": "Verknüpfungen verraten nur Abstände. Die Scheibe hat daher keinen festen Anfang, keine feste Richtung und keine feste Schrittweite. Jede Drehung, gelesen über jedes 1., 3., 5. … Feld, entschlüsselt den Text genauso gut, nur mit einem anderen Schlüssel. Ergibt eine dieser Lesarten ein Schlüsselwortalphabet, zeigt das Werkzeug diese an. Sonst bleibt die Scheibe, wie du sie gebaut hast.",
+              "how6": "Mit der Vorschau zeigt jeder Buchstabe rechts, wie gut er passt: ○○○ unwahrscheinlich, ●○○ plausibel, ●●○ bisher am besten, ●●● klar am besten. ✕ heißt, er kollidiert. Am Anfang erscheinen keine Punkte. Die Scheibe braucht erst ein paar Buchstaben, bevor sie prüfen kann."
+            },
+            "coach": {
+              "firstLink": "Fang hier an: {{from}} ist der häufigste Buchstabe in Teiltext {{first}}, {{to}} der häufigste in Teiltext {{second}}. Beide stehen wahrscheinlich für E. Klicke links {{from}} an, dann rechts {{to}}.",
+              "nextLink": "Weiter: Verknüpfe {{from}} (Teiltext {{first}}) mit {{to}} (Teiltext {{second}}), den nächsten Buchstaben nach Häufigkeit. Die leuchtenden Buchstaben rechts sind weitere wahrscheinliche Partner.",
+              "conflict": "Die Verknüpfung {{link}} widerspricht der Scheibe. Eine der kollidierenden Verknüpfungen ist falsch. Entferne die, bei der du dir weniger sicher bist, oder klicke auf Rückgängig.",
+              "switchPair": "Dieses Paar ist gut ausgeschöpft. Wechsle den zweiten Teiltext zu Teiltext {{slice}}. Seine Buchstaben erreichen Felder, an die dieses Paar nicht herankommt.",
+              "leftovers": "Fast geschafft: Noch {{count}} seltene Buchstaben übrig. Wähle einen unter „Nicht platziert“ und klicke ein leeres Feld an. Oder mach weiter, seltene Buchstaben zählen kaum.",
+              "done": "Die Scheibe ist vollständig. Prüfe die Englisch-Anzeige und mach dann mit den Schlüsselbuchstaben weiter.",
+              "conflictWeakest": "Die Verknüpfung {{link}} widerspricht der Scheibe. Wahrscheinlich ist {{weakest}} schuld: Seine zwei Buchstaben unterscheiden sich am stärksten in der Häufigkeit. Entferne sie oder klicke auf Rückgängig."
+            },
+            "progress": {
+              "firstLink": "Erste Verknüpfung",
+              "sixPlaced": "Sechs Buchstaben platziert",
+              "secondPair": "Ein zweites Teiltextpaar",
+              "complete": "Scheibe vollständig"
+            },
+            "chip": {
+              "link": "{{from}} (Teiltext {{fromSlice}}) ↔ {{to}} (Teiltext {{toSlice}})",
+              "place": "{{letter}} → Feld {{slot}}",
+              "applied": "Auf der Scheibe platziert.",
+              "pending": "Wartet: Keiner ihrer Buchstaben steht schon auf der Scheibe. Sie greift, sobald eine Verknüpfung sie erreicht.",
+              "conflict": "Widerspricht der Scheibe: Entferne sie oder die Verknüpfung, mit der sie kollidiert."
+            },
+            "showPositions": "Feldnummern zeigen",
+            "hidePositions": "Feldnummern ausblenden",
+            "meterBand": {
+              "low": "bisher zufällig",
+              "mid": "wird besser",
+              "high": "liest sich wie Englisch"
+            },
+            "chains": {
+              "title": "Deine bisherigen Ketten",
+              "pair": "Teiltexte {{from}} → {{to}}",
+              "legend": "Jeder Pfeil ist eine Verknüpfung. Der Buchstabe links (Teiltext {{from}}) und der rechts (Teiltext {{to}}) stehen für denselben Klartextbuchstaben. Im geheimen Alphabet liegen sie deshalb immer gleich weit auseinander. Die Streifen wachsen und verbinden sich, während du verknüpfst. Ein durchgezogener Streifen steht schon auf der Scheibe, ein gestrichelter wartet auf eine passende Verknüpfung.",
+              "onRing": "Auf der Scheibe: Eine Verknüpfung platziert diese Buchstaben bereits.",
+              "waiting": "Noch nicht auf der Scheibe: Verknüpfe einen dieser Buchstaben mit einem platzierten Buchstaben. Oder verknüpfe weiter, bis ein Streifen die Scheibe erreicht.",
+              "loop": "Eine geschlossene Schleife: Die Kette ist zu ihrem Anfang zurückgekehrt."
+            },
+            "preview": {
+              "level0": "Unwahrscheinlich: Die Häufigkeit passt nicht.",
+              "level1": "Allein nach der Häufigkeit plausibel.",
+              "level2": "Bisher am besten, gegen die Scheibe geprüft, aber noch nicht eindeutig.",
+              "level3": "Klar am besten: Die ganze Scheibe stimmt dieser Verknüpfung zu.",
+              "gain": "Würde {{count}} Buchstaben auf der Scheibe platzieren.",
+              "waits": "Würde warten: Keiner ihrer Buchstaben steht schon auf der Scheibe.",
+              "clash": "Kollision: Widerspricht deinen bisherigen Verknüpfungen.",
+              "closeCall": "Mehrere Buchstaben rechts sind so häufig wie {{letter}}. Die Häufigkeit allein entscheidet hier nicht. Verknüpfe zuerst die eindeutigsten Buchstaben ganz oben. Den Rest prüft dann die Scheibe.",
+              "unrated": "Noch zu wenige Buchstaben auf der Scheibe, um Partner zu bewerten. Verknüpfe zuerst die häufigsten Buchstaben. Kollisionen (✕) und Kettenreaktionen (+N) werden trotzdem angezeigt.",
+              "origin": "Deine erste Verknüpfung legt nur fest, wo die Scheibe beginnt. Hier passt jeder Partner, deshalb lässt sie sich noch nicht prüfen. Die nächsten Verknüpfungen mit einem neuen Teiltext testen sie.",
+              "cascade": "Kettenreaktion: Platziert außerdem {{count}} weitere Buchstaben aus wartenden Verknüpfungen."
+            },
+            "shortSlices": "Kurze Teiltexte: etwa {{count}} Buchstaben pro Teiltext. Bei dieser Länge liegt die Zuordnung nach Häufigkeit oft daneben. Rechne damit, Verknüpfungen rückgängig zu machen. Ein längerer Text hilft, ab 150 Buchstaben pro Teiltext wird es bequem."
+          }
+        },
+        "keyLengthLabels": {
+          "veryLikely": "sehr wahrscheinlich",
+          "possible": "möglich",
+          "unlikely": "unwahrscheinlich"
+        },
+        "reason": {
+          "kasiski-and-ic": "{{count}} Wiederholungsabstände durch diese Länge teilbar, Teiltexte wirken englisch (Koinzidenzindex {{ic}})",
+          "kasiski-only": "{{count}} Wiederholungsabstände durch diese Länge teilbar",
+          "ic-only": "Teiltexte wirken englisch (Koinzidenzindex {{ic}})",
+          "weak": "keine starken Hinweise auf diese Länge"
+        },
+        "tooltips": {
+          "key": "Der geheime Schlüssel. Jeder Buchstabe der Nachricht wird um den passenden Schlüsselbuchstaben verschoben. Der Schlüssel wiederholt sich über die ganze Nachricht.",
+          "alphabet": "Die Buchstaben, mit denen die Chiffre arbeitet. Füge beliebige Buchstaben ein. Das Werkzeug schreibt sie groß und entfernt Doppelte. Standard ist das englische Alphabet.",
+          "unknownKey": "Kreuze das an, wenn du den Schlüssel nicht kennst. Darunter öffnet sich ein geführter Knacker. Er hilft dir Schritt für Schritt, erst die Schlüssellänge und dann jeden Schlüsselbuchstaben zu finden.",
+          "toggle": {
+            "highlightRepeats": "Färbt wiederholte Buchstabengruppen im Text. Ihre Abstände geben Hinweise auf die Schlüssellänge.",
+            "showGaps": "Zeigt neben jeder Gruppe die Abstände zwischen wiederholten Folgen.",
+            "partnerHints": "Hebt Buchstaben im zweiten Teiltext hervor, deren Häufigkeit zum gewählten Buchstaben passt.",
+            "mergedIC": "Misst, wie englisch die Teiltexte wirken, wenn sie auf der Scheibe neu ausgerichtet sind.",
+            "coach": "Zeigt Hinweise zum nächsten Schritt und öffnet die Erklärungen. Auf „mittel“ und „schwer“ aus.",
+            "linkPreview": "Bewertet nach der Wahl eines Buchstabens jeden Partner: Punkte ● zeigen, wie gut er zu Häufigkeiten und Scheibe passt. +N nennt die Buchstaben, die er platzieren würde, ✕ eine Kollision. Auf „mittel“ und „schwer“ aus."
+          },
+          "keyLengthCards": "Wahrscheinliche Schlüssellängen, sortiert nach zwei Signalen: Abstände wiederholter Folgen und wie englisch die Teiltexte wirken. Klicke eine Karte an, um sie zu wählen.",
+          "otherLength": "Gib eine Schlüssellänge von Hand ein, wenn keine der vorgeschlagenen Karten passt.",
+          "sliceTabs": "Bei einer Schlüssellänge N zerfällt der Text in N Teiltexte. Alle Buchstaben eines Teiltexts werden um denselben Schlüsselbuchstaben verschoben. Klicke einen Reiter an, um diesen Teiltext zu bearbeiten.",
+          "keyStrip": "Dein Schlüssel, während du ihn aufbaust. Klicke ein Feld an, um zu seinem Teiltext zu springen. Tippe einen Buchstaben, um die Wahl des Diagramms zu ersetzen. Leere ein Feld, um es zurückzusetzen.",
+          "cribInput": "Vermutest du ein Wort im Klartext, berechnet das Werkzeug die passenden Schlüsselbuchstaben. Das geschieht für jede Position, an der das Wort passt.",
+          "apply": "Füllt die leeren Schlüsselfelder mit den Buchstaben, die diese Position nahelegt. Bereits anders gesetzte Buchstaben werden nie überschrieben.",
+          "alphabetMode": "Behalte das Alphabet oben oder rekonstruiere das Alphabet des Absenders aus dem Geheimtext selbst.",
+          "columnPair": "Die zwei Teiltexte, die du vergleichst. Jedes Paar funktioniert. Teiltexte mit vielen Buchstaben liefern klarere Häufigkeiten.",
+          "linkBoard": "Die Buchstaben jedes Teiltexts, die häufigsten zuerst. Leuchtende Buchstaben sind nach Häufigkeit wahrscheinliche Partner. Ein umrahmter Buchstabe ist der, den die Scheibe schon vorhersagt.",
+          "ring": "Dein Alphabet, während es entsteht. Es ist nur bis auf Drehung und Schrittweite bekannt. Jede solche Lesart entschlüsselt den Text, nur mit einem anderen Schlüssel.",
+          "placeLetter": "Buchstaben, die keine Verknüpfung erreicht hat, oft seltene. Wähle einen aus und klicke dann ein leeres Feld der Scheibe an.",
+          "mergedIC": "Alle Teiltexte, auf der Scheibe neu ausgerichtet und gemeinsam gemessen. Nahe 0,066 heißt Englisch, nahe 0,038 steckt irgendwo eine falsche Verknüpfung.",
+          "fitScore": "Mittlerer Abstand von Englisch über alle Teiltexte, jeder bei seiner besten Verschiebung. Niedriger ist besser, unter 1,4 gilt als passend.",
+          "chains": "Alle deine Verknüpfungen, geordnet nach Teiltextpaar. Zeigt den Fortschritt, noch bevor die Scheibe die Buchstaben platzieren kann."
+        },
+        "hints": {
+          "toggles": {
+            "highlightRepeats": "Wiederholte Folgen hervorheben",
+            "showGaps": "Abstände zwischen Wiederholungen zeigen",
+            "partnerHints": "Partnerbuchstaben vorschlagen",
+            "mergedIC": "Englisch-Anzeige zeigen",
+            "coach": "Schritt für Schritt anleiten",
+            "linkPreview": "Verknüpfungen vorab bewerten"
+          }
+        }
+      }
+    },
+    "playfair": {
+      "title": "Playfair-Verschlüsselung",
+      "short_title": "Playfair",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "digraphs": "Bigramme",
+            "improve": "Quadrat verbessern",
+            "done": "Fertig"
+          }
+        },
+        "start": {
+          "title": "Angriff starten",
+          "keywordPlaceholder": "bekanntes Schlüsselwort, falls vorhanden",
+          "startButton": "Mit Schlüsselwort starten",
+          "randomButton": "Mit Zufallsquadrat starten"
+        },
+        "digraphs": {
+          "title": "Bigrammhäufigkeiten",
+          "observed": "Am häufigsten im Geheimtext:",
+          "englishCommon": "Am häufigsten im Englischen:"
+        },
+        "improve": {
+          "score": "Ähnlichkeit mit Englisch: {{score}}/100",
+          "improveButton": "Einen Schritt verbessern",
+          "autoButton": "Wiederholt verbessern",
+          "noImprovement": "Kein einzelner Tausch verbessert den Wert mehr. Besser wird das Quadrat mit Hill-Climbing nicht. Tausche von Hand oder starte neu.",
+          "swapHint": "Klicke auf zwei Felder, um sie von Hand zu tauschen. Jeder Tausch lässt sich rückgängig machen."
+        },
+        "done": {
+          "keyLabel": "Gefundener Schlüssel (das Quadrat zeilenweise gelesen):"
+        },
+        "tooltips": {
+          "startKeyword": "Ein Schlüsselwort, das du im Quadrat vermutest. Optional: Zufallsquadrate funktionieren auch.",
+          "improve": "Probiert jeden Feldertausch und behält den besten. Achte auf die Vorschau: Liest sie sich wie Englisch, hörst du auf.",
+          "auto": "Wiederholt Verbesserungsschritte, bis sich nichts mehr verbessert. Von Hand schwerer rückgängig zu machen, aber jeder Durchgang bleibt in der Vorschau sichtbar."
+        }
+      }
+    },
+    "adfgvx": {
+      "title": "ADFGVX-Chiffre",
+      "short_title": "ADFGVX",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "variantLabel": "Variante",
+      "variants": {
+        "adfgx": "ADFGX (1918)",
+        "adfgvx": "ADFGVX (1918)"
+      },
+      "squareKeyLabel": "Quadratschlüssel",
+      "transpositionKeyLabel": "Transpositionsschlüssel",
+      "unknownKeys": "Schlüssel unbekannt",
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "keyLength": "Schlüssellänge",
+            "columns": "Spalten",
+            "square": "Quadrat"
+          },
+          "useKey": "Ergebnis übernehmen",
+          "keyLength": {
+            "otherLabel": "Andere Länge:",
+            "otherPlaceholder": "4–12"
+          },
+          "columns": {
+            "hint": "Der Geheimtext besteht aus K gleich langen Stücken, eines je Transpositionsspalte, in Schlüsselreihenfolge gelesen. Ordne die Stücke den Plätzen im Gitter zu: Klicke auf zwei Chips, um sie zu tauschen. Tauschst du die beiden Chips eines Paares, kehrt sich das Paar um.",
+            "splitInfo": "Aufgeteilt in {{columns}} Spalten zu {{rows}} Zeichen.",
+            "slotLabel": "Platz {{index}} ← Stück {{chunk}}",
+            "chunkLabel": "Stück {{index}}",
+            "autoArrange": "Automatisch anordnen",
+            "pairQuality": "Paar {{pair}}"
+          },
+          "square": {
+            "assign": "Ordne dem Zeichen {{symbol}} einen Buchstaben zu:",
+            "clear": "Löschen",
+            "cribLabel": "Wahrscheinliches Wort:",
+            "cribPlaceholder": "z. B. ATTACK",
+            "cribAt": "Treffer an Position {{position}}",
+            "cribApply": "Anwenden",
+            "yourKeys": "Deine gefundenen Schlüssel",
+            "squareKey": "Quadratschlüssel (zeilenweise gelesen):",
+            "transpositionKey": "Transpositionsschlüssel:"
+          }
+        },
+        "tooltips": {
+          "keyLengthCards": "Mögliche Spaltenzahlen, sortiert danach, wie stark die Spalten zusammenpassen. Ein Hinweis, kein Urteil: Bleibt die Vorschau Kauderwelsch, probiere eine andere.",
+          "otherLength": "Probiere eine beliebige Spaltenzahl von 4 bis 12.",
+          "autoSuggest": "Füllt die Anordnung neu mit der stärksten Paarung, die die Statistik findet.",
+          "toggle": {
+            "autoSuggest": "Bietet die statistisch beste Spaltenanordnung als Ausgangspunkt an."
+          },
+          "assignLetter": "Wähle den Klartextbuchstaben für dieses Zeichen oder lösche ihn.",
+          "cribInput": "Ein Wort, das du in der Nachricht erwartest. Treffer berücksichtigen deine bisherigen Zuordnungen.",
+          "symbolChart": "Die Zeichen des Geheimtexts, sobald die Spalten angeordnet sind. Klicke auf ein Zeichen, um ihm einen Klartextbuchstaben zuzuordnen. Die Zahl zeigt, wie oft es vorkommt."
+        },
+        "hints": {
+          "toggles": {
+            "autoSuggest": "Spaltenanordnung vorschlagen"
+          }
+        }
+      }
+    },
+    "cracker": {
+      "inputLabel": "Geheimtext zum Knacken",
+      "grid": {
+        "moveLeft": "Diese Spalte einen Schritt nach links schieben",
+        "moveRight": "Diese Spalte einen Schritt nach rechts schieben"
+      },
+      "hints": {
+        "title": "Hinweise",
+        "presets": {
+          "easy": "Leicht",
+          "medium": "Mittel",
+          "hard": "Schwer",
+          "custom": "Eigene"
+        },
+        "toggles": {
+          "confidenceBars": "Sicherheitsbalken zeigen",
+          "englishReference": "Englische Referenz zeigen",
+          "matchScore": "Übereinstimmung zeigen",
+          "mostLikelyGlow": "Wahrscheinlichsten Kandidaten hervorheben",
+          "livePreview": "Live-Vorschau des Klartexts",
+          "cribs": "Feld für wahrscheinliche Wörter"
+        }
+      },
+      "tooltips": {
+        "hintPresets": "Wie viel Hilfe das Werkzeug gibt: „Leicht“ zeigt alles, bei „Schwer“ denkst du selbst.",
+        "undo": "Nimmt die letzte Zuordnung zurück. Dabei geht nichts kaputt.",
+        "redo": "Stellt die Zuordnung wieder her, die du gerade zurückgenommen hast.",
+        "chartArrows": "Drehe das Diagramm mit den Tasten oder den Pfeiltasten. Die Drehung ist der Schlüsselbuchstabe.",
+        "matchScore": "Wie englisch die aktuelle Drehung aussieht (Chi-Quadrat-Wert).",
+        "back": "Einen Schritt zurück. Dabei geht nichts kaputt.",
+        "next": "Nächster Schritt.",
+        "skip": "Verlässt den Knacker, ohne etwas zu übernehmen.",
+        "useThisKey": "Trägt den gefundenen Schlüssel in die Schlüsselfelder ein.",
+        "toggle": {
+          "confidenceBars": "Zeigt, wie stark jeder Kandidat ist.",
+          "englishReference": "Zeigt die englischen Häufigkeiten neben den beobachteten Balken.",
+          "matchScore": "Zeigt den Zahlenwert für die Ähnlichkeit mit Englisch.",
+          "mostLikelyGlow": "Hebt die statistisch beste Drehung hervor.",
+          "livePreview": "Zeigt die teilweise entschlüsselte Nachricht, während du arbeitest.",
+          "cribs": "Sucht nach einem wahrscheinlichen Wort und setzt seine Buchstaben auf einmal ein."
+        }
+      },
+      "wizard": {
+        "back": "Zurück",
+        "next": "Weiter",
+        "skip": "Analyse überspringen",
+        "useKey": "Ergebnis übernehmen",
+        "inputChanged": "Der Geheimtext hat sich geändert. Die Analyse beginnt von vorn.",
+        "previewTitle": "Bisher entschlüsselt",
+        "warnings": {
+          "shortText": "Kurze Texte lassen sich unzuverlässig knacken. Ab 100 Buchstaben sind die Ergebnisse verlässlich.",
+          "shortSlice": "Weniger als 20 Buchstaben in diesem Teiltext. Trau dem Vorschlag nicht zu sehr."
+        },
+        "keyLetters": {
+          "keyLetter": "Schlüsselbuchstabe"
+        },
+        "match": "Übereinstimmung: {{score}} %"
+      },
+      "assignment": {
+        "undo": "Rückgängig",
+        "redo": "Wiederholen",
+        "clearAll": "Alles löschen",
+        "clickCell": "Klicke auf ein Feld und wähle dann seinen Buchstaben",
+        "suggestion": "Probiere {{suggestion}}",
+        "clear": "Löschen",
+        "conflict": "{{letter}} ist schon einem anderen Zeichen zugeordnet. Eine der beiden Zuordnungen muss sich ändern."
+      },
+      "candidate": {
+        "matchScore": "Übereinstimmung: {{score}} %"
+      },
+      "combinations": {
+        "title": "Wiederkehrende Kombinationen",
+        "hint": "{{count}}-mal gesehen, vielleicht {{candidates}}",
+        "tripletsTitle": "Wiederkehrende Trigramme",
+        "doublesTitle": "Doppelte Zeichen"
+      },
+      "squareDecipher": {
+        "squareLabel": "Das Quadrat nach deinem Stand",
+        "chartTooltip": "Die Zeichen des Geheimtexts, die häufigsten zuerst. Klicke auf ein Zeichen, um es auszuwählen. Die Zahl zeigt, wie oft es vorkommt.",
+        "cribLabel": "Wahrscheinliches Wort:",
+        "cribTooltip": "Ein Wort, das du in der Nachricht erwartest. Treffer berücksichtigen deine bisherigen Zuordnungen.",
+        "cribPlaceholder": "z. B. ATTACK",
+        "cribAt": "Treffer an Position {{position}}",
+        "cribApply": "Anwenden",
+        "englishness": "Ähnlichkeit deines Entwurfs mit Englisch: {{score}} %"
+      }
+    },
+    "assignment": {
+      "clickCell": "Klicke auf ein Feld und wähle den Klartextbuchstaben, für den es deiner Meinung nach steht.",
+      "suggestion": "vielleicht {{suggestion}}?",
+      "clear": "Löschen",
+      "conflict": "{{letter}} ist mehr als einem Zeichen zugeordnet. Eine Substitution ordnet jedem Geheimtextzeichen genau einen Buchstaben zu."
+    },
+    "pigpen": {
+      "title": "Freimaurer-Chiffre",
+      "short_title": "Freimaurer",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Symbolnachricht",
+      "deleteKey": "Löschen",
+      "variants": {
+        "masonic": "Freimaurer (klassisch)",
+        "rosicrucian": "Rosenkreuzer",
+        "templar": "Templer"
+      }
+    },
+    "polybius": {
+      "title": "Polybios-Chiffre",
+      "short_title": "Polybios",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "squareKeyLabel": "Quadratschlüssel",
+      "settings": {
+        "keyword_placeholder": "Schlüsselwort (optional)",
+        "spaced": "Paare mit Leerzeichen trennen",
+        "squareHint": "Das Quadrat: Das markierte Feld (mit Zeile und Spalte) ist der letzte Buchstabe der Ausgabe."
+      },
+      "cracker": {
+        "hints": {
+          "toggles": {
+            "suggestions": "Buchstabenvorschläge zeigen"
+          }
+        },
+        "tooltips": {
+          "toggle": {
+            "suggestions": "Schlägt für jedes freie Feld einen Buchstaben vor. Nur ein Hinweis, nie eine Zuordnung."
+          }
+        },
+        "wizard": {
+          "steps": {
+            "square": "Quadrat"
+          },
+          "square": {
+            "hint": "Jedes Ziffernpaar bezeichnet ein Feld des unbekannten Quadrats. Ordne Buchstaben nach Häufigkeit zu, die Paare reichen von 11 bis 55."
+          }
+        }
+      }
+    },
+    "nihilist": {
+      "title": "Nihilisten-Chiffre",
+      "short_title": "Nihilisten",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "squareKeyLabel": "Quadratschlüssel",
+      "keyLabel": "Schlüsselwort",
+      "settings": {
+        "square_placeholder": "Schlüsselwort des Quadrats (optional)",
+        "key_placeholder": "Schlüsselwort",
+        "spaced": "Zahlen mit Leerzeichen trennen",
+        "squareHint": "Das Quadrat, aus dem die Koordinaten stammen."
+      },
+      "cracker": {
+        "hints": {
+          "toggles": {
+            "greyImpossible": "Unmögliche Schlüsselzahlen ausgrauen",
+            "suggestions": "Buchstaben nach Häufigkeit vorschlagen"
+          }
+        },
+        "tooltips": {
+          "toggle": {
+            "greyImpossible": "Nur im Modus „Leicht“: Schlüsselzahlen, die zu keinem Wert dieser Spalte passen, sind schon vorher ausgegraut.",
+            "suggestions": "Zeigt unter jedem freien Feld den nächsten unbenutzten Buchstaben der englischen Häufigkeitsfolge als sanften Vorschlag."
+          }
+        },
+        "wizard": {
+          "steps": {
+            "length": "Schlüssellänge",
+            "key": "Schlüsselzahlen",
+            "square": "Quadrat",
+            "done": "Fertig"
+          },
+          "length": {
+            "hint": "Die Folge hat {{count}} Zahlen. Ein sich wiederholender Schlüssel hinterlässt periodische Spuren. Wähle die Periode, die die Karten am höchsten einstufen.",
+            "tooShort": "Zu wenige Zahlen für eine Periodenanalyse. Füge ein längeres Kryptogramm ein."
+          },
+          "key": {
+            "hint": "Eine Schlüsselzahl pro Spalte. Probiere eine Zahl und beobachte die Spalte: Werte, deren Differenz im Quadrat bleibt, werden grün, die anderen rot.",
+            "column": "Spalte {{current}} von {{total}}",
+            "feedback": "Grün: Die Differenz liegt im Quadrat. Rot: außerhalb, also falsche Schlüsselzahl."
+          },
+          "square": {
+            "hint": "Ohne Schlüssel bleibt eine einfache Polybios-Substitution. Ordne Buchstaben nach Häufigkeit zu, die Paare reichen von 11 bis 55.",
+            "squareLabel": "Das Quadrat nach deinem Stand",
+            "englishness": "Ähnlichkeit deines Entwurfs mit Englisch: {{score}} %"
+          },
+          "done": {
+            "hint": "Alles, was du festgelegt hast, an einem Ort.",
+            "square": "Gefundenes Quadrat",
+            "keyLabel": "Additiver Schlüssel",
+            "keyword": "Das Quadrat ergibt ein Schlüsselwort: {{keyword}}",
+            "incomplete": "Noch sind nicht alle Felder entschieden. Ordne die übrigen Paare in Schritt 3 zu."
+          }
+        }
+      }
+    },
+    "saknussemm": {
+      "title": "Saknussemm-Chiffre",
+      "short_title": "Saknussemm",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "clusterWidthLabel": "{{count}} Buchstaben pro Gruppe",
+        "clustersPerLineLabel": "{{count}} Gruppen pro Zeile",
+        "parchmentButton": "Pergament laden"
+      }
+    },
+    "beaufort": {
+      "title": "Beaufort-Chiffre",
+      "short_title": "Beaufort",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "cracker": {
+        "keyLabel": "Schlüssel",
+        "alphabetLabel": "Alphabet",
+        "wizard": {
+          "steps": {
+            "keyLength": "Schlüssellänge",
+            "alphabet": "Alphabet",
+            "recovery": "Alphabet rekonstruieren",
+            "keyLetters": "Schlüsselbuchstaben",
+            "done": "Fertig"
+          },
+          "repeats": {
+            "title": "Wiederholte Folgen",
+            "gapsLabel": "Abstände",
+            "none": "Keine wiederholten Folgen gefunden. Nutze stattdessen die Karten mit den Schlüssellängen unten.",
+            "emptyInput": "Füge zuerst den Geheimtext ein."
+          },
+          "keyLength": {
+            "otherLabel": "Andere Länge",
+            "otherPlaceholder": "1-20",
+            "selected": "Ausgewählt"
+          },
+          "keyLetters": {
+            "sliceLabel": "Teiltext {{index}} von {{total}}",
+            "lockedPrefix": "fest:",
+            "allLocked": "Alle Buchstaben sind gesetzt. Weiter zum nächsten Schritt.",
+            "manualTag": "manuell",
+            "yourKey": "Dein Schlüssel",
+            "keyHint": "Tippe einen Buchstaben, um ihn zu ersetzen. Lösche ihn, um das Feld freizugeben.",
+            "suggestedTag": "Vorschlag"
+          },
+          "cribs": {
+            "title": "Wahrscheinliche Wörter",
+            "inputLabel": "Wort, das du in der Nachricht vermutest",
+            "inputPlaceholder": "z. B. ATTACK",
+            "apply": "Übernehmen",
+            "noMatches": "Das Wort passt bei dieser Schlüssellänge nirgends.",
+            "conflictsNote": "widerspricht festen Buchstaben"
+          },
+          "alphabet": {
+            "title": "Welches Alphabet?",
+            "hint": "Vielleicht hat der Absender das Alphabet umgeordnet, etwa mit einem Schlüsselwort. Der Knacker vergleicht jeden Teiltext bei seiner besten Verschiebung mit Englisch. Mit dem richtigen Alphabet sieht jeder Teiltext wie Englisch aus, mit einem falschen keiner.",
+            "knownLabel": "Alphabet, falls bekannt",
+            "fits": "Dieses Alphabet passt: Jeder Teiltext stimmt mit Englisch überein.",
+            "mixed": "Dieses Alphabet passt nicht. Wahrscheinlich hat der Absender ein gemischtes Alphabet benutzt. Rekonstruiere es aus dem Geheimtext.",
+            "noVerdict": "Zu wenige Buchstaben pro Teiltext, um das Alphabet zu beurteilen.",
+            "unsupported": "Die Häufigkeitstabellen sind englisch. Prüfen lassen sich nur Umordnungen der 26 englischen Buchstaben. Rekonstruiere das Alphabet stattdessen aus dem Geheimtext.",
+            "fitScore": "Abweichung {{score}}",
+            "useKnown": "Dieses Alphabet nutzen",
+            "recover": "Rekonstruieren",
+            "learn": {
+              "mixedTitle": "Was ist ein gemischtes Alphabet?",
+              "mixed1": "Beaufort verschiebt jeden Buchstaben entlang eines Alphabets. Meist ist das einfach A–Z. Absender und Empfänger können aber jede Reihenfolge vereinbaren. Am häufigsten ist ein Schlüsselwortalphabet: erst das Schlüsselwort, dann die übrigen Buchstaben der Reihe nach.",
+              "plainLabel": "normal",
+              "keywordLabel": "Schlüsselwort KRYPTOS",
+              "mixed2": "Bei einem gemischten Alphabet passt das Häufigkeitsdiagramm im Schritt „Schlüsselbuchstaben“ nie, egal wie du es drehst. Die Balken stehen in falscher Reihenfolge, sie sind nicht nur verschoben. Deshalb musst du zuerst das Alphabet finden.",
+              "fitTitle": "Wie wird die Passung beurteilt?",
+              "fit": "Für jeden Teiltext probiert der Knacker alle 26 Verschiebungen entlang des Alphabets oben. Er behält die, die den englischen Buchstabenhäufigkeiten am nächsten kommt. Liegt selbst die beste Verschiebung jedes Teiltexts weit von Englisch entfernt, ist es nicht das Alphabet des Absenders. Die Abweichung ist dieser mittlere Abstand: Unter 1,4 passt das Alphabet."
+            }
+          },
+          "recovery": {
+            "title": "Alphabet rekonstruieren",
+            "hint": "Wähle zwei Teiltexte. Klicke auf einen Buchstaben im ersten Teiltext. Klicke dann auf den Buchstaben im zweiten, der für denselben Klartextbuchstaben steht. Häufige Buchstaben gehören zu häufigen. Jede Verknüpfung setzt zwei Buchstaben auf die Alphabetscheibe. Zusammen ergeben die Verknüpfungen das ganze Alphabet.",
+            "firstColumn": "Erster Teiltext",
+            "secondColumn": "Zweiter Teiltext",
+            "columnHead": "Teiltext {{index}}",
+            "pickLetter": "Klicke auf einen Buchstaben im ersten Teiltext.",
+            "pickPartner": "Klicke jetzt auf den Buchstaben im zweiten Teiltext, der für denselben Klartextbuchstaben steht wie {{letter}}.",
+            "predicted": "Laut Scheibe gehört {{letter}} hier bereits zu {{partner}}.",
+            "ringLabel": "Die Alphabetscheibe ({{placed}} von 26 gesetzt)",
+            "looseLabel": "Nicht platziert",
+            "meterLabel": "Sieht aus wie Englisch",
+            "remove": "Diese Verknüpfung entfernen",
+            "conflicts": "Verknüpfungen im Widerspruch zur Scheibe: {{count}}. Entferne sie oder die Verknüpfungen, mit denen sie kollidieren.",
+            "recovered": "Rekonstruiertes Alphabet:",
+            "keyword": "Ein Schlüsselwortalphabet mit dem Schlüsselwort {{keyword}}.",
+            "standard": "Doch das normale Alphabet A–Z.",
+            "unstraightened": "Kein Schlüsselwortmuster gefunden. Die Scheibe funktioniert trotzdem, nur sieht der Schlüssel anders aus.",
+            "learn": {
+              "whyTitle": "Warum das funktioniert",
+              "why0": "Zuerst wird der Text nach der Schlüssellänge in Teiltexte zerlegt. Bei einem Schlüssel mit 3 Buchstaben enthält Teiltext 1 die Buchstaben 1, 4, 7 …, Teiltext 2 die Buchstaben 2, 5, 8 … und so weiter. Die Verschlüsselung hat zwei Schichten: das geheime Alphabet und die Verschiebung durch den Schlüssel. Innerhalb eines Teiltexts sind beide für jeden Buchstaben gleich. Zusammen wirken sie wie ein fester Buchstabentausch: Jedes E in Teiltext 1 wird zum selben Geheimtextbuchstaben. Ein Tausch benennt Buchstaben um, ändert aber nicht ihre Anzahl. Der häufigste Geheimtextbuchstabe eines Teiltexts ist also wahrscheinlich immer noch E. Deshalb musst du den Text zuerst zerlegen. Mischst du die Teiltexte, wird E zu mehreren verschiedenen Buchstaben.",
+              "why1": "Jeder Teiltext wird entlang desselben geheimen Alphabets verschoben, nur um einen anderen Betrag. Ein Klartextbuchstabe wird in zwei Teiltexten also zu verschiedenen Geheimtextbuchstaben. Im geheimen Alphabet liegen diese aber immer gleich weit auseinander. Ein Beispiel:",
+              "figure": {
+                "plain": "Klartext",
+                "first": "Teiltext 1",
+                "second": "Teiltext 2"
+              },
+              "why2": "Q–M, G–E und J–H liegen im Alphabet des Absenders alle 24 Schritte auseinander. Du kennst dieses Alphabet noch nicht, brauchst es aber auch nicht. Jedes Paar, das du findest, sagt: „Diese zwei Buchstaben liegen einen festen Abstand auseinander.“ Verknüpfst du genug Paare, findet jeder Buchstabe seinen Platz auf einer Scheibe mit 26 Plätzen.",
+              "why3": "Paare findest du über die Häufigkeit. Der häufigste Buchstabe in Teiltext 1 und der häufigste in Teiltext 2 sind wahrscheinlich beide E. Die zweithäufigsten sind wahrscheinlich beide T, und so weiter.",
+              "howTitle": "So gehst du vor",
+              "how1": "Behalte die zwei vorgeschlagenen Teiltexte (die längsten). Klicke links auf den häufigsten Buchstaben, dann rechts auf den häufigsten. Das ist deine erste Verknüpfung.",
+              "how2": "Arbeite dich die Listen hinunter: zweiter mit zweitem, dritter mit drittem. Die Scheibe füllt sich dabei.",
+              "how3": "Eine rote Verknüpfung widerspricht den anderen, also ist eine davon falsch. Entferne die, bei der du dir weniger sicher warst.",
+              "how4": "Wechsle nach etwa acht Verknüpfungen den zweiten Teiltext. Neue Teiltexte erreichen Buchstaben, die das erste Paar nicht erreicht.",
+              "how5": "Seltene Buchstaben lassen sich schwer zuordnen. Setze die letzten von Hand oder lass sie weg. Der nächste Schritt funktioniert auch mit Lücken bei seltenen Buchstaben.",
+              "readMore": "Die ganze Erklärung lesen",
+              "practice": "Am Übungskryptogramm ausprobieren",
+              "rotatedTitle": "Warum wirkt mein Alphabet gedreht oder durcheinander?",
+              "rotated": "Verknüpfungen verraten nur Abstände. Die Scheibe hat also keinen natürlichen Anfang, keine Richtung und keine feste Schrittweite. Jede Drehung davon entschlüsselt den Text genauso gut, auch wenn du nur jeden 1., 3., 5. … Platz liest. Nur der Schlüssel ist dann ein anderer. Ist eine dieser Lesarten ein Schlüsselwortalphabet, zeigt das Werkzeug diese an. Sonst bleibt die Scheibe, wie du sie gebaut hast.",
+              "how6": "Mit der Vorschau zeigt jeder Buchstabe rechts, wie gut er passt: ○○○ unwahrscheinlich, ●○○ plausibel, ●●○ bisher am besten, ●●● klar am besten. ✕ bedeutet einen Widerspruch. Anfangs erscheinen keine Punkte. Die Scheibe braucht erst einige Buchstaben, bevor sie prüfen kann."
+            },
+            "coach": {
+              "firstLink": "Fang hier an: {{from}} ist der häufigste Buchstabe in Teiltext {{first}}, {{to}} der häufigste in Teiltext {{second}}. Beide stehen wahrscheinlich für E. Klicke links auf {{from}}, dann rechts auf {{to}}.",
+              "nextLink": "Als Nächstes: Verknüpfe {{from}} (Teiltext {{first}}) mit {{to}} (Teiltext {{second}}), die nächsten Buchstaben nach Häufigkeit. Die leuchtenden Buchstaben rechts sind weitere wahrscheinliche Partner.",
+              "conflict": "Die Verknüpfung {{link}} widerspricht der Scheibe. Eine der kollidierenden Verknüpfungen ist falsch. Entferne die, bei der du dir weniger sicher bist, oder klicke auf „Rückgängig“.",
+              "switchPair": "Dieses Paar ist gut ausgeschöpft. Wechsle beim zweiten Teiltext zu Teiltext {{slice}}. Seine Buchstaben erreichen Plätze, die dieses Paar nicht erreicht.",
+              "leftovers": "Fast geschafft: Noch {{count}} seltene Buchstaben übrig. Wähle einen unter „Nicht platziert“ und klicke auf einen leeren Platz. Oder mach weiter, denn seltene Buchstaben fallen kaum ins Gewicht.",
+              "done": "Die Scheibe ist vollständig. Prüfe die Englisch-Anzeige und mach dann mit den Schlüsselbuchstaben weiter.",
+              "conflictWeakest": "Die Verknüpfung {{link}} widerspricht der Scheibe. Am wahrscheinlichsten ist {{weakest}} schuld: Ihre beiden Buchstaben unterscheiden sich am stärksten in der Häufigkeit. Entferne sie oder klicke auf „Rückgängig“."
+            },
+            "progress": {
+              "firstLink": "Erste Verknüpfung",
+              "sixPlaced": "Sechs Buchstaben gesetzt",
+              "secondPair": "Ein zweites Teiltextpaar",
+              "complete": "Scheibe vollständig"
+            },
+            "chip": {
+              "link": "{{from}} (Teiltext {{fromSlice}}) ↔ {{to}} (Teiltext {{toSlice}})",
+              "place": "{{letter}} → Platz {{slot}}",
+              "applied": "Auf die Scheibe gesetzt.",
+              "pending": "Wartet: Keiner ihrer Buchstaben ist schon auf der Scheibe. Sie greift, sobald eine Verknüpfung sie erreicht.",
+              "conflict": "Widerspricht der Scheibe: Entferne sie oder die Verknüpfung, mit der sie kollidiert."
+            },
+            "showPositions": "Platznummern zeigen",
+            "hidePositions": "Platznummern ausblenden",
+            "meterBand": {
+              "low": "bisher zufällig",
+              "mid": "wird besser",
+              "high": "sieht aus wie Englisch"
+            },
+            "chains": {
+              "title": "Deine bisherigen Ketten",
+              "pair": "Teiltexte {{from}} → {{to}}",
+              "legend": "Jeder Pfeil ist eine Verknüpfung. Der linke Buchstabe (Teiltext {{from}}) und der rechte (Teiltext {{to}}) stehen für denselben Klartextbuchstaben. Im geheimen Alphabet liegen sie daher immer gleich weit auseinander. Beim Verknüpfen wachsen die Streifen und verbinden sich. Ein durchgezogener Streifen ist schon auf der Scheibe, ein gestrichelter wartet auf eine Verknüpfung, die ihn anbindet.",
+              "onRing": "Auf der Scheibe: Eine Verknüpfung setzt diese Buchstaben bereits.",
+              "waiting": "Noch nicht auf der Scheibe: Verknüpfe einen dieser Buchstaben mit einem gesetzten Buchstaben. Oder verknüpfe weiter, bis ein Streifen die Scheibe erreicht.",
+              "loop": "Eine geschlossene Schleife: Die Kette ist zu ihrem Anfang zurückgekehrt."
+            },
+            "preview": {
+              "level0": "Unwahrscheinlich: Die Häufigkeit passt nicht.",
+              "level1": "Allein nach der Häufigkeit plausibel.",
+              "level2": "Bisher am besten, mit der Scheibe geprüft, aber noch nicht eindeutig.",
+              "level3": "Klar am besten: Die ganze Scheibe stützt diese Verknüpfung.",
+              "gain": "Würde {{count}} Buchstaben auf die Scheibe setzen.",
+              "waits": "Würde warten: Keiner ihrer Buchstaben ist schon auf der Scheibe.",
+              "clash": "Widerspruch zu Verknüpfungen, die du schon gesetzt hast.",
+              "closeCall": "Mehrere Buchstaben rechts sind so häufig wie {{letter}}. Die Häufigkeit allein entscheidet hier nicht. Verknüpfe zuerst die eindeutigsten Buchstaben (die obersten). Den Rest prüft dann die Scheibe.",
+              "unrated": "Noch zu wenige Buchstaben auf der Scheibe, um Partner zu bewerten. Verknüpfe zuerst die häufigsten Buchstaben. Widersprüche (✕) und Kettenreaktionen (+N) werden trotzdem angezeigt.",
+              "origin": "Deine erste Verknüpfung legt nur fest, wo die Scheibe beginnt. Hier passt jeder Partner, deshalb lässt sie sich noch nicht prüfen. Die nächsten Verknüpfungen mit einem neuen Teiltext testen sie.",
+              "cascade": "Kettenreaktion: Setzt zusätzlich {{count}} Buchstaben aus wartenden Verknüpfungen."
+            },
+            "shortSlices": "Kurze Teiltexte: je etwa {{count}} Buchstaben. Bei dieser Länge führt die Häufigkeit oft zu falschen Paaren. Rechne also damit, Verknüpfungen zurückzunehmen. Ein längerer Text hilft, ab 150 Buchstaben pro Teiltext wird es bequem."
+          }
+        },
+        "keyLengthLabels": {
+          "veryLikely": "sehr wahrscheinlich",
+          "possible": "möglich",
+          "unlikely": "unwahrscheinlich"
+        },
+        "reason": {
+          "kasiski-and-ic": "{{count}} Wiederholungsabstände durch diese Länge teilbar, Teiltexte sehen aus wie Englisch (IC {{ic}})",
+          "kasiski-only": "{{count}} Wiederholungsabstände durch diese Länge teilbar",
+          "ic-only": "Teiltexte sehen aus wie Englisch (IC {{ic}})",
+          "weak": "keine starken Hinweise auf diese Länge"
+        },
+        "tooltips": {
+          "key": "Der geheime Schlüssel. Jeder Klartextbuchstabe wird vom passenden Schlüsselbuchstaben abgezogen. Der Schlüssel wiederholt sich über die ganze Nachricht.",
+          "alphabet": "Die Buchstaben, mit denen die Chiffre arbeitet. Füge beliebige Buchstaben ein. Das Werkzeug schreibt sie groß und entfernt Doppelte. Voreingestellt ist das englische Alphabet.",
+          "keyLengthCards": "Wahrscheinliche Schlüssellängen, sortiert nach zwei Signalen: den Abständen wiederholter Folgen und wie englisch die Teiltexte aussehen. Klicke auf eine Karte, um sie zu wählen.",
+          "otherLength": "Gib eine Schlüssellänge von Hand ein, wenn keine der vorgeschlagenen Karten passt.",
+          "sliceTabs": "Bei Schlüssellänge N zerfällt der Text in N Teiltexte. Jeder Buchstabe eines Teiltexts wird vom selben Schlüsselbuchstaben abgezogen. Klicke auf einen Reiter, um an diesem Teiltext zu arbeiten.",
+          "keyStrip": "Dein Schlüssel, während du ihn aufbaust. Klicke auf ein Feld, um zu seinem Teiltext zu springen. Tippe einen Buchstaben, um die Wahl im Diagramm zu ersetzen. Leere ein Feld, um es zurückzusetzen.",
+          "cribInput": "Vermutest du ein Wort im Klartext, berechnet der Knacker die passenden Schlüsselbuchstaben. Das geschieht an jeder Position, an der das Wort passt.",
+          "apply": "Füllt die leeren Schlüsselfelder mit den Buchstaben, die diese Position vorschlägt. Bereits anders gesetzte Buchstaben werden nie überschrieben.",
+          "alphabetMode": "Behalte das Alphabet oben oder rekonstruiere das Alphabet des Absenders aus dem Geheimtext selbst.",
+          "columnPair": "Die zwei Teiltexte, die du vergleichst. Jedes Paar funktioniert. Teiltexte mit vielen Buchstaben liefern deutlichere Häufigkeiten.",
+          "linkBoard": "Die Buchstaben jedes Teiltexts, die häufigsten zuerst. Leuchtende Buchstaben sind nach der Häufigkeit wahrscheinliche Partner. Ein umrahmter Buchstabe ist das, was die Scheibe bereits vorhersagt.",
+          "ring": "Dein Alphabet, während es entsteht. Es ist nur bis auf Drehung und Schrittweite bekannt. Jede solche Lesart entschlüsselt den Text, nur mit einem anderen Schlüssel.",
+          "placeLetter": "Buchstaben, die keine Verknüpfung erreicht hat (oft seltene). Wähle einen und klicke dann auf einen leeren Platz der Scheibe.",
+          "mergedIC": "Alle Teiltexte, auf der Scheibe neu ausgerichtet und gemeinsam gemessen. Ein Wert nahe 0,066 bedeutet Englisch, nahe 0,038 steckt irgendwo eine falsche Verknüpfung.",
+          "toggle": {
+            "partnerHints": "Hebt Buchstaben im zweiten Teiltext hervor, deren Häufigkeit zum gewählten Buchstaben passt.",
+            "mergedIC": "Misst, wie englisch die Teiltexte aussehen, wenn sie auf der Scheibe neu ausgerichtet sind.",
+            "coach": "Zeigt Tipps für den nächsten Schritt und öffnet die Erklärungen. Auf „Mittel“ und „Schwer“ aus.",
+            "linkPreview": "Bewertet nach der Wahl eines Buchstabens jeden Partner: Punkte ● zeigen, wie gut er zu Häufigkeiten und Scheibe passt, +N die Buchstaben, die er setzen würde, ✕ einen Widerspruch. Auf „Mittel“ und „Schwer“ aus."
+          },
+          "fitScore": "Mittlerer Abstand von Englisch über alle Teiltexte, jeweils bei der besten Verschiebung. Niedriger ist besser, unter 1,4 gilt als passend.",
+          "chains": "Alle deine Verknüpfungen, geordnet nach Teiltextpaar. Zeigt den Fortschritt, auch bevor die Scheibe die Buchstaben setzen kann."
+        },
+        "hints": {
+          "toggles": {
+            "partnerHints": "Partnerbuchstaben vorschlagen",
+            "mergedIC": "Englisch-Anzeige zeigen",
+            "coach": "Schritt für Schritt anleiten",
+            "linkPreview": "Vorschau der Verknüpfungen"
+          }
+        }
+      },
+      "tool": {
+        "variantLabel": "Variante",
+        "variant": {
+          "beaufort": "Beaufort",
+          "variantBeaufort": "Beaufort-Variante"
+        },
+        "tabula": {
+          "beaufort": "C = K − P: Jede Zeile liest das Alphabet rückwärts ab ihrem Schlüsselbuchstaben.",
+          "variant": "C = P − K: Jede Zeile liest das Alphabet, um ihren Schlüsselbuchstaben zurückverschoben."
+        },
+        "reciprocal": "Das klassische Beaufort ist selbstinvers. Verschlüsselst du zweimal mit demselben Schlüssel, erhältst du wieder den Klartext."
+      },
+      "tooltips": {
+        "key": "Der geheime Schlüssel. Jeder Klartextbuchstabe wird vom passenden Schlüsselbuchstaben abgezogen. Der Schlüssel wiederholt sich über die ganze Nachricht.",
+        "variant": "Das klassische Beaufort rechnet Geheimtext = Schlüssel − Klartext und ist selbstinvers. Die Variante rechnet Geheimtext = Klartext − Schlüssel und ist statistisch identisch mit Vigenère.",
+        "alphabet": "Die Buchstaben, mit denen die Chiffre arbeitet. Füge beliebige Buchstaben ein. Das Werkzeug schreibt sie groß und entfernt Doppelte. Voreingestellt ist das englische Alphabet."
+      }
+    },
+    "autokey": {
+      "title": "Autokey-Verschlüsselung",
+      "short_title": "Autokey",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "tool": {
+        "primerLabel": "Startschlüssel",
+        "streamCaption": "Der Schlüsselstrom: dein Startschlüssel (markiert), danach liefert die Nachricht selbst den Schlüssel."
+      },
+      "tooltips": {
+        "primer": "Der Startschlüssel ist das einzige Geheimnis. Ist er aufgebraucht, setzt sich der Schlüsselstrom mit dem Klartext fort. Deshalb wächst die Zeile darunter mit deinem Text."
+      },
+      "cracker": {
+        "wizard": {
+          "steps": {
+            "word": "Wort raten",
+            "drag": "Wort verschieben",
+            "unroll": "Schlüssel abrollen",
+            "done": "Fertig"
+          },
+          "word": {
+            "title": "Rate ein wahrscheinliches Wort",
+            "hint": "Bei Autokey ist der Schlüssel der Klartext selbst. Ein einziges erratenes Wort entschlüsselt die ganze Nachricht. Wähle ein Wort, das wahrscheinlich im Text steht.",
+            "suggested": "Aus der Aufgabe",
+            "primerLength": "Länge des Startschlüssels",
+            "primerHint": "wie lang der geheime Startschlüssel war (2–12)"
+          },
+          "drag": {
+            "title": "Schieb das Wort am Geheimtext entlang",
+            "hint": "Jede Position ergibt ein Schlüsselstück (Geheimtext − Vermutung). Bei Autokey ist dieses Stück Klartext, der eine Startschlüssellänge früher steht. Die lesbaren Positionen sind die richtigen. Klicke auf eine Zeile, um das Wort dort anzulegen.",
+            "likely": "sieht nach Englisch aus"
+          },
+          "unroll": {
+            "title": "Schlüssel abrollen",
+            "hint": "Der bekannte Klartext setzt sich von selbst in beide Richtungen fort. Markierte Buchstaben sind dein wahrscheinliches Wort. Am Anfang ergibt sich der Startschlüssel. Leere Buchstaben des Startschlüssels gibst du selbst ein.",
+            "fillMissing": "Gib die fehlenden Buchstaben des Startschlüssels ein:"
+          },
+          "done": {
+            "title": "Dein Startschlüssel"
+          }
+        },
+        "tooltips": {
+          "back": "Einen Schritt zurück.",
+          "next": "Weiter zum nächsten Schritt.",
+          "useThisKey": "Überträgt den gefundenen Startschlüssel ins Werkzeug."
+        },
+        "wizardNav": {
+          "back": "Zurück",
+          "next": "Weiter",
+          "skip": "Überspringen"
+        },
+        "hints": {
+          "toggles": {
+            "offsetScores": "Ähnlichkeit jedes Schlüsselstücks mit Englisch zeigen",
+            "bestOffsetGlow": "Englischste Position markieren"
+          }
+        }
+      }
+    },
+    "vic": {
+      "title": "VIC-Chiffre",
+      "short_title": "VIC",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "phraseLabel": "Merksatz",
+      "dateLabel": "Datum",
+      "personalNumberLabel": "Persönliche Nr.",
+      "keygroupLabel": "Schlüsselgruppe",
+      "alphabetLabel": "Alphabet",
+      "alphabets": {
+        "latin": "Lateinisch (AT ONE SIR)",
+        "cyrillic": "Kyrillisch (СНЕГОПА)"
+      },
+      "rollKeygroup": "Neue Schlüsselgruppe würfeln",
+      "settings": {
+        "bisect": "Nachricht halbieren",
+        "cutIndex": "Schnitt bei",
+        "workings": "Schlüsselberechnung zeigen"
+      },
+      "errors": {
+        "phrase": "Der Merksatz braucht mindestens 20 Buchstaben.",
+        "date": "Das Datum braucht sechs Ziffern für Tag, Monat und Jahr, z. B. 13/9/1959.",
+        "personalNumber": "Die persönliche Nummer liegt zwischen 1 und 20.",
+        "keygroup": "Die Schlüsselgruppe hat fünf Ziffern und ist für jede Nachricht neu.",
+        "widths": "Aus diesen Geheimnissen ergeben sich Tabellen, die zu breit zum Schreiben sind. Würfle eine neue Schlüsselgruppe.",
+        "board": "Aus diesem Merksatz und Alphabet lässt sich kein Spreizschachbrett bauen.",
+        "ciphertext": "Der Geheimtext muss aus Fünfergruppen bestehen, und die Schlüsselgruppe muss darunter sein."
+      },
+      "worksheet": {
+        "A": "Die Schlüsselgruppe: fünf Zufallsziffern, für jede Nachricht neu.",
+        "B": "Die ersten fünf Ziffern des Datums (Tag, Monat, Jahr, ohne führende Nullen).",
+        "C": "A minus B, Ziffer für Ziffer ohne Borgen.",
+        "D": "Die ersten zwanzig Buchstaben des Merksatzes.",
+        "E1": "Die erste Hälfte von D, alphabetisch nummeriert.",
+        "E2": "Die zweite Hälfte von D, alphabetisch nummeriert.",
+        "F1": "C per Kettenaddition auf zehn Ziffern verlängert.",
+        "F2": "Die Standardfolge 1234567890.",
+        "G": "E1 plus F1, Ziffer für Ziffer ohne Übertrag.",
+        "H": "Jede Ziffer von G, über die Schlüsselzeile E2 umgesetzt.",
+        "J": "H, alphabetisch nummeriert.",
+        "K": "Kettenblock, Zeile 1: H per Kettenaddition um fünfzig Ziffern verlängert.",
+        "L": "Kettenblock, Zeile 2.",
+        "M": "Kettenblock, Zeile 3.",
+        "N": "Kettenblock, Zeile 4.",
+        "P": "Kettenblock, Zeile 5.",
+        "Q": "Der Block spaltenweise unter J gelesen: der erste Tabellenschlüssel, a Ziffern.",
+        "R": "Die nächsten b gelesenen Ziffern des Blocks: der zweite Tabellenschlüssel.",
+        "S": "P, alphabetisch nummeriert: die Spaltenbeschriftung des Spreizschachbretts.",
+        "widths": "Die Tabellenbreiten: die letzten beiden verschiedenen Ziffern von P plus die persönliche Nummer.",
+        "insertAt": "Die Lage der Schlüsselgruppe: so viele Gruppen vor dem Ende (die sechste Ziffer des Datums)."
+      },
+      "workings": {
+        "title": "Schlüsselberechnung mit Bleistift und Papier",
+        "summary": "Tabellen {{a}} × {{b}} breit. Die Schlüsselgruppe steht {{insertAt}} Gruppe(n) vor dem Ende, am Ende stehen {{pad}} Füllbuchstabe(n)."
+      }
+    },
+    "bifid": {
+      "title": "Bifid-Chiffre",
+      "short_title": "Bifid",
+      "directAction": "Verschlüsseln",
+      "reverseAction": "Entschlüsseln",
+      "messageLabel": "Kryptogramm",
+      "modeLabel": "Chiffre",
+      "modes": {
+        "bifid": "Bifid (5×5-Quadrat)",
+        "trifid": "Trifid (3×3×3-Würfel)"
+      },
+      "keyLabel": "Schlüsselwort",
+      "periodLabel": "Periode",
+      "settings": {
+        "key_placeholder": "Schlüsselwort (optional)",
+        "periodWhole": "Ganze Nachricht",
+        "periodValue": "Periode {{count}}",
+        "layer": "Ebene {{layer}}",
+        "squareHint": "Das Schlüsselquadrat: I und J teilen sich ein Feld. Jeder Buchstabe wird zu seiner Zeile und Spalte.",
+        "cubeHint": "Der Schlüsselwürfel: 27 Zeichen, die 26 Buchstaben und +. Jeder Buchstabe wird zu seiner Ebene, Zeile und Spalte."
+      },
+      "workings": {
+        "plain": "Klartext",
+        "bifidRows": {
+          "0": "Zeile",
+          "1": "Spalte"
+        },
+        "trifidRows": {
+          "0": "Ebene",
+          "1": "Zeile",
+          "2": "Spalte"
+        },
+        "regrouped": "Quer gelesen",
+        "cipher": "Geheimtext",
+        "hint": "Der erste Block. Schreib die Zahlen unter jeden Buchstaben und lies sie Zeile für Zeile. Dann teil die Folge wieder in Gruppen.",
+        "tooLong": "Der erste Block ist länger als {{count}} Buchstaben und wird deshalb hier nicht gezeichnet. Wähle eine kürzere Periode, um die Rechnung zu sehen."
+      },
+      "cracker": {
+        "hints": {
+          "toggles": {
+            "periodRanking": "Perioden einstufen"
+          }
+        },
+        "tooltips": {
+          "toggle": {
+            "periodRanking": "Sortiert die Periodenkarten danach, wie englisch die Buchstabenpaare aussehen, mit einem Balken für jede."
+          },
+          "periodCards": "Jede Karte ist eine Blocklänge. Der Balken zeigt, wie sehr die verbundenen Buchstabenpaare englischen Paaren ähneln.",
+          "startKeyword": "Ein Wort, mit dem das Quadrat deiner Meinung nach beginnt. Lass das Feld leer, um mit einem Zufallsquadrat zu starten.",
+          "search": "Startet eine lange Zufallssuche ab dem aktuellen Quadrat, etwa eine Viertelsekunde. Klicke noch einmal, wenn die Vorschau noch nicht nach Englisch aussieht.",
+          "improve": "Probiert alle 300 Tausche von zwei Feldern und behält den besten."
+        },
+        "wizard": {
+          "steps": {
+            "period": "Periode",
+            "square": "Quadrat",
+            "done": "Fertig"
+          },
+          "shortText": "Unter 200 Buchstaben landet die Quadratsuche oft bei einem falschen Quadrat. Füge möglichst einen längeren Text ein.",
+          "period": {
+            "hint": "Bifid arbeitet in Blöcken. Wähle die Blocklänge: Die richtige verbindet Buchstaben so, wie englische Buchstabenpaare aussehen.",
+            "tooShort": "Zu wenige Buchstaben, um Blocklängen zu testen. Füge ein längeres Kryptogramm ein."
+          },
+          "square": {
+            "hint": "Blocklänge: {{period}}. Jetzt such das Quadrat. Starte mit einem Schlüsselwort oder einem Zufallsquadrat und suche, bis sich die Vorschau wie Englisch liest.",
+            "keywordPlaceholder": "Schlüsselwort, falls du eines vermutest",
+            "startKeyword": "Mit diesem Schlüsselwort starten",
+            "startRandom": "Mit Zufallsquadrat starten",
+            "search": "Besseres Quadrat suchen",
+            "improve": "Einen Schritt verbessern",
+            "searching": "Suche läuft…",
+            "score": "Ähnlichkeit mit Englisch: {{score}}/100",
+            "noImprovement": "Kein einzelner Tausch hilft mehr. Starte die Suche noch einmal oder tausche zwei Felder von Hand.",
+            "swapHint": "Klicke auf zwei Felder, um sie zu tauschen. Du kannst sie jederzeit zurücktauschen."
+          },
+          "done": {
+            "keyLabel": "Gefundenes Quadrat, zeilenweise ({{period}}):",
+            "keyword": "Das Quadrat sieht nach einem Schlüsselwort aus. Schlüsselwort: {{keyword}}"
+          }
+        }
+      }
+    }
+  },
+  "message": "Nachricht",
+  "footer": {
+    "credentials": "Erstellt von Denys Grybov, 2021",
+    "about": "Über Cabinet Noir",
+    "suggest_a_feature": "Funktion vorschlagen",
+    "report_a_bug": "Fehler melden",
+    "did_you_like": "Hat es dir gefallen?",
+    "buy_me_a_coffee": "Spendier mir einen Kaffee",
+    "sitemap": "Sitemap"
+  },
+  "sitemap": {
+    "title": "Sitemap",
+    "headerTitle": "Sitemap",
+    "subtitle": "Alle Seiten von Cabinet Noir, nach Gruppen: feste Seiten, Kodierungen und Verschlüsselungen. Die maschinenlesbare Fassung liegt unter /sitemap.xml.",
+    "pages": {
+      "home": "Startseite",
+      "identify": "Chiffren-Bestimmung",
+      "sitemap": "Sitemap",
+      "about": "Über"
+    },
+    "groups": {
+      "pages": "Seiten",
+      "encodings": "Kodierungen",
+      "encryptors": "Verschlüsselungen",
+      "categories": "Chiffrenfamilien"
+    }
+  },
+  "learning": {
+    "tabs": {
+      "learn": "Lernen",
+      "history": "Geschichte",
+      "practice": "Üben",
+      "tool": "Werkzeug",
+      "tabsLabel": "Bereiche der Chiffrenseite",
+      "cryptanalysis": "Kryptoanalyse"
+    },
+    "placeholder": "Die Lerninhalte folgen in Kürze.",
+    "types": {
+      "polyalphabetic": "polyalphabetische Substitution",
+      "substitution": "Substitutionschiffre",
+      "transposition": "Transpositionschiffre",
+      "encoding": "Kodierung, keine Verschlüsselung",
+      "fractionation": "Fraktionierung + Transposition",
+      "product": "Produktchiffre"
+    },
+    "difficulty": {
+      "trivial": "trivial zu knacken",
+      "easy": "von Hand leicht zu knacken",
+      "hard": "von Hand schwer zu knacken",
+      "medium": "von Hand mittelschwer zu knacken"
+    },
+    "modes": {
+      "encrypt": "verschlüsseln",
+      "decrypt": "entschlüsseln",
+      "cryptanalysis": "Kryptoanalyse",
+      "encode": "kodieren",
+      "decode": "dekodieren"
+    },
+    "vigenere": {
+      "description": "Jeder Buchstabe wird um den passenden Buchstaben eines wiederholten Schlüssels verschoben.",
+      "era": "16. Jahrhundert",
+      "origin": "1553 von Giovan Battista Bellaso beschrieben, später fälschlich Blaise de Vigenère zugeschrieben."
+    },
+    "atGlance": {
+      "type": "Typ",
+      "difficulty": "Knacken",
+      "era": "Epoche",
+      "origin": "Name",
+      "modes": "Modi",
+      "collapse": "Weniger anzeigen",
+      "expand": "Mehr anzeigen",
+      "families": "Chiffrenfamilien"
+    },
+    "glossary": {
+      "title": "Glossar",
+      "furtherReading": "Weiterführende Literatur"
+    },
+    "related": {
+      "title": "Verwandte Chiffren"
+    },
+    "review": {
+      "by": "Von",
+      "updated": "Aktualisiert",
+      "author": "Denys Grybov",
+      "autoTranslatedNote": "Diese Übersetzung entstand mit automatischen Werkzeugen und kann Fehler enthalten."
+    },
+    "furtherReading": {
+      "wikipedia": "Wikipedia: die Chiffre"
+    },
+    "example": {
+      "stepOf": "Schritt {{step}} von {{total}}",
+      "nextStep": "Nächster Schritt",
+      "showAll": "Alle zeigen",
+      "restart": "Neu starten",
+      "columns": {
+        "glyph": "Symbol",
+        "plain": "Klartextbuchstabe",
+        "key": "Schlüsselbuchstabe",
+        "shift": "Verschiebung",
+        "result": "Ergebnis",
+        "disc": "Scheibenstellung",
+        "formula": "a·x + b (mod 26)",
+        "index": "Index (x ↔ 25 − x)",
+        "symbol": "Morsezeichen",
+        "chunk": "Block (3 Bytes)",
+        "pair": "Klartextpaar",
+        "positions": "Walzenfenster (I·II·III)",
+        "source": "Im Schlüsselwort?",
+        "rail": "Schiene",
+        "column": "Gitterspalte",
+        "position": "Position im Geheimtext",
+        "coords": "Koordinaten im Quadrat",
+        "fractionated": "Bisher fraktioniert",
+        "plainNumber": "Klartextzahl",
+        "keyNumber": "Schlüsselzahl",
+        "sum": "Summe (ohne Übertrag)",
+        "cluster": "Gruppe",
+        "keystream": "Schlüsselstrom",
+        "worksheetLine": "Zeile",
+        "worksheetValue": "Wert",
+        "rowColumn": "Zeile und Spalte",
+        "rereadPair": "Quer gelesenes Paar"
+      }
+    },
+    "tryInTool": "Im Werkzeug ausprobieren",
+    "controls": {
+      "message-input": "das Nachrichtenfeld",
+      "output": "das Ausgabefeld",
+      "key": "das Feld „Schlüssel“",
+      "alphabet": "das Feld „Alphabet“",
+      "unknown-key": "das Kästchen „Schlüssel unbekannt“",
+      "swap": "die Tauschtaste",
+      "hint-presets": "die Schwierigkeitsstufen",
+      "key-length-cards": "die Karten mit den Schlüssellängen",
+      "other-length": "das Feld „Andere Länge“",
+      "slice-tabs": "die Reiter der Teiltexte",
+      "chart-arrows": "die Pfeile am Diagramm",
+      "key-strip": "die Schlüsselleiste",
+      "crib-input": "das Feld für das wahrscheinliche Wort",
+      "use-this-key": "die Taste „Ergebnis übernehmen“",
+      "back": "die Taste „Zurück“",
+      "next": "die Taste „Weiter“",
+      "skip": "die Taste „Überspringen“",
+      "keep-spaces": "das Kästchen „Leerzeichen behalten“",
+      "keep-case": "das Kästchen „Groß-/Kleinschreibung behalten“",
+      "disc": "die Chiffrierscheiben",
+      "rotate-left": "die linke Pfeiltaste unter den Scheiben",
+      "rotate-right": "die rechte Pfeiltaste unter den Scheiben",
+      "increment": "die Einstellung „Schrittweite“",
+      "keyword-input": "das Feld „Schlüsselwort“",
+      "rails-picker": "die Auswahl der Schienen",
+      "offset-picker": "die Auswahl des Versatzes",
+      "columnar-keyword": "das Schlüsselwortfeld der Spaltentransposition",
+      "double-toggle": "das Kästchen „Doppelte Transposition“",
+      "second-keyword-input": "das Feld für das zweite Schlüsselwort",
+      "grid-toggle": "das Kästchen „Letzte Zeile unvollständig lassen“",
+      "zigzag-fence": "das Zickzack-Gitter",
+      "transposition-grid": "das Transpositionsgitter",
+      "continuation-toggle": "das Kästchen „Nach dem Schlüsselwort fortsetzen“",
+      "free-alphabet-toggle": "das Kästchen „Freies Alphabet“",
+      "free-alphabet-input": "das Feld für das freie Alphabet",
+      "free-alphabet-error": "die Warnung zum freien Alphabet",
+      "alphabet-strip": "die Alphabetleiste",
+      "period": "die Einstellung „Periode“",
+      "multiplier": "das Feld „Multiplikator“",
+      "shift": "das Feld „Verschiebung“",
+      "alphabet-selector": "die Alphabetauswahl",
+      "dot-symbol": "die Auswahl des Punktzeichens",
+      "dash-symbol": "die Auswahl des Strichzeichens",
+      "variant-selector": "die Variantenauswahl",
+      "square-key": "das Feld „Quadratschlüssel“",
+      "transposition-key": "das Feld „Transpositionsschlüssel“",
+      "unknown-keys": "das Kästchen „Schlüssel unbekannt“",
+      "column-chips": "die Chips der Spaltenanordnung",
+      "symbol-chart": "das Diagramm der Zeichenhäufigkeit",
+      "glyph-keyboard": "die Symboltastatur",
+      "cluster-width-picker": "die Auswahl „Buchstaben pro Gruppe“",
+      "clusters-per-line-picker": "die Auswahl „Gruppen pro Zeile“",
+      "load-parchment": "die Taste „Pergament laden“",
+      "variant-select": "Wähle zwischen klassischem Beaufort und der Variante.",
+      "keystream": "Die Zeile mit dem Schlüsselstrom: erst der Startschlüssel, dann die Nachricht selbst.",
+      "primer-length": "Lege die vermutete Länge des Startschlüssels fest.",
+      "offset-list": "Das wahrscheinliche Wort, am Geheimtext entlanggeschoben. Klicke auf eine Position, um es dort anzulegen.",
+      "unroll-worksheet": "Der Klartext, der sich aus der Lage des wahrscheinlichen Worts ergibt.",
+      "primer-fill": "Gib die Buchstaben des Startschlüssels ein, die das wahrscheinliche Wort nicht erreicht.",
+      "alphabet-mode": "die Umschaltung des Alphabetmodus",
+      "column-pair": "die Reiter der Teiltextpaare",
+      "link-board": "die Verknüpfungstafel",
+      "alphabet-ring": "die Alphabetscheibe",
+      "merged-ic": "die Englisch-Anzeige",
+      "loose-letters": "die nicht platzierten Buchstaben"
+    },
+    "timeline": {
+      "source": "Quelle",
+      "vigenere": {
+        "1467": "Leon Battista Alberti erfindet die Chiffrierscheibe. Damit kommt erstmals die Idee auf, mehrere Alphabete zu nutzen.",
+        "1508": "Johannes Trithemius veröffentlicht die Tabula recta, eine Tafel aller Buchstabenverschiebungen.",
+        "1553": "Giovan Battista Bellaso beschreibt die Chiffre mit sich wiederholendem Schlüssel und einem leicht merkbaren Schlüsselsatz.",
+        "1586": "Blaise de Vigenère veröffentlicht eine ähnliche Chiffre. Das Verfahren mit wiederholtem Schlüssel wird ihm später fälschlich zugeschrieben.",
+        "1863": "Friedrich Kasiski veröffentlicht eine allgemeine Methode, um die Schlüssellänge zu finden. Charles Babbage hatte die Chiffre schon zehn Jahre früher für sich geknackt.",
+        "1920s": "William Friedman entwickelt den Koinzidenzindex. Damit wird der Angriff statistisch und exakt."
+      },
+      "keyword": {
+        "800": "Al-Kindi schreibt in Bagdad, wie man Nachrichten über die Buchstabenhäufigkeit entschlüsselt. Das trifft jede feste Substitution, auch Schlüsselwort-Alphabete.",
+        "1563": "Giambattista della Portas De Furtivis Literarum Notis bringt geschlüsselte Alphabete in die Chiffrierhandbücher: erst die Buchstaben des Schlüsselworts, dann der Rest.",
+        "1586": "Thomas Phelippes liest die Babington-Briefe mit Häufigkeitsanalyse, im Kern eine feste Substitution. Maria Stuart wird aufgrund dieser Beweise hingerichtet."
+      },
+      "columnar": {
+        "1918": "ADFGVX koppelt Fraktionierung mit einer Spaltentransposition per Schlüssel. Painvin muss zuerst die Spaltenreihenfolge rückgängig machen.",
+        "1942": "SOE-Agenten hinter den feindlichen Linien nutzen doppelte Transposition mit auswendig gelernten Gedichten als Schlüssel, die Versschlüssel von Leo Marks.",
+        "wwi": "Die Spaltentransposition, meist doppelt angewandt, ist im Ersten Weltkrieg eine Standard-Feldchiffre mehrerer Armeen."
+      },
+      "caesar": {
+        "121": "Sueton beschreibt in seinen Kaiserviten Caesars Verschiebung um 3 und die des Augustus um 1.",
+        "800": "Al-Kindi schreibt, wie man Nachrichten über die Buchstabenhäufigkeit entschlüsselt. Damit fällt jede Substitution mit nur einem Alphabet.",
+        "1553": "Bellasos Chiffre mit wiederholtem Schlüssel nutzt „viele Caesars“, einen pro Schlüsselbuchstaben. Feste Verschiebungen sind damit überholt.",
+        "58bc": "Laut seinem Biografen Sueton verschiebt Julius Caesar in privaten Briefen jeden Buchstaben um 3."
+      },
+      "alberti": {
+        "1467": "Leon Battista Alberti stellt in De Cifris die Chiffrierscheibe vor. Damit kommt erstmals die Idee auf, mehrere Alphabete zu nutzen.",
+        "1508": "Johannes Trithemius veröffentlicht die Tabula recta, eine quadratische Tafel aller Alphabete. Sie führt die Idee der Scheibe weiter.",
+        "1553": "Giovan Battista Bellaso wechselt die Alphabete mit einem wiederholten Schlüsselsatz. Dieses Verfahren heißt später Vigenère-Verschlüsselung."
+      },
+      "affine": {
+        "850": "Al-Kindis Häufigkeitsanalyse besiegelt das Schicksal jeder Chiffre mit nur einem Alphabet, affine Regeln eingeschlossen.",
+        "1976": "Diffie und Hellman führen die Public-Key-Kryptografie ein. Die modulare Arithmetik wird zum Rückgrat moderner Chiffren.",
+        "58bc": "Julius Caesar schützt seine privaten Briefe mit einer Verschiebechiffre. Sie ist der Sonderfall a = 1 der Affinen Chiffre."
+      },
+      "atbash": {
+        "1100": "Mittelalterliche Kommentatoren (erst Raschi, dann Radak) besprechen die Atbasch-Stellen bei Jeremia, die älteste belegte Substitution.",
+        "586bc": "Das Buch Jeremia schreibt Babel als Scheschach und die Chaldäer als Leb-Kamai. Kommentatoren bestätigen diese Atbasch-Lesarten."
+      },
+      "morse": {
+        "1837": "Samuel Morse und Alfred Vail entwickeln den elektrischen Telegrafen und die erste Fassung ihres Codes.",
+        "1844": "Morse tastet „What hath God wrought“ über die Leitung Washington–Baltimore, die erste offizielle Telegrafennachricht.",
+        "1865": "Der Pariser Telegrafenvertrag übernimmt Gerkes Überarbeitung als internationalen Morsecode. Diesen Code nutzt man bis heute.",
+        "1906": "Der Berliner Funktelegrafenvertrag macht SOS zum weltweiten Seenotsignal.",
+        "1999": "Mit dem weltweiten Seenot- und Sicherheitsfunksystem GMDSS endet die offizielle Morsewache auf See."
+      },
+      "base64": {
+        "1992": "MIME führt Base64 ein, damit E-Mails Anhänge über reine Textkanäle transportieren können.",
+        "1996": "RFC 2045 legt das genaue 64-Zeichen-Alphabet fest, das E-Mails bis heute nutzen.",
+        "2006": "RFC 4648 fasst die Base-Kodierungen zusammen, einschließlich der URL-sicheren Variante."
+      },
+      "rot13": {
+        "1980s": "Die Usenet-Gruppe net.jokes verbirgt Spoiler und Pointen mit ROT13. Das wird zur Netiquette."
+      },
+      "playfair": {
+        "1854": "Charles Wheatstone erfindet die Bigramm-Chiffre. Lord Playfair wirbt bei der britischen Führung für sie.",
+        "1899": "Britische Truppen nutzen die Playfair-Verschlüsselung im Zweiten Burenkrieg für taktische Nachrichten.",
+        "1914": "Der starke Funkverkehr des Ersten Weltkriegs liefert Stoff für die Häufigkeitsanalyse von Bigrammen. Die Chiffre verliert ihren Vorsprung."
+      },
+      "enigma": {
+        "1918": "Arthur Scherbius meldet die Enigma in Deutschland zum Patent an. Die kommerzielle Maschine folgt 1923.",
+        "1926": "Die Reichsmarine führt die Enigma ein, das Heer folgt 1928. Das Vertrauen in die Maschine wird zur Doktrin.",
+        "1932": "Marian Rejewski vom polnischen Chiffrierbüro rekonstruiert die Verdrahtung der Enigma mathematisch. Er nutzt dafür den doppelt gesendeten Spruchschlüssel.",
+        "1939": "Auf der Konferenz von Pyry übergeben die Polen Briten und Franzosen ihre Methoden, Nachbauten und die Bomba. Wenige Wochen später beginnt der Krieg.",
+        "1940": "Die erste britische Bombe, Victory, nimmt in Bletchley Park die Arbeit am täglichen Funkverkehr auf.",
+        "1942": "Die U-Boote wechseln zur M4 mit vier Walzen (‚Shark‘). Rund zehn Monate lang lässt sich der Atlantikverkehr nicht mehr lesen."
+      },
+      "adfgvx": {
+        "1918-introduced": "Fritz Nebels Chiffre aus Fraktionierung und Transposition geht als ADFGX mit einem 5×5-Quadrat in den deutschen Felddienst.",
+        "1918-painvin": "Georges Painvin knackt den ADFGX-Verkehr nach monatelanger Arbeit. Er nutzt abgefangene Nachrichtenpaare mit demselben Schlüssel.",
+        "1918-traffic": "Das Quadrat erhält eine sechste Zeile für Ziffern (ADFGVX). Der geknackte Verkehr hilft den Franzosen, die deutsche Offensive bei Amiens vorherzusehen."
+      },
+      "railFence": {
+        "scytale": "Die Skytale aus Sparta: ein um einen Stab gewickeltes Band. Sie ist die erste belegte Transposition und der Vorfahr des Gartenzauns.",
+        "civilWar": "Im Amerikanischen Bürgerkrieg übermitteln beide Seiten Feldnachrichten mit Gartenzaun- und Routenchiffren."
+      },
+      "pigpen": {
+        "1531": "Cornelius Agrippa beschreibt eine frühe Gitterchiffre im Stil der Rosenkreuzer: die ‚Kabbala der neun Kammern‘, in der Punkte das Alphabet tragen.",
+        "1730": "Der Pirat Olivier Levasseur soll bei seiner Hinrichtung einen Zettel in Freimaurer-Chiffre in die Menge geworfen haben. Die Schatznotiz ist bis heute ungelesen.",
+        "1700s": "Freimaurer nutzen die Chiffre für Logenakten und Briefe. Das tun sie so beharrlich, dass sie ‚die Freimaurer-Chiffre‘ heißt.",
+        "1860s": "Im Amerikanischen Bürgerkrieg schmuggeln Gefangene der Union aus Lagern der Konföderierten Nachrichten in Freimaurer-Chiffre."
+      },
+      "polybius": {
+        "torches": "Polybios beschreibt das Fackel-Quadrat: Fünf Fackeln links und fünf rechts bilden jeden Buchstaben.",
+        "nihilist": "Russische Nihilisten ergänzen das Quadrat um einen periodischen Zahlenschlüssel. So entsteht die Nihilisten-Chiffre.",
+        "tapCode": "Kriegsgefangene beleben das Quadrat als 5×5-Klopfcode wieder. Die Koordinaten kann man an eine Wand klopfen."
+      },
+      "nihilist": {
+        "1880s": "Russische Nihilisten in Haft ergänzen das Polybios-Quadrat um einen Zahlenschlüssel. So schmuggeln sie Briefe an den Zensoren vorbei.",
+        "tapCode": "In Gefangenenlagern lebt das Quadrat als Klopfcode wieder auf: Die Koordinaten werden an die Wand geklopft.",
+        "vic": "Die sowjetische VIC-Chiffre stammt von der Nihilisten-Addition ab. Sie ist die letzte große Chiffre für Papier und Bleistift."
+      },
+      "saknussemm": {
+        "1864": "Jules Verne veröffentlicht „Voyage au centre de la Terre“. Die rätselhaften Runen des Pergaments treiben die ganze Handlung an.",
+        "1871": "Die erste englische Übersetzung druckt das verwürfelte Diktat „mm.rnlls esruel seecJde…“. Diesen Wortlaut gibt diese Seite wieder.",
+        "1530s": "In der Chronologie des Romans steigt der Alchemist Arne Saknussemm in den isländischen Vulkan Snæfellsjökull hinab. Seine Nachricht ritzt er in ein Runenpergament."
+      },
+      "beaufort": {
+        "1553": "Giovan Battista Bellaso veröffentlicht die Familie der Schlüsselsatz-Chiffren, zu der auch die Beaufort-Varianten gehören.",
+        "1857": "Die Chiffre erscheint posthum unter dem Namen von Sir Francis Beaufort. Der Hydrograf der Royal Navy ist für seine Windskala bekannt.",
+        "1930s": "Die Beaufort-Variante (C = P − K) arbeitet in der amerikanischen Feldchiffriermaschine M-209."
+      },
+      "autokey": {
+        "1553": "Giovan Battista Bellaso schlägt den ältesten bekannten Autokey vor: Die Nachricht selbst setzt den Schlüssel fort.",
+        "1586": "Blaise de Vigenère veröffentlicht seinen Autokey in seinem Traicté des chiffres. Die Chiffre mit seinem Namen ist die einfachere und schwächere.",
+        "1863": "Kasiski veröffentlicht den Angriff über die Periode. Der Autokey hat keine Periode, fällt aber trotzdem durch das Anlegen wahrscheinlicher Wörter."
+      },
+      "vic": {
+        "1940s-ancestors": "Sowjetische Spione nutzen schon Handverfahren, die ein Schachbrett mit Zahlenadditionen verbinden. Ein Beispiel ist Richard Sorges Netz in Tokio.",
+        "1953-nickel": "Ein Zeitungsjunge in Brooklyn lässt einen hohlen Nickel fallen. Darin steckt ein Mikrofilm mit zehn Spalten aus Fünfergruppen. Das FBI kann ihn nicht lesen.",
+        "1957-defection": "Reino Häyhänen läuft in Paris über und übergibt seine Schlüssel. Das FBI liest die Nickel-Nachricht und verhaftet seinen Chef Rudolf Abel.",
+        "1961-kahn": "David Kahn beschreibt das ganze System in „Number One From Moscow“. Er nennt es die beste je veröffentlichte Gedächtnischiffre."
+      },
+      "bifid": {
+        "1859-chase": "Der amerikanische Gelehrte Pliny Earle Chase veröffentlicht eine Chiffre, die Buchstaben in Ziffern zerlegt. Delastelle liest später davon.",
+        "1893-pamphlet": "Delastelle veröffentlicht in Paris eine Broschüre mit dem Titel Cryptographie nouvelle.",
+        "1895-revue": "Die Revue du Génie civil druckt Delastelles neue Chiffre unter dem Titel „cryptographie nouvelle“. Das ist die Bifid-Chiffre.",
+        "1901-manuscript": "Delastelle hat sich aus dem Hafen von Saint-Malo zurückgezogen. Im Mai vollendet er eine Abhandlung von 160 Seiten.",
+        "1902-traite": "Delastelle stirbt im April. Drei Monate später bringt Gauthier-Villars seinen Traité élémentaire de cryptographie heraus, mit der Trifid- und der Vier-Quadrate-Chiffre.",
+        "1967-kahn": "David Kahn nennt die Bifid-Chiffre in The Codebreakers ein „system of considerable importance in cryptology“.",
+        "today-aca": "Die American Cryptogram Association stellt bis heute Bifid- und Trifid-Rätsel, meist 125 bis 150 Buchstaben lang."
+      }
+    },
+    "challenge": {
+      "labels": {
+        "easy": "Leicht",
+        "medium": "Mittel",
+        "hard": "Schwer"
+      },
+      "revealHint": "Tipp anzeigen",
+      "answerPlaceholder": "Deine Antwort im Klartext…",
+      "check": "Prüfen",
+      "correct": "Richtig, du hast es geknackt!",
+      "wrong": "Noch nicht ganz.",
+      "openInTool": "Im Werkzeug öffnen",
+      "showAnswer": "Lösung zeigen",
+      "answerIs": "Lösung"
+    },
+    "challenges": {
+      "vigenere-easy-1": {
+        "title": "Knacke eine Nachricht aus dem Roman",
+        "hint1": "Die Schlüssellänge ist 3.",
+        "hint2": "Der Schlüssel ist ein beliebtes Haustier: drei Buchstaben."
+      },
+      "vigenere-demo": {
+        "title": "Demo-Geheimtext für den Knacker"
+      },
+      "vigenere-mixed-demo": {
+        "title": "Demo-Geheimtext mit gemischtem Alphabet"
+      },
+      "vigenere-easy-2": {
+        "title": "Der Roman geht weiter",
+        "hint1": "Die Schlüssellänge ist 5.",
+        "hint2": "Der Schlüssel ist eine Zitrusfrucht."
+      },
+      "vigenere-medium-1": {
+        "title": "Eine allgemein anerkannte Wahrheit",
+        "hint1": "Die Schlüssellänge ist 6.",
+        "hint2": "Der Schlüssel ist wieder eine Frucht, diesmal mit sechs Buchstaben."
+      },
+      "vigenere-medium-2": {
+        "title": "Einst um eine Mittnacht graulich",
+        "hint1": "Die Schlüssellänge ist 5.",
+        "hint2": "Der Schlüssel nennt den Vogel aus dem Gedicht."
+      },
+      "vigenere-hard-1": {
+        "title": "Sein oder Nichtsein",
+        "hint1": "Die Schlüssellänge ist 11. Die Häufigkeiten werden da unsicher, ein wahrscheinliches Wort ist sicherer.",
+        "hint2": "Der Schlüssel ist ein Singvogel, der nachts singt.",
+        "hint3": "Das Wort TOBE steht ganz am Anfang. Lege es als wahrscheinliches Wort an."
+      },
+      "vigenere-hard-2": {
+        "title": "Vor vier mal zwanzig und sieben Jahren",
+        "hint1": "Die Schlüssellänge ist 10. Nimm ein wahrscheinliches Wort.",
+        "hint2": "Der Schlüssel ist ein englisches Adjektiv: „nicht zu entschlüsseln“.",
+        "hint3": "Der Anfang FOURSCORE taugt als wahrscheinliches Wort."
+      },
+      "caesar-demo": {
+        "title": "Demo-Geheimtext für Brute Force"
+      },
+      "caesar-easy-1": {
+        "title": "Die Furcht selbst",
+        "hint1": "Es ist die klassische Verschiebung: die Zahl, die Caesar selbst benutzte.",
+        "hint2": "Die Verschiebung ist 3: Aus THE wird WKH."
+      },
+      "caesar-medium-1": {
+        "title": "Das Unmögliche ausschließen",
+        "hint1": "Häufigkeitsanalyse: Der häufigste Buchstabe im Geheimtext ist das verschlüsselte E.",
+        "hint2": "Die Verschiebung ist 11. Zähle die Buchstaben ab: Aus E wird P."
+      },
+      "caesar-hard-1": {
+        "title": "Mitbürger! Freunde! Römer!",
+        "hint1": "Die Verschiebung ist 23. Das ist klein genug, um es von Hand durchzugehen.",
+        "hint2": "Der Geheimtext verbirgt den Anfang einer berühmten römischen Rede."
+      },
+      "alberti-demo": {
+        "title": "Demo-Geheimtext für die Chiffrierscheibe"
+      },
+      "alberti-easy-1": {
+        "title": "Ich kam, sah und siegte",
+        "hint1": "Die Scheibe dreht sich nach je 2 Buchstaben. Die Periode ist also 2.",
+        "hint2": "Die Schrittweite ist 3, die Scheiben stehen in der Grundstellung. Lade die Seite neu, falls du sie gedreht hast."
+      },
+      "alberti-medium-1": {
+        "title": "Per aspera ad astra",
+        "hint1": "Die Periode ist 3.",
+        "hint2": "Die Schrittweite ist 4. Nach jedem Abschnitt springt die innere Scheibe um vier Stellen weiter."
+      },
+      "alberti-hard-1": {
+        "title": "Ganz Gallien",
+        "hint1": "Die Periode ist 4.",
+        "hint2": "Die Schrittweite ist 7.",
+        "hint3": "Es ist der Anfang von Caesars Gallischem Krieg. Er ist nur mit den 20 Buchstaben von Albertis Scheibe geschrieben."
+      },
+      "affine-demo": {
+        "title": "Demo-Geheimtext mit bekanntem Klartext",
+        "hint1": "Du weißt, dass die Nachricht mit ATTACK beginnt. Sieh nach, was aus A und T wird, und löse dann die Gerade y = a·x + b."
+      },
+      "affine-easy-1": {
+        "title": "Das Glück ist mit den Mutigen",
+        "hint1": "Der Multiplikator ist 3, die Verschiebung 7. Verschlüsselst du A, erhältst du H.",
+        "hint2": "Prüfe dich selbst: Aus S muss J werden."
+      },
+      "affine-medium-1": {
+        "title": "Elementar",
+        "hint1": "Du erkennst den Anfang: Der Klartext beginnt mit THE. Dabei wird T zu O und E zu N.",
+        "hint2": "Zwei Paare ergeben die Gerade: y₁ − y₂ ≡ a·(x₁ − x₂) (mod 26). Bestimme a, dann b."
+      },
+      "affine-hard-1": {
+        "title": "Vor vier mal zwanzig und sieben Jahren",
+        "hint1": "Es ist der Anfang einer berühmten amerikanischen Rede.",
+        "hint2": "Du fängst zwei Paare ab: Aus F wird I, aus O wird D.",
+        "hint3": "Bestimme a aus den beiden Paaren (dafür brauchst du ein modulares Inverses), dann b aus einem der Paare."
+      },
+      "atbash-easy-1": {
+        "title": "Behalte es für dich",
+        "hint1": "Es gibt keinen Schlüssel: Atbasch hat genau eine feste Zuordnung. Schalte auf Entschlüsseln und füge das Kryptogramm ein.",
+        "hint2": "Bei Atbasch wird A zu Z und B zu Y. Das Alphabet wird rückwärts gelesen."
+      },
+      "atbash-medium-1": {
+        "title": "Auf Gott vertrauen wir",
+        "hint1": "Atbasch ist selbstinvers: Verschlüsseln und Entschlüsseln sind derselbe Vorgang.",
+        "hint2": "Die Zuordnung ist öffentlich. Du musst nichts suchen, wende einfach die Spiegelung an."
+      },
+      "atbash-hard-1": {
+        "title": "Vor vier mal zwanzig und sieben Jahren",
+        "hint1": "So beginnt eine berühmte amerikanische Rede.",
+        "hint2": "Kein Schlüssel zu finden: Das ganze Geheimnis ist die feste Spiegelung A↔Z."
+      },
+      "keyword-demo": {
+        "title": "Demo-Geheimtext für den Knacker",
+        "hint1": "Die Leerzeichen bleiben beim Verschlüsseln erhalten, also helfen dir die Wortformen. Das Wort, das immer wieder auftaucht, ist wohl THE."
+      },
+      "columnar-demo": {
+        "title": "Zum Aufwärmen: die Straße nach Norden",
+        "hint1": "Der Geheimtext hat 56 Buchstaben, und 4 ist einer der Teiler. Vier Spalten passen ins Gitter, fang dort an."
+      },
+      "railFence-demo": {
+        "title": "Zum Aufwärmen: die Flussüberquerung",
+        "hint1": "Drei Schienen, kein Versatz. Die ersten Buchstaben des Geheimtexts sind genau die obere Schiene. Lies sie und mach weiter."
+      },
+      "keyword-easy-1": {
+        "title": "Die beste aller Zeiten",
+        "hint1": "Das Schlüsselwort hat sechs Buchstaben, alle verschieden.",
+        "hint2": "Das häufigste Zeichen ist fast sicher das verschlüsselte E. Ordne es zuerst zu und sieh zu, wie der Text lesbar wird."
+      },
+      "columnar-easy-1": {
+        "title": "Vier Spalten Dickens",
+        "hint1": "Die echte Breite teilt die aufgefüllte Länge ohne Rest, und 4 ist ein starker Kandidat. Ordne, wähle, dann ziehe.",
+        "hint2": "Zwei benachbarte Spalten bilden Zeile für Zeile echte Bigramme (TH, HE, IN). Achte auf die grünen Markierungen."
+      },
+      "railFence-easy-1": {
+        "title": "Drei Schienen Dickens",
+        "hint1": "Drei Schienen, klassischer Start. Schieb den Regler und beobachte den Zaun: Die Wörter erscheinen, wenn das Zickzack stimmt.",
+        "hint2": "Bei der richtigen Einstellung springt die Anzeige deutlich hoch. Knapp daneben sieht es immer noch nach Rauschen aus."
+      },
+      "keyword-medium-1": {
+        "title": "Eine allgemein anerkannte Wahrheit",
+        "hint1": "Das Schlüsselwort hat sieben Buchstaben, keiner doppelt.",
+        "hint2": "Die ersten Wörter sind berühmt. Sobald T und I sitzen, fehlt bei IT und IS nur noch ein Buchstabe."
+      },
+      "railFence-medium-1": {
+        "title": "Fünf Schienen, versetzter Start",
+        "hint1": "Fünf Schienen, und der Versatz ist nicht 0. Der erste Buchstabe des Geheimtexts ist also nicht der erste des Klartexts.",
+        "hint2": "Leg zuerst die Zahl der Schienen fest und geh dann den Versatz durch. Die Anzeige erreicht ihr Maximum nur, wenn beides stimmt."
+      },
+      "columnar-medium-1": {
+        "title": "Sechs Spalten Austen",
+        "hint1": "Sechs Spalten. Such das Paar mit der höchsten Bewertung: Diese Spalten sind im Gitter echte Nachbarn.",
+        "hint2": "Bau die Kette vom besten Paar aus nach außen. Jede Spalte hat auf jeder Seite genau einen Nachbarn."
+      },
+      "keyword-hard-1": {
+        "title": "Vor vier mal zwanzig und sieben Jahren",
+        "hint1": "Das Schlüsselwort hat acht Buchstaben.",
+        "hint2": "FOUR SCORE eröffnet die Nachricht. Sobald F, O, U und R sitzen, erledigen die Wortformen den Großteil der Arbeit."
+      },
+      "railFence-hard-1": {
+        "title": "Sieben Schienen aus Gettysburg",
+        "hint1": "Sieben Schienen, versetzter Start. Bei dieser Höhe tragen obere und untere Schiene nur wenige Buchstaben. Verlass dich auf die Mitte.",
+        "hint2": "Berühmte Anfänge sind wahrscheinliche Wörter: FOURSCORE muss bei der richtigen Einstellung nahe am Anfang stehen."
+      },
+      "columnar-hard-1": {
+        "title": "Sieben Spalten aus Gettysburg",
+        "hint1": "Sieben Spalten. Die Umrandung des besten Partners (Stufe „Leicht“) fehlt auf dieser Stufe. Verlass dich auf die Bewertungen.",
+        "hint2": "Berühmte Anfänge sind wahrscheinliche Wörter: Schieb FOURSCORE im Kopf an möglichen Spaltenpaaren entlang."
+      },
+      "morse-easy-1": {
+        "title": "Der Adler ist gelandet",
+        "hint1": "Buchstaben sind durch einzelne Leerzeichen getrennt, Wörter durch einen Schrägstrich.",
+        "hint2": "Schalte das Werkzeug auf Entschlüsseln und füge den Code unverändert ein."
+      },
+      "morse-medium-1": {
+        "title": "Was hat Gott gewirkt",
+        "hint1": "Die Nachricht ist die erste offizielle Telegrafenübertragung, 1844 von Washington nach Baltimore.",
+        "hint2": "Im Werkzeug bleibt ein Leerzeichen zwischen Buchstaben ein Leerzeichen. Die Wortabstände sind Schrägstriche."
+      },
+      "morse-hard-1": {
+        "title": "Eisberg gerammt",
+        "hint1": "Eine freie Wiedergabe der Notrufe eines berühmten Schiffs im April 1912.",
+        "hint2": "Die Abstände sind alles: Prüfe, dass beim Kopieren kein Leerzeichen verloren ging.",
+        "hint3": "Die Nachricht beginnt mit dem Notsignal selbst: drei Punkte, drei Striche, drei Punkte."
+      },
+      "base64-easy-1": {
+        "title": "Treffen im Morgengrauen",
+        "hint1": "Das ist eine Kodierung, keine Chiffre. Es gibt keinen Schlüssel. Schalte das Werkzeug auf Entschlüsseln und füge den Text ein.",
+        "hint2": "Das Alphabet ist A–Z a–z 0–9 + /, und = füllt das Ende auf."
+      },
+      "base64-medium-1": {
+        "title": "Nicht alles, was glänzt",
+        "hint1": "Eine Zeile von Shakespeare. Füge die Zeichenkette im Entschlüsseln-Modus ein.",
+        "hint2": "Das einzelne = am Ende ist Auffüllung: Der letzte Block trug zwei Bytes."
+      },
+      "base64-hard-1": {
+        "title": "Das Unmögliche ausschließen",
+        "hint1": "Es ist ein Zitat von Sherlock Holmes. Dekodiere es mit dem Werkzeug.",
+        "hint2": "Verglichen werden nur Buchstaben: Leerzeichen und Groß-/Kleinschreibung zählen nicht."
+      },
+      "rot13-easy-1": {
+        "title": "Der Kuchen ist eine Lüge",
+        "hint1": "ROT13 ist selbstinvers: Dekodieren ist genau derselbe Vorgang.",
+        "hint2": "Die Verschiebung ist fest auf 13. Es gibt keinen Schlüssel zu finden."
+      },
+      "rot13-medium-1": {
+        "title": "Die Pointe",
+        "hint1": "Bei einem legendären Witz wird die Pointe traditionell separat gepostet, oft in ROT13.",
+        "hint2": "Füge den Text im Entschlüsseln-Modus ein. Das Werkzeug dreht das Alphabet für dich um die Hälfte."
+      },
+      "rot13-hard-1": {
+        "title": "Zwei Wege",
+        "hint1": "Es ist das erste Bild eines berühmten Gedichts von Robert Frost.",
+        "hint2": "Wieder gibt es keinen Schlüssel, nur die feste Drehung um 13 Stellen.",
+        "hint3": "Die Leerzeichen bleiben erhalten, also verraten die Wortlängen einiges."
+      },
+      "playfair-demo": {
+        "title": "Demo-Geheimtext mit wahrscheinlichem Wort",
+        "hint1": "Ein wahrscheinliches Wort als Startpunkt: Die Nachricht beginnt mit ATTACK."
+      },
+      "playfair-easy-1": {
+        "title": "Segelboot im Morgengrauen",
+        "hint1": "Das Schlüsselwort ist SHADOW.",
+        "hint2": "Das Werkzeug legt J mit I zusammen. Doppelte Buchstaben und ein ungerades Ende füllt es mit X auf."
+      },
+      "playfair-medium-1": {
+        "title": "Das Spiel hat begonnen",
+        "hint1": "Das Schlüsselwort ist TREASURE.",
+        "hint2": "Ein berühmter Satz von Sherlock Holmes über ein Spiel."
+      },
+      "playfair-hard-1": {
+        "title": "Die schlechteste aller Zeiten",
+        "hint1": "Das Schlüsselwort ist VICTORY.",
+        "hint2": "Dickens beginnt „Eine Geschichte aus zwei Städten“ mit einem Doppelsatz. Das hier ist die zweite Hälfte.",
+        "hint3": "Entschlüssle die Paare mit dem Werkzeug. Der Klartext hat keine doppelten Paare, also taucht kein Füll-X auf."
+      },
+      "enigma-demo": {
+        "title": "Wahrscheinliches Wort und erbeuteter Schlüssel",
+        "hint1": "Laut erbeutetem Schlüsselblatt waren die Startstellungen QCV, und die Nachricht beginnt mit ATTACK. Stell den Schlüssel ein, füge den Text ein und lies."
+      },
+      "enigma-easy-1": {
+        "title": "Schönes Wetter",
+        "hint1": "Das Schlüsselblatt für den Tag sagt: Startstellungen AAA.",
+        "hint2": "Gib den Geheimtext im Entschlüsseln-Modus ein. Den Rest erledigt die Maschine."
+      },
+      "enigma-medium-1": {
+        "title": "Verstärkung im Morgengrauen",
+        "hint1": "Der Schlüssel aus drei Buchstaben ist GKD.",
+        "hint2": "Ein militärischer Bericht über die Bewegungen am Morgen."
+      },
+      "enigma-hard-1": {
+        "title": "Die offensichtliche Tatsache",
+        "hint1": "Der Schlüssel ist BXY.",
+        "hint2": "Eine Maxime von Sherlock Holmes über Täuschung.",
+        "hint3": "Nur Buchstaben werden übertragen. Die Antwort ist der Klartext ohne Leerzeichen."
+      },
+      "adfgvx-demo": {
+        "title": "Tagesbefehl",
+        "hint1": "Beide Schlüssel sind bekannt: Quadrat NIGHT, Transposition GERMAN, Variante ADFGVX. Öffne den Knacker und sieh, wie er sie gefunden hätte."
+      },
+      "adfgvx-easy-1": {
+        "title": "Letzte Ruhestätte",
+        "hint1": "Die Variante ist ADFGVX, der Quadratschlüssel ist NIGHT.",
+        "hint2": "Der Transpositionsschlüssel ist GERMAN: sechs verschiedene Buchstaben.",
+        "hint3": "Gib beide Schlüssel im Werkzeug ein und entschlüssle."
+      },
+      "adfgvx-medium-1": {
+        "title": "Eine Geschichte aus zwei Epochen",
+        "hint1": "Der Transpositionsschlüssel ist WINTER. Seine Länge verrät dir die Zahl der Spalten.",
+        "hint2": "Sind die Spalten geordnet, bleibt eine einfache Substitution. Nutze die Vorschläge nach Häufigkeit.",
+        "hint3": "Der Quadratschlüssel ist NIGHT, falls du dich selbst prüfen willst."
+      },
+      "adfgvx-hard-1": {
+        "title": "Widmung",
+        "hint1": "Die Variante ist ADFGVX, und der Transpositionsschlüssel hat sechs verschiedene Buchstaben.",
+        "hint2": "Ein wahrscheinliches Wort: Die Nachricht beginnt mit dem Wort WE.",
+        "hint3": "Der Quadratschlüssel ist KAISER."
+      },
+      "pigpen-easy-1": {
+        "title": "Die vergrabene Karte",
+        "hint1": "Zähl die Formen: volle Kästchen, Ecken und offene Felder. Die Wände zeigen dir, in welchem Feld des Gitters ein Buchstabe stand.",
+        "hint2": "Felder mit Punkt kommen nach denen ohne: A–I ohne Punkt, J–R mit Punkt. Die Legende im Werkzeug ist der Schlüssel."
+      },
+      "pigpen-medium-1": {
+        "title": "Sein oder Nichtsein",
+        "hint1": "Längerer Text ist leichter: Das häufigste Symbol ist fast sicher E, T oder A.",
+        "hint2": "Doppelte Symbole sind L, T oder E, die klassischen Doppelbuchstaben im Englischen."
+      },
+      "pigpen-hard-1": {
+        "title": "Eine Geschichte aus zwei Städten",
+        "hint1": "Auch das ist eine feste Substitution. Bestimme zuerst ein paar häufige Symbole, dann folgt der Rest.",
+        "hint2": "Achte auf das Muster IT…AS…TH… Anfänge berühmter Romane sind starke wahrscheinliche Wörter.",
+        "hint3": "Die Variante ist der klassische Freimaurer-Schlüssel. Die Legende im Werkzeug zeigt jede Zuordnung."
+      },
+      "polybius-easy-1": {
+        "title": "Zahlen in der Nacht",
+        "hint1": "Jedes Paar ist eine Zeile und eine Spalte des einfachen Quadrats: 11 ist A.",
+        "hint2": "Die Nachricht ist kurz und knapp. Dekodiere sie Paar für Paar."
+      },
+      "polybius-medium-1": {
+        "title": "Eine Wahrheit in Koordinaten",
+        "hint1": "Das einfache Quadrat, I und J teilen sich ein Feld.",
+        "hint2": "Austens berühmtester Romananfang."
+      },
+      "polybius-hard-1": {
+        "title": "Das spartanische Quadrat",
+        "hint1": "Das Quadrat hat einen Schlüssel: SPARTAN füllt das Gitter zuerst, der Rest des Alphabets folgt.",
+        "hint2": "Dekodiere mit dem verschlüsselten Quadrat. Die Antwort ist ein bekannter amerikanischer Text.",
+        "hint3": "Das erste Paar des Klartexts ist 44. Finde heraus, welcher Buchstabe dort im SPARTAN-Quadrat steht."
+      },
+      "nihilist-demo": {
+        "title": "Die Übertragung der Nihilisten",
+        "hint1": "Der Schlüssel wiederholt sich. Finde zuerst seine Länge und bestimme dann jede Schlüsselzahl mit der 1–5-Regel."
+      },
+      "nihilist-easy-1": {
+        "title": "Sieben Buchstaben aus Sibirien",
+        "hint1": "Schlüssellänge 7, das Quadrat ist einfach.",
+        "hint2": "Für jede Spalte halten nur wenige Schlüsselzahlen jede Ziffer zwischen 1 und 5."
+      },
+      "nihilist-medium-1": {
+        "title": "Revolutionäre Post",
+        "hint1": "Schlüssellänge 10. Der Rhythmus der Summen verrät sie.",
+        "hint2": "Leg die Spalten eine nach der anderen fest. Falsche Zahlen färben Werte rot."
+      },
+      "nihilist-hard-1": {
+        "title": "Das verschlüsselte Quadrat",
+        "hint1": "Quadratschlüssel und additiver Schlüssel sind beide unbekannt. Ermittle zuerst die Schlüsselzahlen, dann das Quadrat.",
+        "hint2": "Schlüssellänge 8. Steht der Schlüssel fest, dekodierst du die Paare wie jede Substitution.",
+        "hint3": "Das häufigste Paar ist fast sicher E. Fang dort an."
+      },
+      "saknussemm-parchment": {
+        "title": "Entschlüssle das Pergament",
+        "hint1": "Die Nachricht ist lateinisch und läuft rückwärts. Kehre zuerst den ganzen Buchstabenstrom um.",
+        "hint2": "Die Form des Pergaments: Gruppen aus 7 Buchstaben, 3 Gruppen pro Zeile, insgesamt 21 Spalten.",
+        "hint3": "Stell im Werkzeug die Form 7×3 ein und lies die Zeilen quer: der Abstieg in den Sneffels und Saknussemms Unterschrift."
+      },
+      "beaufort-demo": {
+        "title": "Beaufort zum Aufwärmen",
+        "hint1": "Das Knacken der Beaufort-Chiffre gleicht dem der Vigenère-Verschlüsselung, nur ist die Diagrammkurve gespiegelt. Gleiche Schritte, gleiche Karten mit den Schlüssellängen."
+      },
+      "beaufort-easy-1": {
+        "title": "Poe, auf See verschlüsselt",
+        "hint1": "Schlüssellänge 5. Achte in den Diagrammen der Teiltexte auf die gespiegelten Häufigkeitskurven.",
+        "hint2": "Das wahrscheinliche Wort „MIDNIGHT“ passt irgendwo."
+      },
+      "beaufort-medium-1": {
+        "title": "Austen unter einem Hafenlicht",
+        "hint1": "Schlüssellänge 6. Die Teiltexte passen besser zu gespiegelten Verschiebungen als zu normalen. Daran erkennst du Beaufort.",
+        "hint2": "Die ersten Wörter sind berühmt."
+      },
+      "beaufort-hard-1": {
+        "title": "Hamlet, Depesche des Admirals",
+        "hint1": "Schlüssellänge 7, keine Vertrauensbalken. Probier zuerst 5 und 6: Die falschen Längen wirken plausibel.",
+        "hint2": "Ein gespiegeltes Diagramm, das schlecht passt, bleibt falsch. Vertrau der Trefferbewertung, nicht der Form.",
+        "hint3": "Das wahrscheinliche Wort „OUTRAGEOUS“ passt."
+      },
+      "autokey-demo": {
+        "title": "Autokey zum Aufwärmen",
+        "hint1": "Zieh „THE“ am Geheimtext entlang. Die richtige Lage ist die, deren Bruchstück sich wie Englisch liest. Dann rolle den Text ab."
+      },
+      "autokey-easy-1": {
+        "title": "Poe, der sich selbst verschlüsselt",
+        "hint1": "Länge des Startschlüssels 4. Zieh „THE“: Die lesbaren Bruchstücke zeigen die richtigen Lagen.",
+        "hint2": "Ein Buchstabe des Startschlüssels bleibt verborgen. Gib ihn danach ein, was wie Englisch aussieht."
+      },
+      "autokey-medium-1": {
+        "title": "Austen, die echte Vigenère",
+        "hint1": "Länge des Startschlüssels 7. Zieh „AND“: Kurze wahrscheinliche Wörter lassen dir mehr Buchstaben des Startschlüssels zum Eingeben.",
+        "hint2": "Das Abrollen füllt alles aus, außer den Resten, die das wahrscheinliche Wort nie berührt hat."
+      },
+      "autokey-hard-1": {
+        "title": "Hamlet, keine Periode zu finden",
+        "hint1": "Länge des Startschlüssels 8, Stufe „Schwer“: keine Bewertungen, kein Leuchten. Beurteile die Bruchstücke nach Augenmaß.",
+        "hint2": "Falsche Lagen sehen aus wie Rauschen. Die richtige liest sich wie das Stück.",
+        "hint3": "Das wahrscheinliche Wort „OUTRAGEOUS“ passt."
+      },
+      "vic-easy-1": {
+        "title": "Entschlüssle mit allen vier Geheimnissen",
+        "hint1": "Der Satz ist „Twas the night before Christmas“, das Datum 13/9/1959, die persönliche Zahl 6.",
+        "hint2": "Die Schlüsselgruppe ist 72401. Sie wird innerhalb der Nachricht übertragen."
+      },
+      "vic-medium-1": {
+        "title": "Entschlüssle ein verabredetes Treffen",
+        "hint1": "Der Satz ist „A lonely accordion plays long into the night“.",
+        "hint2": "Das Datum ist der 3. September 1945, die persönliche Zahl 13.",
+        "hint3": "Die Schlüsselgruppe ist 20818."
+      },
+      "vic-hard-1": {
+        "title": "Entschlüssle eine geteilte Depesche",
+        "hint1": "Der Satz ist „It was the best of times it was the worst of times“.",
+        "hint2": "Das Datum ist der 22. Juni 1941, die persönliche Zahl 8.",
+        "hint3": "Die Schlüsselgruppe ist 39614.",
+        "hint4": "Die Nachricht wurde zweigeteilt: Schalte das Teilen ein und schneide bei 20."
+      },
+      "bifid-demo": {
+        "title": "Der Schreiber aus Saint-Malo",
+        "hint1": "Wähle die Periode, die die Karten auf Platz eins setzen. Such dann, bis sich die Vorschau wie Englisch liest."
+      },
+      "bifid-easy-1": {
+        "title": "Eine allgemein anerkannte Wahrheit",
+        "hint1": "Die Periode ist 6.",
+        "hint2": "Das Schlüsselwort des Quadrats ist der Name eines großen Hauses im Roman: PEMBERLEY."
+      },
+      "bifid-medium-1": {
+        "title": "Nennt mich Ismael",
+        "hint1": "Die Periode ist gerade. Vertrau der Rangfolge der Perioden.",
+        "hint2": "Ist die Vorschau halb lesbar, starte die Suche erneut von diesem Quadrat aus."
+      },
+      "bifid-hard-1": {
+        "title": "Der dänische Prinz",
+        "hint1": "Die Periode ist ungerade, ihr Signal ist also schwächer. Prüfe die obersten drei Karten.",
+        "hint2": "Die Periode ist 7.",
+        "hint3": "Das Schlüsselwort des Quadrats ist eine Burg: ELSINORE."
+      }
+    },
+    "tooltips": {
+      "pigpen": {
+        "variant": "Der Symbolsatz: dieselbe Chiffre, gezeichnet mit anderen Gittern und Zeichen. Der Empfänger muss die Variante kennen.",
+        "key": "Dieses Symbol an die Nachricht anhängen.",
+        "delete": "Das letzte Symbol entfernen.",
+        "clear": "Die Nachricht leeren."
+      },
+      "swap": "Tauscht die beiden Seiten: Das Werkzeug wechselt zwischen Verschlüsseln und Entschlüsseln. Der aktuelle Modus steht in der Kopfzeile.",
+      "alphabet": "Das Alphabet, mit dem die Chiffre arbeitet. Wähle eine Vorgabe oder füge deine eigene Buchstabenfolge ein.",
+      "caesar": {
+        "rotation": "Die Verschiebung: Jeder Buchstabe rückt um so viele Stellen im Alphabet weiter. Beim Entschlüsseln geht es rückwärts.",
+        "keepSpaces": "Leerzeichen behalten: Die Wörter bleiben getrennt, statt dass alle Leerzeichen verschwinden.",
+        "keepCase": "Groß-/Kleinschreibung behalten: Kleinbuchstaben bleiben erhalten, statt dass alles großgeschrieben wird."
+      },
+      "affine": {
+        "multiplier": "Der Multiplikator a in y = a·x + b. Er muss teilerfremd zur Alphabetlänge sein, sonst fallen mehrere Buchstaben zusammen.",
+        "shift": "Die Verschiebung b in y = a·x + b: die Caesar-artige Addition nach der Multiplikation."
+      },
+      "alberti": {
+        "disc": "Albertis Chiffrierscheibe: Der feste äußere Ring trägt das Klartextalphabet, der drehbare innere Ring das gemischte Geheimtextalphabet.",
+        "increment": "Die Schrittweite: um wie viele Stellen die innere Scheibe nach jeder Periode springt.",
+        "period": "Die Periode: wie viele Buchstaben verschlüsselt werden, bevor sich die innere Scheibe dreht."
+      },
+      "keyword": {
+        "keyword": "Das Schlüsselwort bildet das Geheimtextalphabet: erst seine Buchstaben (ohne Doppelte), dann die übrigen in Reihenfolge.",
+        "continueFromLast": "Zähle nach dem Schlüsselwort ab seinem letzten Buchstaben weiter, statt wieder bei A zu beginnen.",
+        "freeAlphabet": "Lass das Schlüsselwort weg und gib eine beliebige Anordnung aller 26 Buchstaben ein, jeden genau einmal.",
+        "keepSpaces": "Leerzeichen behalten: Die Wörter bleiben getrennt, statt dass alle Leerzeichen verschwinden.",
+        "keepCase": "Groß-/Kleinschreibung behalten: Kleinbuchstaben bleiben erhalten, statt dass alles großgeschrieben wird."
+      },
+      "columnar": {
+        "keyword": "Das Schlüsselwort legt die Spaltenreihenfolge fest. Alphabetisch sortiert, zeigen seine Buchstaben, welche Spalte zuerst, als zweite, als dritte… gelesen wird.",
+        "secondKeyword": "Ein zweites Schlüsselwort transponiert den schon transponierten Text noch einmal. Das ist die klassische doppelte Transposition.",
+        "double": "Doppelte Transposition: Verschlüssle mit dem ersten Schlüsselwort und transponiere das Ergebnis dann mit dem zweiten.",
+        "irregular": "Die letzte Zeile bleibt unvollständig: Es kommt kein Füllbuchstabe dazu, die letzte Zeile bleibt kurz (wie beim klassischen Handverfahren).",
+        "keepSpaces": "Leerzeichen behalten: Leerzeichen laufen wie Buchstaben durch das Zickzack, statt entfernt zu werden."
+      },
+      "railFence": {
+        "rails": "Wie viele Schienen der Zaun hat. Das Zickzack pendelt zwischen der obersten und der untersten Schiene.",
+        "offset": "Auf welcher Schiene der erste Buchstabe beginnt. Versatz 0 ist der klassische Zaun. Jeder andere Start verbirgt das übliche Merkmal, dass der erste Buchstabe oben steht.",
+        "keepSpaces": "Leerzeichen behalten: Leerzeichen laufen wie Buchstaben durch das Zickzack, statt entfernt zu werden."
+      },
+      "atbash": {
+        "alphabet": "Die Alphabetauswahl: Atbasch spiegelt das gewählte Alphabet. Mehr lässt sich an der Chiffre nicht einstellen."
+      },
+      "morse": {
+        "dot": "Das Zeichen, das in der Ausgabe für das kurze Signal (den Punkt) steht.",
+        "dash": "Das Zeichen, das in der Ausgabe für das lange Signal (den Strich) steht."
+      },
+      "adfgvx": {
+        "variant": "Die Variante: ADFGX nutzt ein 5×5-Buchstabenquadrat, ADFGVX ergänzt eine sechste Zeile mit den Ziffern 0–9.",
+        "square-key": "Der Quadratschlüssel: Seine Buchstaben füllen das Quadrat zuerst (ohne Doppelte, J wird zu I), dann folgt der Rest des Alphabets. Änderst du ihn, ändern sich die Koordinaten und die abschließende Transposition.",
+        "transposition-key": "Der Transpositionsschlüssel: Seine Buchstaben legen Zahl und Lesereihenfolge der Spalten fest, die den fraktionierten Text mischen.",
+        "unknown-keys": "Setze das Häkchen, wenn du die Schlüssel nicht kennst. Darunter öffnet sich eine Anleitung, die dich vom Geheimtext zu beiden Schlüsseln führt."
+      },
+      "polybius": {
+        "squareKey": "Optionales Schlüsselwort für das Quadrat: Seine Buchstaben füllen das Gitter zuerst, dann folgt der Rest. Leer = das einfache Quadrat.",
+        "spaced": "Schreibe die Ziffernpaare mit Leerzeichen (die klassische Form) oder als durchgehende Folge."
+      },
+      "nihilist": {
+        "squareKey": "Optionales Schlüsselwort für das Quadrat. Leer = das einfache Quadrat.",
+        "key": "Das Wort für den additiven Schlüssel: Seine Koordinaten wiederholen sich über den ganzen Text.",
+        "spaced": "Schreibe die Summen mit Leerzeichen (die klassische Form) oder als durchgehende Folge."
+      },
+      "playfair": {
+        "key": "Das Schlüsselwort: Ohne doppelte Buchstaben füllt es das 5×5-Buchstabenquadrat. Mehr Schlüssel hat die Chiffre nicht."
+      },
+      "enigma": {
+        "key": "Die Startstellung der Walzen (die Grundstellung): drei Buchstaben A–Z. Bei der echten Maschine gehörten auch Walzenlage, Ringstellung und Steckerpaare zum Schlüssel."
+      },
+      "saknussemm": {
+        "clusterWidth": "Wie viele Buchstaben jede Spaltengruppe enthält. Das ist auch die Höhe des Gitters. Das Pergament nutzt 7.",
+        "clustersPerLine": "Wie viele Gruppen in jeder Zeile des Kryptogramms stehen. Das Pergament druckt 3.",
+        "parchment": "Füllt die Eingabe mit dem Pergament aus dem Roman: beim Verschlüsseln die lateinische Nachricht, beim Entschlüsseln Saknussemms verwürfeltes Diktat."
+      },
+      "vic": {
+        "phrase": "Ein beliebiger Satz mit mindestens 20 Buchstaben. Seine ersten 20 Buchstaben gehen in die Schlüsselberechnung ein.",
+        "date": "Tag, Monat, Jahr. Die ersten fünf Ziffern gehen in den Schlüssel ein. Die sechste sagt, wo die Schlüsselgruppe steht.",
+        "personalNumber": "Die persönliche Nummer des Agenten, von 1 bis 20 (Häyhänen hatte die 13). Sie legt die Breite der beiden Tabellen fest.",
+        "keygroup": "Fünf zufällige Ziffern, für jede Nachricht neu. Nur dieser Teil des Schlüssels reist mit dem Geheimtext.",
+        "keygroupExtracted": "Beim Entschlüsseln wird die Schlüsselgruppe aus dem Geheimtext selbst gelesen.",
+        "alphabet": "Das lateinische Brett hat AT ONE SIR in der obersten Zeile. Das kyrillische Brett hat СНЕГОПА, vom russischen Wort für Schneefall, wie bei Häyhänen.",
+        "bisect": "Optionaler Zusatzschritt: Teile die Nachricht an einer vereinbarten Stelle und tausche die Hälften vor dem Verschlüsseln.",
+        "cutIndex": "Wo geteilt wird. Dein Empfänger braucht diese Zahl ebenfalls.",
+        "workings": "Zeigt die ganze Schlüsselberechnung: die Arbeitszeilen A bis S, das Spreizschachbrett und die Tabellenbreiten."
+      },
+      "bifid": {
+        "mode": "Bifid nutzt ein 5×5-Quadrat und zwei Zahlen pro Buchstabe. Trifid nutzt einen 3×3×3-Würfel und drei.",
+        "key": "Das Schlüsselwort füllt die ersten Felder, dann folgt der Rest des Alphabets. Leer ergibt das einfache Quadrat.",
+        "period": "Wie viele Buchstaben in jeden Block kommen. Beide Seiten brauchen dieselbe Periode."
+      }
+    },
+    "caesar": {
+      "description": "Verschiebe jeden Buchstaben der Nachricht um dieselbe feste Zahl von Stellen im Alphabet.",
+      "era": "1. Jahrhundert v. Chr.",
+      "origin": "Benannt nach Julius Caesar, der in privaten Briefen um 3 verschoben haben soll."
+    },
+    "alberti": {
+      "description": "Die erste polyalphabetische Chiffre: Zwei Scheiben wechseln alle paar Buchstaben das Alphabet.",
+      "era": "15. Jahrhundert",
+      "origin": "Um 1467 von Leon Battista Alberti mit seiner Chiffrierscheibe „Formula“ entworfen."
+    },
+    "affine": {
+      "description": "Substitution nach y = a·x + b: Buchstaben multiplizieren, dann verschieben, alles mod 26.",
+      "era": "Antike bis heute",
+      "origin": "Eine mathematische Verallgemeinerung der Caesar-Verschiebung, benannt nach der affinen Funktion ax + b."
+    },
+    "atbash": {
+      "description": "Die Spiegelchiffre: Das Alphabet wird umgedreht, A wird Z, B wird Y. Ein Schlüssel fehlt.",
+      "era": "um 586 v. Chr.",
+      "origin": "Hebräische Schreiber; belegt im Buch Jeremia."
+    },
+    "keyword": {
+      "description": "Substitution mit Schlüsselwort: erst seine Buchstaben, dann der Rest des Alphabets.",
+      "era": "16. Jahrhundert bis heute",
+      "origin": "Ein klassisches Schlüsselalphabet aus frühen Kryptologie-Handbüchern, bis heute beliebt bei Hobbyisten."
+    },
+    "columnar": {
+      "era": "Erster Weltkrieg",
+      "origin": "Feldchiffren; bekannt durch ADFGVX und die SOE",
+      "description": "Gleiche Buchstaben, neue Ordnung: Ein Gitter wird in Schlüsselwort-Reihenfolge gelesen."
+    },
+    "railFence": {
+      "era": "Amerikanischer Bürgerkrieg",
+      "origin": "Zaunchiffren; die Skytale als antiker Vorläufer",
+      "description": "Die Buchstaben laufen im Zickzack über die Schienen und werden Schiene für Schiene gelesen."
+    },
+    "morse": {
+      "description": "Kodierung, keine Chiffre: Jeder Buchstabe wird zu einem Muster aus Punkten und Strichen.",
+      "era": "19. Jahrhundert",
+      "origin": "Von Samuel Morse und Alfred Vail für den elektrischen Telegrafen entwickelt (1830er–1840er Jahre)."
+    },
+    "base64": {
+      "description": "Kodierung, keine Chiffre: Drei Bytes werden zu vier Zeichen aus 64 Symbolen.",
+      "era": "1990er Jahre",
+      "origin": "Für MIME-Anhänge in E-Mails standardisiert (Nathaniel Borenstein, RFC 2045)."
+    },
+    "rot13": {
+      "description": "Verschiebung um 13, zweimal angewandt wieder der Text. Verschleierung, keine Verschlüsselung.",
+      "era": "1980er Jahre",
+      "origin": "Im Usenet verbreitet, um Spoiler und Pointen zu verbergen."
+    },
+    "playfair": {
+      "description": "Bigramm-Chiffre: Buchstabenpaare wandern über ein 5×5-Quadrat aus einem Schlüsselwort.",
+      "era": "19. Jahrhundert",
+      "origin": "1854 von Charles Wheatstone erfunden und von Lord Playfair gefördert."
+    },
+    "enigma": {
+      "description": "Eine Rotormaschine: Drei Walzen und eine Umkehrwalze mischen das Alphabet bei jedem Tastendruck.",
+      "era": "1920er bis 1940er Jahre",
+      "origin": "Von Arthur Scherbius in Deutschland erfunden; 1918 patentiert, ab 1926 vom deutschen Militär eingesetzt."
+    },
+    "adfgvx": {
+      "description": "Die deutsche Feldchiffre von 1918: Buchstaben werden zu Paaren aus sechs Zeichen, dann gemischt.",
+      "era": "1918 (Erster Weltkrieg)",
+      "origin": "Fritz Nebel, Nachrichtentruppe des deutschen Heeres"
+    },
+    "pigpen": {
+      "description": "Symbolsubstitution: Jeder Buchstabe wird zu einem Gitterstück. Die berühmte Freimaurer-Chiffre.",
+      "era": "18. Jahrhundert (Varianten seit der Antike)",
+      "origin": "Bekannt durch die Freimaurer, die sie für Akten und Rituale nutzten."
+    },
+    "polybius": {
+      "era": "Antikes Griechenland, 2. Jahrhundert v. Chr.",
+      "origin": "Polybios’ Fackelsignale, später Grundlage von Klopfcode und Fraktionierung",
+      "description": "Jeder Buchstabe wird zu Zeilen- und Spaltennummer seines Felds im 5×5-Gitter."
+    },
+    "nihilist": {
+      "era": "Russland, 1880er Jahre",
+      "origin": "Russische Nihilisten in Haft, die Zahlen an den Zensoren vorbeischmuggelten; ein Vorläufer der VIC-Chiffre",
+      "description": "Polybios-Koordinaten plus wiederholter Zahlenschlüssel, ohne Übertrag addiert."
+    },
+    "saknussemm": {
+      "description": "Das Runenpergament aus Jules Vernes „Reise zum Mittelpunkt der Erde“: Umkehrung plus Routentransposition.",
+      "era": "1864 (Handlung im 16. Jahrhundert)",
+      "origin": "Arne Saknussemm, der erfundene isländische Alchemist, Schreiber des Runenpergaments."
+    },
+    "beaufort": {
+      "era": "Familie aus der Renaissance, Name aus dem 19. Jahrhundert",
+      "origin": "Royal Navy, benannt nach Sir Francis Beaufort",
+      "description": "Spiegelbild der Vigenère-Verschlüsselung: gleicher Schlüssel, umgekehrte Subtraktion, selbstinvers."
+    },
+    "autokey": {
+      "era": "Renaissance, der echte Vigenère von 1586",
+      "origin": "Giovan Battista Bellaso, 1553",
+      "description": "Vigenères eigentliche Chiffre: Nach einem kurzen Startschlüssel liefert der Klartext den Schlüssel."
+    },
+    "vic": {
+      "description": "Das sowjetische Handverfahren des Hohlnickel-Falls. Sieh, wie Satz, Datum und Zahl zum Schlüssel werden.",
+      "era": "1950er Jahre (Kalter Krieg)",
+      "origin": "Sowjetischer Geheimdienst (KGB); genutzt von Reino Häyhänen, Deckname „VICTOR“, im Hohlnickel-Fall",
+      "furtherReading": {
+        "kahn": "David Kahn, „Number One From Moscow“ (CIA, Studies in Intelligence)"
+      }
+    },
+    "bifid": {
+      "description": "Delastelles Bifid- und Trifid-Chiffre: jeden Block Schritt für Schritt sehen und Bifid knacken.",
+      "era": "Frankreich, 1895",
+      "origin": "Félix Delastelle, ein Amateurkryptologe in Saint-Malo",
+      "furtherReading": {
+        "trifid": "Wikipedia: die Trifid-Chiffre",
+        "practical": "Practical Cryptography: Kryptoanalyse der Bifid-Chiffre"
+      }
+    }
+  },
+  "glossary": {
+    "plaintext": {
+      "name": "Klartext",
+      "definition": "Die ursprüngliche, lesbare Nachricht vor der Verschlüsselung."
+    },
+    "ciphertext": {
+      "name": "Geheimtext",
+      "definition": "Die unlesbare Nachricht, die die Verschlüsselung erzeugt."
+    },
+    "cryptogram": {
+      "name": "Kryptogramm",
+      "definition": "Eine verschlüsselte Nachricht; auf dieser Seite heißt so auch das Eingabefeld."
+    },
+    "key": {
+      "name": "Schlüssel",
+      "definition": "Das Geheimnis, das bestimmt, wie der Text verwürfelt wird."
+    },
+    "alphabet": {
+      "name": "Alphabet",
+      "definition": "Die Buchstaben, mit denen die Chiffre arbeitet."
+    },
+    "key-length": {
+      "name": "Schlüssellänge",
+      "definition": "Wie viele Buchstaben der Schlüssel hat, bevor er sich wiederholt."
+    },
+    "shift": {
+      "name": "Verschiebung",
+      "definition": "Wie weit ein Buchstabe im Alphabet weiterrückt."
+    },
+    "substitution": {
+      "name": "Substitution",
+      "definition": "Jeder Buchstabe wird durch einen anderen ersetzt."
+    },
+    "cipher-alphabet": {
+      "name": "Geheimtextalphabet",
+      "definition": "Das umgeordnete Alphabet, auf das eine Substitution das Klartextalphabet abbildet. Bei dieser Chiffre gibt das Schlüsselwort die Reihenfolge vor."
+    },
+    "pattern-word": {
+      "name": "Musterwort",
+      "definition": "Ein Wort, das man an der Lage seiner wiederholten Buchstaben erkennt: THE hat das Muster ABC, THAT das Muster ABCA. Das Muster übersteht jede Substitution."
+    },
+    "polyalphabetic": {
+      "name": "Polyalphabetisch",
+      "definition": "Eine Chiffre, die abwechselnd mehrere Alphabete benutzt statt nur eines."
+    },
+    "slice": {
+      "name": "Teiltext",
+      "definition": "Jeder N-te Buchstabe des Textes (N = Schlüssellänge). Alle Buchstaben eines Teiltexts werden mit demselben Schlüsselbuchstaben verschoben."
+    },
+    "frequency-analysis": {
+      "name": "Häufigkeitsanalyse",
+      "definition": "Man zählt, wie oft jeder Buchstabe vorkommt. Der Vergleich mit der Sprache verrät den Klartext."
+    },
+    "index-of-coincidence": {
+      "name": "Koinzidenzindex",
+      "definition": "Eine Zahl (für Englisch etwa 0,067), die angibt, wie wahrscheinlich zwei zufällig gewählte Buchstaben eines Textes gleich sind."
+    },
+    "kasiski-examination": {
+      "name": "Kasiski-Test",
+      "definition": "Die Schlüssellänge wird aus den Abständen wiederholter Folgen im Geheimtext bestimmt."
+    },
+    "crib": {
+      "name": "Wahrscheinliches Wort",
+      "definition": "Ein Wort, das du im Klartext vermutest. Legst du es neben den Geheimtext, verrät es Schlüsselbuchstaben."
+    },
+    "brute-force": {
+      "name": "Brute-Force-Methode",
+      "definition": "Man probiert jeden möglichen Schlüssel, bis die Nachricht Sinn ergibt. Das geht nur, wenn es wenige Schlüssel gibt."
+    },
+    "period": {
+      "name": "Periode",
+      "definition": "Wie viele Buchstaben verschlüsselt werden, bevor Scheibe oder Alphabet wechseln. Nach jeder Periode beginnt die Substitution von vorn."
+    },
+    "modular-arithmetic": {
+      "name": "Modulare Arithmetik",
+      "definition": "Rechnen, das bei einer festen Größe umbricht: Nach dem Höchstwert beginnt man wieder bei null, wie die Stunden auf einer Uhr."
+    },
+    "encoding": {
+      "name": "Kodierung",
+      "definition": "Eine umkehrbare Umschreibung von Daten für Übertragung oder Speicherung. Jeder kann sie rückgängig machen, also verbirgt sie nichts."
+    },
+    "dot": {
+      "name": "Punkt",
+      "definition": "Das kurze Morsesignal: eine Einheit Ton, Licht oder Strom."
+    },
+    "dash": {
+      "name": "Strich",
+      "definition": "Das lange Morsesignal: drei Einheiten lang. Zwischen den Zeichen eines Buchstabens liegt je eine Einheit Pause."
+    },
+    "digraph": {
+      "name": "Bigramm",
+      "definition": "Ein Buchstabenpaar, das als eine Einheit behandelt wird. Playfair verschlüsselt Bigramme, keine einzelnen Buchstaben."
+    },
+    "rotor": {
+      "name": "Walze",
+      "definition": "Ein verdrahtetes Rad, das Buchstaben fest vertauscht und sich bei jedem Tastendruck einen Schritt weiterdreht. So ändert sich die Zuordnung beim Tippen."
+    },
+    "plugboard": {
+      "name": "Steckerbrett",
+      "definition": "Eine Tafel mit Kabelpaaren, die Buchstaben vor und nach den Walzen vertauscht. Sie vergrößert den Schlüsselraum der Enigma am stärksten."
+    },
+    "reflector": {
+      "name": "Umkehrwalze",
+      "definition": "Eine feste, selbstinverse Verdrahtung, die das Signal zurück durch die Walzen schickt. Dadurch ist die Enigma selbstinvers, bildet aber nie einen Buchstaben auf sich selbst ab."
+    },
+    "polybius-square": {
+      "name": "Polybios-Quadrat",
+      "definition": "Ein Gitter, das jedes Zeichen in zwei Koordinaten verwandelt: Zeile und Spalte seiner Zelle."
+    },
+    "fractionation": {
+      "name": "Fraktionierung",
+      "definition": "Jeder Klartextbuchstabe wird vor der nächsten Verschlüsselungsstufe in kleinere Einheiten zerlegt (hier: zwei Koordinaten)."
+    },
+    "transposition": {
+      "name": "Transposition",
+      "definition": "Die Reihenfolge der Zeichen ändert sich, die Zeichen selbst bleiben gleich."
+    },
+    "zigzag": {
+      "name": "Zickzack",
+      "definition": "Die schräge Linie zwischen oberer und unterer Schiene. Sie gibt dem Gartenzaun seine Form und seinen Namen."
+    },
+    "rail-fence": {
+      "name": "Gartenzaun",
+      "definition": "Eine Transposition: Die Buchstaben laufen im Zickzack über mehrere Schienen, dann liest man die Schienen nacheinander aus."
+    },
+    "column-order": {
+      "name": "Spaltenreihenfolge",
+      "definition": "Die Reihenfolge, in der die Spalten eines Transpositionsgitters ausgelesen werden. Das Schlüsselwort legt sie fest: Seine alphabetisch sortierten Buchstaben sagen, welche Spalte zuerst kommt."
+    },
+    "anagramming": {
+      "name": "Anagrammieren",
+      "definition": "Man schiebt Spaltenstücke eines transponierten Textes nebeneinander, bis die Zeilen nach Sprache aussehen. Das ist der klassische Handangriff auf Transpositionen."
+    },
+    "additive-key": {
+      "name": "Additiver Schlüssel",
+      "definition": "Ein Schlüsselwort, in Zahlen umgewandelt. Die Zahlen wiederholen sich über den Text und werden Ziffer für Ziffer addiert, ohne Übertrag."
+    },
+    "tabula-recta": {
+      "name": "Tabula recta",
+      "definition": "Die quadratische Tabelle aller 26 Verschiebungsalphabete, die Chiffren der Vigenère-Familie nutzen. Eine Zeile je Schlüsselbuchstabe; gelesen wird „Zeile Schlüsselbuchstabe, Spalte Klartextbuchstabe“."
+    },
+    "reciprocal": {
+      "name": "Selbstinvers",
+      "definition": "Eine Chiffre, bei der Verschlüsseln und Entschlüsseln derselbe Vorgang sind: Zweimal mit demselben Schlüssel angewandt, ergibt sie wieder den Klartext (Beaufort, Atbasch, ROT13)."
+    },
+    "cryptanalysis": {
+      "name": "Kryptoanalyse",
+      "definition": "Die Kunst, Chiffren ohne Schlüssel zu brechen. Man liest die Statistik einer Sprache durch die Verkleidung der Chiffre hindurch."
+    },
+    "primer": {
+      "name": "Startschlüssel",
+      "definition": "Der kurze Anfangsschlüssel einer Autokey-Verschlüsselung. Er ist das einzige Geheimnis; danach setzt sich der Schlüsselstrom mit dem Klartext selbst fort."
+    },
+    "keystream": {
+      "name": "Schlüsselstrom",
+      "definition": "Die laufende Folge von Schlüsselbuchstaben, ein Buchstabe je Klartextbuchstabe. Bei Autokey besteht der Schlüsselstrom aus dem Startschlüssel und danach dem Klartext."
+    },
+    "straddling-checkerboard": {
+      "name": "Spreizschachbrett",
+      "definition": "Ein Gitter, in dem häufige Buchstaben eine Ziffer bekommen und alle anderen zwei. Es macht aus Text schneller Ziffern als ein Polybios-Quadrat."
+    },
+    "chain-addition": {
+      "name": "Kettenaddition",
+      "definition": "Eine Ziffernreihe wird verlängert, indem man Ziffernpaare mod 10 addiert: Die ersten beiden Ziffern ergeben eine neue Ziffer hinter der letzten, die zweite und dritte die nächste und so weiter."
+    },
+    "sequencing": {
+      "name": "Alphabetische Nummerierung",
+      "definition": "Die Zeichen einer Reihe werden in alphabetischer Folge von 1 bis n nummeriert, gleiche Zeichen von links nach rechts. Die 0 zählt als zehn."
+    },
+    "keygroup": {
+      "name": "Schlüsselgruppe",
+      "definition": "Fünf Zufallsziffern, die mit einer VIC-Nachricht mitgeschickt werden. Aus ihnen wird der ganze Schlüssel berechnet, deshalb müssen sie für jede Nachricht neu sein."
+    },
+    "disrupted-transposition": {
+      "name": "Gestörte Transposition",
+      "definition": "Eine Spaltentransposition mit dreieckigen Bereichen, die zuletzt gefüllt werden. Die Dreiecke zerstören das regelmäßige Spaltenmuster, nach dem Codeknacker suchen."
+    },
+    "product-cipher": {
+      "name": "Produktchiffre",
+      "definition": "Eine Chiffre, die Substitutions- und Transpositionsschritte stapelt. Ist eine Schicht gebrochen, bleiben die anderen."
+    },
+    "block": {
+      "name": "Block",
+      "definition": "Ein Nachrichtenstück fester Länge, das für sich verschlüsselt wird. Bei Bifid heißt die Blocklänge Periode."
+    },
+    "trifid": {
+      "name": "Trifid-Chiffre",
+      "definition": "Delastelles dreidimensionales Bifid: Ein 3×3×3-Würfel mit 27 Zeichen gibt jedem Buchstaben drei Koordinaten statt zwei."
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Cabinet Noir: klassische Chiffren online lernen und knacken",
+      "description": "Kostenlose Werkzeuge für klassische Chiffren wie Caesar, Vigenère, Playfair und Enigma. Ver- und entschlüssle, bestimme unbekannte Chiffren und lerne Kryptoanalyse."
+    },
+    "toolTitle": {
+      "encoding": {
+        "direct": "{{cipher}}-Encoder online",
+        "reverse": "{{cipher}}-Decoder online"
+      },
+      "encryptor": {
+        "direct": "{{cipher}} online verschlüsseln",
+        "reverse": "{{cipher}} online entschlüsseln"
+      },
+      "selfInverse": {
+        "direct": "{{cipher}}: ver- und entschlüsseln"
+      }
+    },
+    "toolDescription": {
+      "encoding": {
+        "direct": "Kostenloser {{cipher}}-Encoder im Browser.",
+        "reverse": "Kostenloser {{cipher}}-Decoder im Browser."
+      },
+      "encryptor": {
+        "direct": "{{cipher}} kostenlos im Browser verschlüsseln.",
+        "reverse": "{{cipher}} kostenlos im Browser entschlüsseln."
+      }
+    },
+    "heading": {
+      "learn": "{{cipher}}: So funktioniert es",
+      "history": "{{cipher}}: Geschichte",
+      "practice": "{{cipher}}: Übungsaufgaben",
+      "cryptanalysis": "{{cipher}}: ohne Schlüssel knacken"
+    },
+    "tabTitle": {
+      "learn": "{{cipher}}: So funktioniert es",
+      "history": "{{cipher}}: Geschichte",
+      "practice": "{{cipher}}: Rätsel zum Lösen",
+      "cryptanalysis": "{{cipher}} ohne Schlüssel lösen"
+    },
+    "historyDescription": "{{cipher}}: Geschichte ({{era}}). {{origin}}",
+    "identify": {
+      "title": "Chiffren-Bestimmung: Unbekanntes erkennen",
+      "description": "Füge einen unbekannten Geheimtext ein. Das Werkzeug misst Häufigkeiten, Periodizität und Struktur und ordnet die wahrscheinlichen Chiffren."
+    },
+    "tabDescription": {
+      "learn": "{{oneLiner}} Mit Anleitungen und Angriff.",
+      "practice": "{{cipher}}: Rätsel mit Hinweisen. {{oneLiner}}",
+      "cryptanalysis": "{{cipher}} ohne Schlüssel knacken. {{oneLiner}}"
+    },
+    "about": {
+      "title": "Über den Autor und die Redaktion",
+      "description": "Wer Cabinet Noir macht, wie Texte und Übersetzungen entstehen und geprüft werden, was mit deinen Eingaben passiert und wie du Fehler meldest."
+    },
+    "category": {
+      "title": "{{category}}: Werkzeuge"
+    }
+  },
+  "about": {
+    "headerTitle": "Über Cabinet Noir",
+    "who": {
+      "title": "Wer dahintersteht",
+      "p1": "Cabinet Noir stammt von Denys Grybov. Er begann 2021 damit, als praktischen Decoder für klassische Chiffren.",
+      "p2": "Daraus wurde ein Ort, an dem du Kryptografie lernst, indem du echte Chiffren knackst. Zu jeder Chiffre gibt es ein Werkzeug, eine Schritt-für-Schritt-Erklärung, ihre Geschichte und Übungsrätsel. Die Seite ist kostenlos und werbefrei."
+    },
+    "editorial": {
+      "title": "Redaktionelle Grundsätze",
+      "p1": "Die Erklärungen, Geschichtsseiten und Übersetzungen entstehen mit Hilfe von KI-Werkzeugen. Der Autor prüft jede Seite einzeln. Eine geprüfte Seite trägt eine Autorenzeile. Der Autor trägt die redaktionelle Verantwortung für alles Veröffentlichte.",
+      "p2": "Die Geschichtsseiten werden mit den Quellen am Ende jeder Seite abgeglichen. Rechenbeispiele und Aufgaben erzeugt derselbe Code, der auch die Werkzeuge antreibt. Deshalb stimmen sie immer mit den Ergebnissen der Werkzeuge überein.",
+      "p3": "Die Seite gibt es auf Englisch, Französisch, Ukrainisch und Deutsch. Auch die Übersetzungen sind automatisch und werden Sprache für Sprache geprüft. Geprüfte Seiten weisen in der jeweiligen Sprache darauf hin."
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "p1": "Alles, was du in die Werkzeuge eingibst, wird in deinem Browser verarbeitet. Es wird nie an einen Server geschickt und nie gespeichert.",
+      "p2": "Gespeichert wird nur die Liste deiner zuletzt genutzten Chiffren, und zwar in deinem Browser. So zeigt die Chiffrenauswahl sie zuerst an. Löschst du deine Browserdaten, ist die Liste weg."
+    },
+    "sources": {
+      "title": "Quellen",
+      "p1": "Jeder Reiter „Geschichte“ endet mit den Quellen zu dieser Chiffre. Das sind Lexikonartikel zur Chiffre und zu den Methoden, sie zu knacken, sowie veröffentlichte Geschichten der Kryptografie.",
+      "p2": "Das Standardwerk zur allgemeinen Geschichte der Geheimschrift ist David Kahn, The Codebreakers (1967)."
+    },
+    "corrections": {
+      "title": "Korrekturen und Kontakt",
+      "p1": "Du hast einen Fehler in einem Datum, einer Erklärung oder einer Übersetzung gefunden? Oder liefert ein Werkzeug ein falsches Ergebnis? Eröffne ein Issue auf GitHub. Wir korrigieren den Fehler und aktualisieren die Seite.",
+      "reportLink": "Fehler oder Bug melden",
+      "suggestLink": "Funktion oder Chiffre vorschlagen"
+    }
+  },
+  "categories": {
+    "hub": {
+      "title": "Chiffrenfamilien",
+      "headerTitle": "Chiffrenfamilien",
+      "intro": "Jede Chiffre im Kabinett gehört zu einer Familie. Die Substitution ersetzt Buchstaben, die Transposition stellt sie um, Produktchiffren tun beides. Kodierungen schreiben die Nachricht in einem anderen, öffentlichen Alphabet. Wähle eine Familie und sieh, wie ihre Mitglieder funktionieren, wie man sie knackt und welche als Nächstes kommen.",
+      "description": "Alle Chiffren nach Familie: Substitution, Transposition, Produktchiffren und Kodierungen. Wie jede Familie funktioniert und wie man sie knackt.",
+      "name": "Chiffrenfamilien"
+    },
+    "labels": {
+      "comingSoon": "Demnächst",
+      "subcategories": "Unterfamilien",
+      "ciphers": "Alle Chiffren",
+      "otherFamilies": "Andere Chiffrenfamilien",
+      "siblings": "Ebenfalls in {{parent}}",
+      "primaryFamily": "Hauptfamilie: {{family}}",
+      "liveCount_one": "{{count}} Chiffre",
+      "liveCount_other": "{{count}} Chiffren",
+      "seeAll": "Alle Familien",
+      "families": "Chiffrenfamilien",
+      "browseByFamily": "Nach Familie stöbern",
+      "showPath": "Ganzen Pfad zeigen",
+      "kicker": "Chiffrenfamilie",
+      "hubStats": "{{live}} Chiffren in {{families}} Familien",
+      "readMore": "Mehr lesen",
+      "showLess": "Weniger zeigen",
+      "identifyTitle": "Du weißt nicht, aus welcher Familie dein Geheimtext stammt?",
+      "identifyLine": "Füge ihn in die Bestimmung ein. Sie ordnet die wahrscheinlichen Chiffren.",
+      "breadcrumb": "Brotkrümelnavigation",
+      "familiesShort": "Familien"
+    },
+    "substitution": {
+      "name": "Substitutionschiffren",
+      "shortName": "Substitution",
+      "oneLiner": "Jeder Buchstabe wird ersetzt, die Reihenfolge bleibt.",
+      "description": "So funktionieren Substitutionschiffren: monoalphabetisch, polyalphabetisch, polygrafisch, Polybios-Quadrat. Kodiere, dekodiere und knacke sie bei Cabinet Noir."
+    },
+    "monoalphabetic": {
+      "name": "Monoalphabetische Substitution",
+      "shortName": "Monoalphabetisch",
+      "oneLiner": "Ein festes Geheimtextalphabet für die ganze Nachricht.",
+      "description": "Monoalphabetische Substitution: ein Geheimtextalphabet für die ganze Nachricht. Caesar, Atbasch, Schlüsselwort, Freimaurer: lerne und knacke sie."
+    },
+    "shift": {
+      "name": "Verschiebechiffren",
+      "shortName": "Verschiebung",
+      "oneLiner": "Das Alphabet um eine feste Zahl von Stellen verschieben.",
+      "description": "Verschiebechiffren verschieben das Alphabet um feste Stellen: Caesar und ROT13. Online-Werkzeuge und wie die Häufigkeitsanalyse sie knackt."
+    },
+    "affine-family": {
+      "name": "Affine Chiffren",
+      "shortName": "Affin",
+      "oneLiner": "Erst multiplizieren, dann verschieben: eine Gerade mod 26.",
+      "description": "Affine Chiffren multiplizieren und verschieben Buchstaben entlang einer Geraden mod 26: Affine Chiffre und Atbasch. Kodiere, dekodiere und knacke sie."
+    },
+    "polyalphabetic": {
+      "name": "Polyalphabetische Substitution",
+      "shortName": "Polyalphabetisch",
+      "oneLiner": "Das Geheimtextalphabet wechselt im Lauf der Nachricht.",
+      "description": "Polyalphabetische Chiffren wechseln das Alphabet im Lauf der Nachricht: Tabula recta und Walzenmaschinen. Lerne den Kasiski-Test und den Koinzidenzindex."
+    },
+    "tabula-recta": {
+      "name": "Tabula-recta-Chiffren",
+      "shortName": "Tabula recta",
+      "oneLiner": "Ein wiederholter Schlüssel wählt eine Zeile der Quadrattafel.",
+      "description": "Tabula-recta-Chiffren wie Vigenère, Beaufort und Autokey: Ein wiederholter Schlüssel wählt Zeilen im 26×26-Quadrat. Kodiere, dekodiere und knacke sie."
+    },
+    "disks-and-rotors": {
+      "name": "Chiffrierscheiben und Walzenmaschinen",
+      "shortName": "Scheiben und Walzen",
+      "oneLiner": "Drehende Räder wechseln das Alphabet für dich.",
+      "description": "Chiffrierscheiben und Walzenmaschinen: Albertis Scheibe und die Enigma. Wie die Drehung die Häufigkeiten verwischt und wie sie geknackt wurde."
+    },
+    "polygraphic": {
+      "name": "Polygrafische Substitution",
+      "shortName": "Polygrafisch",
+      "oneLiner": "Buchstaben werden paarweise oder in Blöcken ersetzt.",
+      "description": "Polygrafische Substitution ersetzt Buchstaben paarweise oder in Blöcken: Playfair und bald die Hill-Chiffre. Online-Werkzeuge und Geschichte."
+    },
+    "polybius-square": {
+      "name": "Chiffren mit Polybios-Quadrat",
+      "shortName": "Polybios-Quadrat",
+      "oneLiner": "Buchstaben werden zu Zeilen- und Spaltenkoordinaten.",
+      "description": "Chiffren mit Polybios-Quadrat machen Buchstaben zu Zeilen- und Spaltenkoordinaten: Polybios, Nihilisten, ADFGVX. Online kodieren und dekodieren."
+    },
+    "transposition": {
+      "name": "Transpositionschiffren",
+      "shortName": "Transposition",
+      "oneLiner": "Die Buchstaben bleiben, ihre Reihenfolge wird gemischt.",
+      "description": "Transpositionschiffren behalten die Buchstaben und mischen ihre Reihenfolge: Gartenzaun, Spaltentransposition, Saknussemm. Werkzeuge, Geschichte, Knacken."
+    },
+    "product": {
+      "name": "Produktchiffren",
+      "shortName": "Produkt",
+      "oneLiner": "Substitution und Transposition kombiniert.",
+      "description": "Produktchiffren verbinden Substitution und Transposition: Nihilisten, Bifid, ADFGVX und VIC. Handverfahren vom Russland der 1880er bis zum Kalten Krieg."
+    },
+    "codes-and-encodings": {
+      "name": "Codes und Kodierungen",
+      "shortName": "Codes",
+      "oneLiner": "Öffentliche Zuordnungen ohne Schlüssel: keine Verschlüsselung.",
+      "description": "Codes und Kodierungen bilden Text ohne Schlüssel auf öffentliche Alphabete ab: Morsecode und Base64. Werkzeuge und Geschichte bei Cabinet Noir."
+    },
+    "comingSoon": {
+      "hill": {
+        "name": "Hill-Chiffre",
+        "oneLiner": "Buchstabenblöcke mal Schlüsselmatrix."
+      },
+      "homophonic": {
+        "name": "Homophone Substitution",
+        "oneLiner": "Viele Zeichen je häufigem Buchstaben."
+      },
+      "baconian": {
+        "name": "Bacon-Chiffre",
+        "oneLiner": "Fünf-Bit-Gruppen aus A und B."
+      },
+      "tapCode": {
+        "name": "Klopfcode",
+        "oneLiner": "Klopfzeichen für Zeile und Spalte."
+      }
+    }
+  }
+}

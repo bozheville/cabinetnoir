@@ -22,7 +22,7 @@ import json
 import re
 import sys
 
-LOCALES = ['en', 'fr', 'ua']
+LOCALES = ['en', 'fr', 'ua', 'de']
 LOCALE_DIR = 'public/locales/{}/common.json'
 SOURCE_GLOBS = ['src/**/*.ts', 'src/**/*.tsx', 'pages/**/*.tsx']
 
@@ -56,6 +56,10 @@ ALLOWLIST = {
     'processing.vic.alphabets.latin',
     # The author's name is a proper name, identical in every locale.
     'learning.review.author',
+    # Formula label; same in German.
+    'learning.example.columns.index',
+    # Latin term, kept in German as in the literature.
+    'glossary.tabula-recta.name',
 }
 
 # The dynamic families the UI resolves with template literals, and the

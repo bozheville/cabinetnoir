@@ -18,7 +18,7 @@ import json
 import sys
 from collections import OrderedDict
 
-LOCALES = ['en', 'fr', 'ua']
+LOCALES = ['en', 'fr', 'ua', 'de']
 BASE = 'public/locales/{}/common.json'
 
 

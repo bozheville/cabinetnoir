@@ -12,7 +12,7 @@ def leaves(d, prefix=''):
         yield prefix
 
 trees = {}
-for locale in ['en', 'fr', 'ua']:
+for locale in ['en', 'fr', 'ua', 'de']:
     with open(f'public/locales/{locale}/common.json', encoding='utf-8') as handle:
         trees[locale] = set(leaves(json.load(handle)))
 

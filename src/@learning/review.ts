@@ -33,7 +33,7 @@ export interface HistoryReviewInfo extends ReviewFlags {
 }
 
 // The Ukrainian route prefix is /ua, but the language tag is `uk`.
-const LANG_TAGS: Record<string, string> = { en: 'en', fr: 'fr', ua: 'uk' };
+const LANG_TAGS: Record<string, string> = { en: 'en', fr: 'fr', ua: 'uk', de: 'de' };
 
 const data = reviewStatus as unknown as Record<
   string,

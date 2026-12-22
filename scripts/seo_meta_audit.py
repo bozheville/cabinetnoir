@@ -13,7 +13,7 @@ import subprocess
 import sys
 from collections import defaultdict
 
-LOCALES = ['en', 'fr', 'ua']
+LOCALES = ['en', 'fr', 'ua', 'de']
 TITLE_MAX = 60
 DESC_RANGE = (70, 170)
 

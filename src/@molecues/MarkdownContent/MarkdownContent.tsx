@@ -141,7 +141,7 @@ const renderInlineTokens = (tokens: any[] = [], keyPrefix = 'i'): React.ReactNod
       case 'link': {
         const external = /^https?:\/\//.test(token.href);
         // Site-internal paths go through next/link so the active locale
-        // prefix (/fr, /ua) is added.
+        // prefix (/fr, /ua, /de) is added.
         if (token.href.startsWith('/')) {
           return (
             <Link key={key} href={token.href}>
