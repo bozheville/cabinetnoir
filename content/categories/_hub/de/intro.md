@@ -1,0 +1,3 @@
+Jede Chiffre im Kabinett gehört zu mindestens einer Familie, und die Familie sagt mehr über eine Chiffre als ihr Name. **Substitutionschiffren** ersetzen Buchstaben und lassen sie an ihrem Platz. **Transpositionschiffren** behalten die Buchstaben und ändern ihre Reihenfolge. **Produktchiffren** tun beides nacheinander, so deckt jedes Schloss die Schwäche des anderen ab. **Codes und Kodierungen** schreiben die Nachricht in einem anderen, öffentlichen Alphabet, ganz ohne Schlüssel.
+
+Manche Chiffren gehören zu mehreren Familien: ADFGVX ist zugleich Polybios-Quadrat, Transposition und Produktchiffre. Wähle unten eine Familie. Dort siehst du, wie ihre Mitglieder funktionieren, welcher Angriff sie knackt und welche Chiffren als Nächstes kommen.
