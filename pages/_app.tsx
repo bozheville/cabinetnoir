@@ -124,7 +124,7 @@ const MyApp = ({ Component, pageProps }) => {
   useEffect(() => {
     const onRouteChangeStart = (url: string) => {
       // Strip the locale prefix, query and hash before matching.
-      const bare = url.replace(/^\/(?:fr|ua)\//, '/').split('?')[0].split('#')[0];
+      const bare = url.replace(/^\/(?:fr|ua|de)\//, '/').split('?')[0].split('#')[0];
       if (trail && !bare.startsWith(`/encoder/${trail.cipher}/`)) {
         setTrail(null);
       }

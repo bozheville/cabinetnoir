@@ -9,7 +9,7 @@ import reviewDates from '../../content/review-dates.json';
 import { getHistoryReview, getReviewFlags } from './review';
 
 const CIPHERS: string[] = [...encodingsList, ...encryptorsList];
-const LOCALES = ['en', 'fr', 'ua'];
+const LOCALES = ['en', 'fr', 'ua', 'de'];
 // Content pages that exist per cipher × locale in content/.
 const PAGES = ['how-it-works', 'guides', 'breaking-it', 'history', 'tool'];
 

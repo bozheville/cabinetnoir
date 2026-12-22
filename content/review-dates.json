@@ -1,4 +1,8 @@
 {
+  "content/adfgvx/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/adfgvx/en/history.md": {
     "first": "2026-10-16T17:35:51+02:00",
     "last": "2026-10-16T17:35:51+02:00"
@@ -10,6 +14,10 @@
   "content/adfgvx/ua/history.md": {
     "first": "2026-10-16T17:37:02+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/affine/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/affine/en/history.md": {
     "first": "2026-10-16T15:25:57+02:00",
@@ -23,6 +31,10 @@
     "first": "2026-10-16T15:25:57+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/alberti/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/alberti/en/history.md": {
     "first": "2026-10-16T15:15:07+02:00",
     "last": "2026-11-01T12:23:16+01:00"
@@ -34,6 +46,10 @@
   "content/alberti/ua/history.md": {
     "first": "2026-10-16T15:15:07+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/atbash/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/atbash/en/history.md": {
     "first": "2026-10-16T15:29:44+02:00",
@@ -47,6 +63,10 @@
     "first": "2026-10-16T15:29:44+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/autokey/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/autokey/en/history.md": {
     "first": "2026-10-27T12:21:11+01:00",
     "last": "2026-10-27T12:21:11+01:00"
@@ -58,6 +78,10 @@
   "content/autokey/ua/history.md": {
     "first": "2026-10-27T12:21:11+01:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/base64/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/base64/en/history.md": {
     "first": "2026-10-16T15:34:37+02:00",
@@ -71,6 +95,10 @@
     "first": "2026-10-16T15:34:37+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/beaufort/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/beaufort/en/history.md": {
     "first": "2026-10-27T12:21:11+01:00",
     "last": "2026-11-01T12:23:16+01:00"
@@ -82,6 +110,10 @@
   "content/beaufort/ua/history.md": {
     "first": "2026-10-27T12:21:11+01:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/bifid/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/bifid/en/history.md": {
     "first": "2026-11-29T16:54:19+01:00",
@@ -95,6 +127,10 @@
     "first": "2026-11-29T16:54:19+01:00",
     "last": "2026-11-29T16:54:19+01:00"
   },
+  "content/caesar/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/caesar/en/history.md": {
     "first": "2026-10-16T14:59:05+02:00",
     "last": "2026-10-16T14:59:05+02:00"
@@ -106,6 +142,10 @@
   "content/caesar/ua/history.md": {
     "first": "2026-10-16T14:59:05+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/columnar/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/columnar/en/history.md": {
     "first": "2026-10-20T12:48:52+02:00",
@@ -119,6 +159,10 @@
     "first": "2026-10-20T12:50:47+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/enigma/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/enigma/en/history.md": {
     "first": "2026-10-16T16:10:06+02:00",
     "last": "2026-11-01T12:23:16+01:00"
@@ -130,6 +174,10 @@
   "content/enigma/ua/history.md": {
     "first": "2026-10-16T16:10:06+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/keyword/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/keyword/en/history.md": {
     "first": "2026-10-20T12:17:41+02:00",
@@ -143,6 +191,10 @@
     "first": "2026-10-20T12:21:13+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/morse/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/morse/en/history.md": {
     "first": "2026-10-16T15:32:37+02:00",
     "last": "2026-10-16T15:32:37+02:00"
@@ -154,6 +206,10 @@
   "content/morse/ua/history.md": {
     "first": "2026-10-16T15:32:37+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/nihilist/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/nihilist/en/history.md": {
     "first": "2026-10-20T16:21:06+02:00",
@@ -167,6 +223,10 @@
     "first": "2026-10-20T16:21:06+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/pigpen/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/pigpen/en/history.md": {
     "first": "2026-10-18T11:19:09+02:00",
     "last": "2026-11-01T12:26:12+01:00"
@@ -178,6 +238,10 @@
   "content/pigpen/ua/history.md": {
     "first": "2026-10-18T11:20:30+02:00",
     "last": "2026-11-01T12:26:12+01:00"
+  },
+  "content/playfair/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/playfair/en/history.md": {
     "first": "2026-10-16T15:42:43+02:00",
@@ -191,6 +255,10 @@
     "first": "2026-10-16T15:42:43+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/polybius/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/polybius/en/history.md": {
     "first": "2026-10-20T16:21:06+02:00",
     "last": "2026-10-20T16:21:06+02:00"
@@ -202,6 +270,10 @@
   "content/polybius/ua/history.md": {
     "first": "2026-10-20T16:21:06+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/railFence/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/railFence/en/history.md": {
     "first": "2026-10-20T12:57:38+02:00",
@@ -215,6 +287,10 @@
     "first": "2026-10-20T12:59:01+02:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/rot13/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/rot13/en/history.md": {
     "first": "2026-10-16T15:37:24+02:00",
     "last": "2026-10-16T15:37:24+02:00"
@@ -226,6 +302,10 @@
   "content/rot13/ua/history.md": {
     "first": "2026-10-16T15:37:24+02:00",
     "last": "2026-11-01T12:23:16+01:00"
+  },
+  "content/saknussemm/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/saknussemm/en/history.md": {
     "first": "2026-10-27T10:55:17+01:00",
@@ -239,6 +319,10 @@
     "first": "2026-10-27T10:55:17+01:00",
     "last": "2026-11-01T12:23:16+01:00"
   },
+  "content/vic/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
+  },
   "content/vic/en/history.md": {
     "first": "2026-11-21T12:48:37+01:00",
     "last": "2026-11-25T13:46:57+01:00"
@@ -250,6 +334,10 @@
   "content/vic/ua/history.md": {
     "first": "2026-11-21T12:48:37+01:00",
     "last": "2026-11-25T13:46:57+01:00"
+  },
+  "content/vigenere/de/history.md": {
+    "first": "2026-12-23T00:30:04+01:00",
+    "last": "2026-12-23T00:30:04+01:00"
   },
   "content/vigenere/en/history.md": {
     "first": "2026-10-15T19:42:42+02:00",

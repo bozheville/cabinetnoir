@@ -3,35 +3,40 @@
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": true },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     }
   },
   "caesar": {
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": true },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     }
   },
   "enigma": {
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": true },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     }
   },
   "playfair": {
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": true },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     }
   },
   "vic": {
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": false },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     },
     "cnVoice": true
   },
@@ -39,7 +44,8 @@
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
       "fr": { "reviewed": true, "autoTranslated": true },
-      "ua": { "reviewed": true, "autoTranslated": false }
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": true }
     }
   }
 }

@@ -20,17 +20,17 @@ const { getAllCategoryPaths, isIndexable } = require('../@learning/categories');
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://cabinetnoir.eu';
 
 // 'en' is the defaultLocale, which Next.js serves without a path prefix.
-const SUPPORTED_LOCALES = ['en', 'fr', 'ua'];
+const SUPPORTED_LOCALES = ['en', 'fr', 'ua', 'de'];
 
 const DEFAULT_LOCALE = 'en';
 
 // BCP 47 language tags per route locale. The Ukrainian route prefix is
 // /ua for historic reasons, but the language code is `uk` — `ua` is a
 // country code and search engines ignore it as a language.
-const LANGUAGE_TAGS = { en: 'en', fr: 'fr', ua: 'uk' };
+const LANGUAGE_TAGS = { en: 'en', fr: 'fr', ua: 'uk', de: 'de' };
 
 // Open Graph wants language_TERRITORY.
-const OG_LOCALES = { en: 'en_US', fr: 'fr_FR', ua: 'uk_UA' };
+const OG_LOCALES = { en: 'en_US', fr: 'fr_FR', ua: 'uk_UA', de: 'de_DE' };
 
 const languageTag = (locale) => LANGUAGE_TAGS[locale] || locale;
 

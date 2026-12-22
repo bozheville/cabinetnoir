@@ -6,6 +6,7 @@ const LOCALES = [
   { value: 'en', label: 'English' },
   { value: 'fr', label: 'Français' },
   { value: 'ua', label: 'Українська' },
+  { value: 'de', label: 'Deutsch' },
 ];
 
 const LanguageSelector: React.FC = () => {
