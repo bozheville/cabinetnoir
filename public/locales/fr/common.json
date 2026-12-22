@@ -2396,7 +2396,7 @@
       "built": {
         "ciphers": "Vingt-deux pages de chiffres avec onglets d'apprentissage guidés — outil, apprendre, histoire, pratique",
         "cryptanalysis": "Assistants de cryptanalyse guidée pour Vigenère, Beaufort, Autokey, ADFGVX, Affine, Playfair, Alberti, Keyword, Columnar, Rail fence, Polybe, Nihiliste et bifide",
-        "challenges": "Défis pratiques avec indices adaptés à la difficulté — en trois langues",
+        "challenges": "Défis pratiques avec indices adaptés à la difficulté — en quatre langues",
         "saknussemm": "L’œuf de Pâques Arne Saknussemm — le parchemin runique du « Voyage au centre de la Terre »",
         "vic": "Le chiffre VIC — le chiffre manuel infrangible de la guerre froide, avec sa fiche de clé papier-crayon complète",
         "bifid": "Le chiffre bifide et sa variante trifide, avec un assistant qui retrouve la période et le carré"
@@ -2610,7 +2610,7 @@
       "title": "Ligne éditoriale",
       "p1": "Les explications, les pages d’histoire et les traductions sont rédigées avec l’aide d’outils d’IA. L’auteur relit chaque page une par une ; une page relue porte une signature. L’auteur assume la responsabilité éditoriale de ce qui est publié.",
       "p2": "Les pages d’histoire sont vérifiées par rapport aux sources citées en fin de page. Les exemples détaillés et les défis sont générés par le même code que les outils : ils correspondent toujours à ce que produisent les outils.",
-      "p3": "Le site existe en anglais, en français et en ukrainien. Les traductions sont elles aussi automatisées et relues langue par langue ; les pages relues dans une langue l’indiquent sur la page."
+      "p3": "Le site existe en anglais, en français, en ukrainien et en allemand. Les traductions sont elles aussi automatisées et relues langue par langue ; les pages relues dans une langue l’indiquent sur la page."
     },
     "privacy": {
       "title": "Confidentialité",
