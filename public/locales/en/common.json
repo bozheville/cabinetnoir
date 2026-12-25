@@ -1540,6 +1540,13 @@
       }
     },
     "tryInTool": "Try it in the tool",
+    "notes": {
+      "tradition": {
+        "title": "Tradition and interpretation",
+        "label": "Rests on tradition or interpretation; see the note",
+        "text": "Passages marked † rest on religious tradition or on interpretation, not on documentary proof. No source from the period confirms them, and no church or rabbinic authority has declared them historical fact. They are reported because commentators and scholars discuss them; treat each one as a claim that still needs confirmation."
+      }
+    },
     "controls": {
       "message-input": "the message input",
       "output": "the output field",
@@ -1645,9 +1652,9 @@
         "58bc": "Julius Caesar's shift cipher — the Affine cipher's a = 1 special case — protects his private correspondence."
       },
       "atbash": {
-        "1100": "Medieval commentators (Rashi, then Radak) discuss the Atbash passages of Jeremiah, the oldest attested substitution cipher.",
-        "586bc": "The Book of Jeremiah writes Babylon as SHESHACH and the Chaldeans as LEV-KAMAI — Atbash readings confirmed by commentators.",
-        "500": "The Babylonian Talmud recites the alphabet in Atbash and Albam pairs (Shabbat 104a) and reads Belshazzar's wall as Atbash (Sanhedrin 22a)."
+        "1100": "The commentators Rashi, then Radak, explain Sheshach and Lev-kamai in Jeremiah by Atbash.",
+        "586bc": "The Book of Jeremiah, set in this period, names SHESHACH and LEV-KAMAI. Jewish commentators later read them as Atbash for Babylon and the Chaldeans.",
+        "500": "The Babylonian Talmud recites the alphabet in Atbash and Albam pairs (Shabbat 104a), the first text to write the method out."
       },
       "morse": {
         "1837": "Samuel Morse and Alfred Vail develop the electric telegraph and the first version of their code.",
@@ -2274,7 +2281,7 @@
     "atbash": {
       "description": "The mirror cipher: the alphabet is flipped over, so A becomes Z and B becomes Y. No key at all.",
       "era": "c. 586 BC",
-      "origin": "Hebrew scribes; attested in the Book of Jeremiah."
+      "origin": "Hebrew; letter pairs listed in the Talmud, read by commentators in the Book of Jeremiah."
     },
     "keyword": {
       "description": "A substitution whose cipher alphabet is spelled out by a keyword: its letters first, then the rest in order.",

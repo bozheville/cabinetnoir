@@ -42,8 +42,9 @@ Zuordnung allgemein bekannt. Mit der Alphabetauswahl im Werkzeug
 spielst du denselben Trick mit dem deutschen, französischen,
 russischen, ukrainischen, hebräischen oder griechischen Alphabet. Der
 Spiegel funktioniert mit jeder geordneten Schrift, und das Alphabet ist
-die einzige „Wahl“, die bleibt. Im Hebräischen, wo die Chiffre
-entstand, kommen zwei feste Geschwister dazu: Albam tauscht die beiden
-Hälften des Alphabets, Atbach paart Buchstaben nach ihrem Zahlenwert.
+die einzige „Wahl“, die bleibt. Im Hebräischen, in dem die Chiffre
+ihren Namen trägt, kommen zwei feste Geschwister dazu: Albam tauscht
+die beiden Hälften des Alphabets, Atbach paart Buchstaben nach ihrem
+Zahlenwert.
 
 {{try:atbash-basic}}

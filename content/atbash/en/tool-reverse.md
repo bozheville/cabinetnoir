@@ -34,9 +34,9 @@ ciphertext under the Latin alphabet gives nothing.
 ## Decrypting Hebrew Atbash
 
 Pick Hebrew in {{control:alphabet-selector}} and paste ששך. The tool
-gives בבל, Babel: the reading Rashi and the Aramaic Targum give for
-Sheshach in Jeremiah 25:26. Final letters and niqqud are folded before
-the mirror, so ך reads as כ and lands on ל. {{control:final-forms}}
+gives בבל, Babel. That is how Rashi explains Sheshach in Jeremiah
+25:26, and the Aramaic Targum translates the name as Babel. Final
+letters and niqqud are folded before the mirror, so ך reads as כ and lands on ל. {{control:final-forms}}
 decides whether word-final letters in the plaintext come out as ך ם ן
 ף ץ.
 

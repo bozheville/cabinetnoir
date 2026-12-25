@@ -39,8 +39,8 @@ façon de retourner un alphabet, la correspondance est donc publique.
 Le sélecteur d'alphabet de l'outil applique la même astuce aux
 alphabets allemand, français, russe, ukrainien, hébreu ou grec —
 l'idée du miroir marche sur tout système d'écriture ordonné, et
-choisir l'alphabet est le seul « choix » restant. L'hébreu, où le
-chiffre est né, ajoute deux variantes fixes : l'Albam échange les deux
+choisir l'alphabet est le seul « choix » restant. L'hébreu, l'alphabet
+dans lequel le chiffre est nommé, ajoute deux variantes fixes : l'Albam échange les deux
 moitiés de l'alphabet, l'Atbah apparie les lettres selon leur valeur
 numérique.
 

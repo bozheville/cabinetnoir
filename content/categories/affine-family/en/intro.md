@@ -14,4 +14,4 @@ With a = 5 and b = 8, H (7) becomes 5·7 + 8 = 43, which is 17 mod 26: the lette
 
 ## History
 
-Atbash is the oldest member: the book of Jeremiah, written around the fall of Jerusalem in 586 BC, calls Babylon *Sheshach*, the Atbash form of its Hebrew name. The general affine cipher has no single inventor; it is what mathematics offers once you see the Caesar shift as addition.
+Atbash is the oldest member. The Talmud writes out its letter pairs, and Jewish commentators read *Sheshach*, a name for Babylon in the book of Jeremiah, as the Atbash form of its Hebrew name. The general affine cipher has no single inventor; it is what mathematics offers once you see the Caesar shift as addition.

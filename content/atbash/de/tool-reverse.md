@@ -39,10 +39,10 @@ Geheimtext ergibt mit dem lateinischen Alphabet nichts.
 ## Hebräisches Atbasch entschlüsseln
 
 Wähle Hebräisch in {{control:alphabet-selector}} und füge ששך ein. Das
-Werkzeug liefert בבל, Babel. So lesen Raschi und der aramäische Targum
-das Wort Scheschach in Jeremia 25,26. Endbuchstaben und Nikkud werden
-vor dem Spiegeln gefaltet, also gilt ך als כ und landet auf ל.
-{{control:final-forms}} legt fest, ob Buchstaben am Wortende im
+Werkzeug liefert בבל, Babel. So erklärt Raschi das Wort Scheschach in
+Jeremia 25,26, und der aramäische Targum übersetzt den Namen mit
+Babel. Endbuchstaben und Nikkud werden vor dem Spiegeln gefaltet, also
+gilt ך als כ und landet auf ל. {{control:final-forms}} legt fest, ob Buchstaben am Wortende im
 Klartext als ך ם ן ף ץ erscheinen.
 
 Probier לב קמי aus Jeremia 51,1: Es ergibt כש דים, Kasdim, die

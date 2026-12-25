@@ -1366,6 +1366,13 @@
       }
     },
     "tryInTool": "Essayer dans l'outil",
+    "notes": {
+      "tradition": {
+        "title": "Tradition et interprétation",
+        "label": "Repose sur une tradition ou une interprétation ; voir la note",
+        "text": "Les passages marqués † reposent sur une tradition religieuse ou sur une interprétation, non sur une preuve documentaire. Aucune source de l'époque ne les confirme, et aucune autorité ecclésiastique ou rabbinique ne les a déclarés faits historiques. Ils sont rapportés parce que commentateurs et chercheurs en discutent ; considérez chacun comme une affirmation qui reste à confirmer."
+      }
+    },
     "controls": {
       "message-input": "le champ de message",
       "output": "le champ de résultat",
@@ -1471,9 +1478,9 @@
         "58bc": "Le chiffre par décalage de Jules César — cas particulier a = 1 du chiffre affine — protège sa correspondance privée."
       },
       "atbash": {
-        "1100": "Les commentateurs médiévaux (Rachi, puis Radak) discutent les passages Atbash de Jérémie, le plus ancien chiffre de substitution attesté.",
-        "586bc": "Le Livre de Jérémie écrit Babylone SHESHACH et les Chaldéens LEV-KAMAI — lectures Atbash confirmées par les commentateurs.",
-        "500": "Le Talmud de Babylone récite l'alphabet en paires Atbash et Albam (Shabbat 104a) et lit l'inscription du mur de Balthazar en Atbash (Sanhédrin 22a)."
+        "1100": "Les commentateurs Rachi, puis Radak, expliquent Sheshach et Lev-kamai, dans Jérémie, par Atbash.",
+        "586bc": "Le Livre de Jérémie, situé à cette époque, nomme SHESHACH et LEV-KAMAI. Des commentateurs juifs y liront plus tard l'Atbash de Babylone et des Chaldéens.",
+        "500": "Le Talmud de Babylone récite l'alphabet en paires Atbash et Albam (Shabbat 104a), premier texte à exposer la méthode."
       },
       "morse": {
         "1837": "Samuel Morse et Alfred Vail mettent au point le télégraphe électrique et la première version de leur code.",
@@ -2100,7 +2107,7 @@
     "atbash": {
       "description": "Le chiffre miroir : l'alphabet est retourné, si bien que A devient Z et B devient Y. Aucune clé.",
       "era": "c. 586 av. J.-C.",
-      "origin": "Scribes hébreux ; attesté dans le Livre de Jérémie."
+      "origin": "Hébreu ; paires de lettres énumérées dans le Talmud, lu par les commentateurs dans le Livre de Jérémie."
     },
     "keyword": {
       "description": "Une substitution dont l'alphabet chiffré s'épelle tout seul : les lettres du mot-clé d'abord, puis le reste dans l'ordre.",

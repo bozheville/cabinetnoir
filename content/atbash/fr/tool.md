@@ -1,10 +1,11 @@
 # Le chiffre Atbash en bref
 
 Atbash renverse l'{{term:alphabet}} comme un miroir : A s'échange avec
-Z, B avec Y, C avec X, et ainsi de suite jusqu'au milieu. C'est à
-l'origine un chiffre de scribes hébreux — son nom même est formé des
-première, dernière, deuxième et avant-dernière lettres de l'alphabet
-hébreu — et on le trouve dans le Livre de Jérémie et dans le Talmud.
+Z, B avec Y, C avec X, et ainsi de suite jusqu'au milieu. Le nom est
+hébreu : il est formé des première, dernière, deuxième et
+avant-dernière lettres de l'alphabet hébreu. Le Talmud énumère ses
+paires de lettres, et les commentateurs juifs le lisent dans le Livre
+de Jérémie.
 Il n'y a pas de clé : c'est une {{term:substitution}} fixe, et
 l'appliquer deux fois redonne le texte d'origine. C'est pourquoi cette
 page sert à la fois d'encodeur et de décodeur du chiffre Atbash.
@@ -46,35 +47,45 @@ ligne ; sa lettre chiffrée se trouve dessous.
 
 ## L'Atbash hébreu, de Jérémie à la tradition juive
 
-Atbash est né avec l'alphabet hébreu. Ses 22 lettres se replient en 11
-paires : א avec ת, ב avec ש, ג avec ר. Choisissez l'hébreu dans
-{{control:alphabet-selector}} : l'outil renverse un texte hébreu
-exactement comme un texte latin.
+Atbash porte un nom hébreu, et ses plus anciens exemples connus sont
+hébreux. Les 22 lettres se replient en 11 paires : א avec ת, ב avec ש,
+ג avec ר. Choisissez l'hébreu dans {{control:alphabet-selector}} :
+l'outil renverse un texte hébreu exactement comme un texte latin.
 
 ### Sheshach et Lev-kamai dans le Livre de Jérémie
 
 Jérémie 25:26 et 51:41 nomment un royaume appelé Sheshach (ששך).
-Renversez בבל, Babel, et vous obtenez ששך. Jérémie 51:1 parle des
-habitants de Lev-kamai (לב קמי). Une fois renversé, le mot devient
-כשדים, Kasdim : les Chaldéens.
+Aucune autre source ancienne ne mentionne un tel lieu. Renversez בבל,
+Babel, et vous obtenez ששך. Jérémie 51:1 parle des habitants de
+Lev-kamai (לב קמי). Une fois renversé, le mot devient כשדים, Kasdim :
+les Chaldéens.
 
-Le Targum araméen lit Sheshach comme Babel, tout comme les
-commentateurs Rachi (1040–1105) et Radak (vers 1160–1235). Le secret
-était mince : le verset 51:41 nomme Babel en clair quelques mots plus
-loin. Beaucoup de chercheurs y voient un jeu de mots de scribe plutôt
-qu'un déguisement.
+La lecture Atbash vient du commentaire juif. Le Targum araméen traduit
+simplement les noms par Babel et les Chaldéens. Les commentateurs
+médiévaux Rachi (1040–1105) et Radak (vers 1160–1235) les expliquent
+par Atbash.{{flag:tradition}}
+
+Beaucoup de chercheurs modernes et de traductions de la Bible
+acceptent cette lecture pour Sheshach, car le verset 51:41 le met en
+parallèle avec Babel. La traduction anglaise NIV précise ainsi en note
+que Sheshak est un cryptogramme pour Babylone. Les versets ne disent
+pourtant jamais employer un chiffre, et personne ne sait pourquoi
+l'auteur s'en serait servi.
 
 ### Atbash et Albam dans le Talmud
 
 Le Talmud de Babylone (Shabbat 104a) parcourt l'alphabet paire par
 paire, א״ת ב״ש ג״ר ד״ק, et tire de chaque paire une leçon morale. La
 même page passe ensuite à l'Albam (א״ל ב״ם), l'alphabet coupé en deux.
+Ici, les paires Atbash sont écrites dans le texte lui-même.
 
-Sanhédrin 22a raconte l'histoire de l'inscription sur le mur de
-Balthazar, dans le Livre de Daniel. Selon Rav, les sages du roi ne
-pouvaient pas la lire parce qu'elle était écrite en Atbash. Renversez
-מנא מנא תקל ופרסין et vous obtenez `יטת יטת אדך פוגחמט`, les lettres
-exactes que cite le Talmud.
+Sanhédrin 22a demande pourquoi les sages de Balthazar, dans le Livre
+de Daniel, ne pouvaient pas lire l'inscription du mur. Rav répond
+qu'elle était écrite « en gematria », sous la forme `יטת יטת אדך פוגחמט`.
+Rachi explique ces lettres comme l'Atbash de מנא מנא תקל ופרסין, et
+l'outil donne le même résultat. Shmuel, Rabbi Yohanan et Rav Ashi
+proposent d'autres jeux de lettres sur la même page : le Talmud
+consigne un débat, pas une réponse unique.
 
 ### Albam, Atbah et la Kabbale
 
@@ -87,19 +98,25 @@ choisissez l'hébreu :
   à 22 lettres utilisée ici, ק va avec ת et ר avec ש. ה et נ, restées
   sans partenaire, s'échangent entre elles.
 
-Les kabbalistes rangent ces échanges parmi les méthodes de la temurah,
-« l'échange ». Elles côtoient la gematria, où chaque lettre est aussi
-un nombre.
+Dans la Kabbale, ces échanges relèvent de la temurah, « l'échange » :
+une façon de lire un texte en permutant ses lettres. Elle côtoie la
+gematria, où chaque lettre est aussi un nombre. Ce sont deux méthodes
+d'interprétation. Elles montrent ce qu'un lecteur peut trouver dans un
+texte, pas ce que son auteur voulait dire.{{flag:tradition}}
 
-### La théorie de Baphomet
+### L'hypothèse de Baphomet
 
 En 1984, Hugh Schonfield, spécialiste des manuscrits de la mer Morte,
 a proposé de lire « Baphomet » comme un code Atbash. Les Templiers
 étaient accusés d'adorer une idole de ce nom. Écrit en hébreu, בפומת
 se renverse en שופיא, que Schonfield lisait Sophia, « sagesse » en
-grec. La plupart des historiens ne le suivent pas : le nom viendrait
-plutôt d'une forme en ancien français du nom de Mahomet. Tapez בפומת
-dans l'outil et jugez par vous-même.
+grec.{{flag:tradition}} Aucun document ne l'appuie, et les historiens
+rejettent cette idée : le nom vient très probablement d'une forme en
+ancien français du nom de Mahomet. L'outil montre l'échange de
+lettres, mais un échange de lettres ne prouve à lui seul aucun sens
+caché.
+
+{{note:tradition}}
 
 ### La table miroir hébraïque
 
@@ -137,9 +154,12 @@ l'alphabet, bet et shin la deuxième et l'avant-dernière.
 
 ### L'Atbash se trouve-t-il dans la Bible ?
 
-Oui. Les commentateurs le repèrent dans trois versets de Jérémie :
-25:26 et 51:41, où Sheshach désigne Babel, et 51:1, où Lev-kamai
-désigne Kasdim, les Chaldéens.
+La Bible ne nomme jamais l'Atbash. Des commentateurs juifs comme Rachi
+et Radak lisent deux noms de Jérémie comme de l'Atbash : Sheshach
+(25:26, 51:41) pour Babel, et Lev-kamai (51:1) pour Kasdim, les
+Chaldéens. Beaucoup de chercheurs modernes l'acceptent pour Sheshach.
+Cela reste une interprétation du texte, non une affirmation du texte
+lui-même, et non une question de doctrine religieuse.
 
 ### Peut-on utiliser Atbash avec l'alphabet hébreu ou grec ?
 

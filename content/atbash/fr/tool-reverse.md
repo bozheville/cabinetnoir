@@ -36,8 +36,9 @@ chiffré en hébreu ne donne rien avec l'alphabet latin.
 ## Déchiffrer l'Atbash hébreu
 
 Choisissez l'hébreu dans {{control:alphabet-selector}} et collez ששך.
-L'outil rend בבל, Babel : c'est ainsi que Rachi et le Targum araméen
-lisent Sheshach en Jérémie 25:26. Les lettres finales et le niqqud sont
+L'outil rend בבל, Babel. C'est ainsi que Rachi explique Sheshach en
+Jérémie 25:26, et le Targum araméen traduit le nom par Babel. Les
+lettres finales et le niqqud sont
 ramenés à la forme simple avant le miroir : ך se lit donc comme כ et
 tombe sur ל. {{control:final-forms}} décide si les lettres en fin de
 mot du texte clair s'affichent en ך ם ן ף ץ.

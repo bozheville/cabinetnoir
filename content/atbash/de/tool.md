@@ -1,11 +1,12 @@
 # Atbasch kurz erklärt
 
 Atbasch spiegelt das {{term:alphabet}}: A tauscht mit Z, B mit Y, C mit
-X, und so weiter bis zur Mitte. Das Verfahren begann als Chiffre
-hebräischer Schreiber und kommt im Buch Jeremia und im Talmud vor.
-Schon der Name setzt sich aus dem ersten, letzten, zweiten und
-vorletzten hebräischen Buchstaben zusammen. Es gibt keinen Schlüssel,
-also ist Atbasch eine feste {{term:substitution}}. Zweimal angewandt
+X, und so weiter bis zur Mitte. Der Name ist hebräisch. Er setzt sich
+aus dem ersten, letzten, zweiten und vorletzten Buchstaben des
+hebräischen Alphabets zusammen. Der Talmud zählt seine Buchstabenpaare
+auf, und jüdische Kommentatoren lesen es im Buch Jeremia. Es gibt
+keinen Schlüssel, also ist Atbasch eine feste {{term:substitution}}.
+Zweimal angewandt
 ergibt es wieder den Ausgangstext. Deshalb verschlüsselt und
 entschlüsselt diese Seite Atbasch in einem.
 
@@ -46,36 +47,45 @@ ersten Zeile, sein Partner im Geheimtext steht darunter.
 
 ## Hebräisches Atbasch bei Jeremia und in der jüdischen Tradition
 
-Atbasch begann mit dem hebräischen Alphabet. Seine 22 Buchstaben
-falten sich zu 11 Paaren: א mit ת, ב mit ש, ג mit ר. Wähle Hebräisch
-in {{control:alphabet-selector}}, dann spiegelt das Werkzeug
-hebräischen Text genau wie lateinischen.
+Atbasch trägt einen hebräischen Namen, und seine ältesten bekannten
+Beispiele sind hebräisch. Die 22 Buchstaben falten sich zu 11 Paaren:
+א mit ת, ב mit ש, ג mit ר. Wähle Hebräisch in
+{{control:alphabet-selector}}, dann spiegelt das Werkzeug hebräischen
+Text genau wie lateinischen.
 
 ### Scheschach und Leb-Kamai im Buch Jeremia
 
-Jeremia 25,26 und 51,41 nennen ein Reich namens Scheschach (ששך).
-Spiegle בבל, Babel, und du erhältst ששך. Jeremia 51,1 spricht vom Volk
-von Leb-Kamai (לב קמי). Gespiegelt steht da כשדים, Kasdim: die
-Chaldäer.
+Jeremia 25,26 und 51,41 nennen ein Reich namens Scheschach (ששך). Keine
+andere antike Quelle kennt einen solchen Ort. Spiegle בבל, Babel, und
+du erhältst ששך. Jeremia 51,1 spricht vom Volk von Leb-Kamai (לב קמי).
+Gespiegelt steht da כשדים, Kasdim: die Chaldäer.
 
-Der aramäische Targum liest Scheschach als Babel. Die Kommentatoren
-Raschi (1040–1105) und Radak (etwa 1160–1235) sehen es genauso. Ein
-Geheimnis war das kaum: Vers 51,41 nennt Babel ein paar Wörter später
-offen beim Namen. Viele Fachleute sehen darin eher ein Wortspiel der
-Schreiber als eine Tarnung.
+Die Lesart als Atbasch stammt aus der jüdischen Kommentarliteratur.
+Der aramäische Targum übersetzt die Namen schlicht mit Babel und den
+Chaldäern. Die mittelalterlichen Kommentatoren Raschi (1040–1105) und
+Radak (etwa 1160–1235) erklären sie durch Atbasch.{{flag:tradition}}
+
+Viele heutige Fachleute und Bibelübersetzungen übernehmen die Lesart
+für Scheschach, denn Vers 51,41 stellt es parallel zu Babel. Die
+englische NIV etwa merkt an: „Sheshak is a cryptogram for Babylon“.
+Die Verse sagen aber nirgends, dass sie eine Chiffre nutzen. Warum der
+Verfasser eine genutzt haben sollte, weiß niemand.
 
 ### Atbasch und Albam im Talmud
 
 Der Babylonische Talmud (Schabbat 104a) geht das Alphabet Paar für
 Paar durch, א״ת ב״ש ג״ר ד״ק, und zieht aus jedem Paar eine Lehre.
 Danach wechselt dieselbe Seite zu Albam (א״ל ב״ם): Das Alphabet wird
-in der Mitte geteilt.
+in der Mitte geteilt. Hier stehen die Atbasch-Paare ausgeschrieben im
+Text selbst.
 
-Sanhedrin 22a erzählt von der Schrift an der Wand Belsazars im Buch
-Daniel. Die Weisen des Königs konnten sie nicht lesen, sagt Rav, weil
-sie in Atbasch geschrieben war. Spiegle מנא מנא תקל ופרסין, und du
-erhältst `יטת יטת אדך פוגחמט`, genau die Buchstaben, die der Talmud
-zitiert.
+Sanhedrin 22a fragt, warum die Weisen Belsazars im Buch Daniel die
+Schrift an der Wand nicht lesen konnten. Rav antwortet, sie sei „in
+Gematria“ geschrieben gewesen, als `יטת יטת אדך פוגחמט`. Raschi erklärt
+diese Buchstaben als Atbasch von מנא מנא תקל ופרסין, und das Werkzeug
+liefert dasselbe Ergebnis. Schmuel, Rabbi Jochanan und Rav Aschi
+schlagen auf derselben Seite andere Buchstabenspiele vor. Der Talmud
+hält also eine Debatte fest, keine einzige Antwort.
 
 ### Albam, Atbach und Kabbala
 
@@ -89,18 +99,24 @@ sobald du Hebräisch wählst:
   genutzten Form mit 22 Buchstaben gehört ק zu ת und ר zu ש. ה und נ
   bleiben ohne Partner und tauschen miteinander.
 
-Kabbalisten zählen diese Tauschverfahren zur Temura, dem „Austausch“.
-Sie stehen neben der Gematrie, in der jeder Buchstabe auch eine Zahl
-ist.
+In der Kabbala gehören diese Tauschverfahren zur Temura, dem
+„Austausch“: einer Art, einen Text durch getauschte Buchstaben zu
+lesen. Sie steht neben der Gematrie, in der jeder Buchstabe auch eine
+Zahl ist. Beides sind Methoden der Auslegung. Sie zeigen, was ein Leser
+in einem Text finden kann, nicht was sein Verfasser meinte.{{flag:tradition}}
 
-### Die Baphomet-These
+### Die Baphomet-Hypothese
 
 1984 schlug der Qumran-Forscher Hugh Schonfield vor, „Baphomet“ sei
 ein Atbasch-Code. Den Templern warf man vor, ein Idol dieses Namens
 anzubeten. Auf Hebräisch geschrieben wird בפומת gespiegelt zu שופיא.
-Schonfield las das als Sophia, griechisch für „Weisheit“. Die meisten
-Historiker widersprechen: Der Name kommt eher von der altfranzösischen
-Form von „Mohammed“. Gib בפומת ins Werkzeug ein und urteile selbst.
+Schonfield las das als Sophia, griechisch für „Weisheit“.{{flag:tradition}}
+Kein Dokument stützt das, und Historiker lehnen es ab: Der Name kommt
+sehr wahrscheinlich von der altfranzösischen Form von „Mohammed“. Das
+Werkzeug zeigt den Buchstabentausch. Ein Buchstabentausch allein
+beweist aber keinen verborgenen Sinn.
+
+{{note:tradition}}
 
 ### Die hebräische Spiegeltabelle
 
@@ -137,9 +153,12 @@ des Alphabets, Bet und Schin der zweite und der vorletzte.
 
 ### Kommt Atbasch in der Bibel vor?
 
-Ja. Kommentatoren finden es in drei Versen bei Jeremia: in 25,26 und
-51,41, wo Scheschach für Babel steht, und in 51,1, wo Leb-Kamai für
-Kasdim steht, die Chaldäer.
+Die Bibel nennt Atbasch nirgends. Jüdische Kommentatoren wie Raschi
+und Radak lesen zwei Namen bei Jeremia als Atbasch: Scheschach (25,26
+und 51,41) für Babel und Leb-Kamai (51,1) für Kasdim, die Chaldäer.
+Viele heutige Fachleute folgen dem für Scheschach. Es bleibt eine
+Deutung des Textes, keine Aussage des Textes selbst. Eine Frage der
+religiösen Lehre ist es auch nicht.
 
 ### Kann ich Atbasch mit hebräischen oder griechischen Buchstaben nutzen?
 

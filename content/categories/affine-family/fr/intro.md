@@ -14,4 +14,4 @@ L'[Atbash](/encoder/atbash/learn) est la droite qui descend : a = 25 et b = 25 e
 
 ## Histoire
 
-L'Atbash est le membre le plus ancien : le livre de Jérémie, écrit vers la chute de Jérusalem en 586 av. J.-C., appelle Babylone *Sheshach*, la forme Atbash de son nom hébreu. Le chiffre affine général n'a pas d'inventeur unique ; c'est ce que les mathématiques proposent dès que l'on voit le décalage de César comme une addition.
+L'Atbash est le membre le plus ancien. Le Talmud expose ses paires de lettres, et les commentateurs juifs lisent *Sheshach*, un nom de Babylone dans le livre de Jérémie, comme la forme Atbash de son nom hébreu. Le chiffre affine général n'a pas d'inventeur unique ; c'est ce que les mathématiques proposent dès que l'on voit le décalage de César comme une addition.

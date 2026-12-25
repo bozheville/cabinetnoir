@@ -14,4 +14,4 @@ Mit a = 5 und b = 8 wird H (7) zu 5·7 + 8 = 43. Und 43 mod 26 ist 17: der Buchs
 
 ## Geschichte
 
-Atbasch ist das älteste Mitglied. Das Buch Jeremia entstand um den Fall Jerusalems 586 v. Chr. und nennt Babylon *Scheschach*, die Atbasch-Form seines hebräischen Namens. Die allgemeine affine Chiffre hat keinen einzelnen Erfinder. Sie ergibt sich von selbst, sobald man die Caesar-Verschiebung als Addition sieht.
+Atbasch ist das älteste Mitglied. Der Talmud schreibt seine Buchstabenpaare aus. Jüdische Kommentatoren lesen *Scheschach*, einen Namen für Babylon im Buch Jeremia, als Atbasch-Form seines hebräischen Namens. Die allgemeine affine Chiffre hat keinen einzelnen Erfinder. Sie ergibt sich von selbst, sobald man die Caesar-Verschiebung als Addition sieht.

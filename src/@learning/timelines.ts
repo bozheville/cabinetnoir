@@ -178,7 +178,7 @@ export const TIMELINES: Record<string, TimelineEvent[]> = {
     {
       year: 'c. 586 BC',
       textKey: 'learning.timeline.atbash.586bc',
-      sourceUrl: 'https://en.wikipedia.org/wiki/Atbash',
+      sourceUrl: 'https://en.wikipedia.org/wiki/Sheshach',
     },
     {
       year: 'c. 500',
@@ -188,7 +188,7 @@ export const TIMELINES: Record<string, TimelineEvent[]> = {
     {
       year: 'c. 1100',
       textKey: 'learning.timeline.atbash.1100',
-      sourceUrl: 'https://en.wikipedia.org/wiki/Atbash',
+      sourceUrl: 'https://www.sefaria.org/Rashi_on_Jeremiah.25.26',
     },
   ],
   pigpen: [

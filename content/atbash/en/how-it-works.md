@@ -39,7 +39,7 @@ to flip an alphabet, so the mapping is public knowledge. The tool's
 alphabet selector lets you play the same trick on German, French,
 Russian, Ukrainian, Hebrew or Greek — the mirror idea works on any
 ordered writing system, and picking the alphabet is the only "choice"
-left. Hebrew, where the cipher was born, adds two fixed siblings:
+left. Hebrew, the alphabet the cipher is named in, adds two fixed siblings:
 Albam swaps the two halves of the alphabet, Atbah pairs letters by
 numeric value.
 

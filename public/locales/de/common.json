@@ -1540,6 +1540,13 @@
       }
     },
     "tryInTool": "Im Werkzeug ausprobieren",
+    "notes": {
+      "tradition": {
+        "title": "Tradition und Deutung",
+        "label": "Beruht auf Tradition oder Deutung, siehe Hinweis",
+        "text": "Mit † markierte Stellen beruhen auf religiöser Tradition oder auf Deutung, nicht auf Belegen in Dokumenten. Keine Quelle aus der Zeit bestätigt sie, und keine kirchliche oder rabbinische Autorität hat sie zur historischen Tatsache erklärt. Wir nennen sie, weil Kommentatoren und Fachleute sie diskutieren. Sieh jede davon als Behauptung, die noch eine Bestätigung braucht."
+      }
+    },
     "controls": {
       "message-input": "das Nachrichtenfeld",
       "output": "das Ausgabefeld",
@@ -1645,9 +1652,9 @@
         "58bc": "Julius Caesar schützt seine privaten Briefe mit einer Verschiebechiffre. Sie ist der Sonderfall a = 1 der Affinen Chiffre."
       },
       "atbash": {
-        "1100": "Mittelalterliche Kommentatoren (erst Raschi, dann Radak) besprechen die Atbasch-Stellen bei Jeremia, die älteste belegte Substitution.",
-        "586bc": "Das Buch Jeremia schreibt Babel als Scheschach und die Chaldäer als Leb-Kamai. Kommentatoren bestätigen diese Atbasch-Lesarten.",
-        "500": "Der Babylonische Talmud sagt das Alphabet in Atbasch- und Albam-Paaren auf (Schabbat 104a) und liest die Schrift an Belsazars Wand als Atbasch (Sanhedrin 22a)."
+        "1100": "Die Kommentatoren Raschi, später Radak, erklären Scheschach und Leb-Kamai bei Jeremia durch Atbasch.",
+        "586bc": "Das Buch Jeremia, das in dieser Zeit spielt, nennt Scheschach und Leb-Kamai. Jüdische Kommentatoren lesen sie später als Atbasch für Babel und die Chaldäer.",
+        "500": "Der Babylonische Talmud sagt das Alphabet in Atbasch- und Albam-Paaren auf (Schabbat 104a). Er ist der erste Text, der das Verfahren ausschreibt."
       },
       "morse": {
         "1837": "Samuel Morse und Alfred Vail entwickeln den elektrischen Telegrafen und die erste Fassung ihres Codes.",
@@ -2274,7 +2281,7 @@
     "atbash": {
       "description": "Die Spiegelchiffre: Das Alphabet wird umgedreht, A wird Z, B wird Y. Ein Schlüssel fehlt.",
       "era": "um 586 v. Chr.",
-      "origin": "Hebräische Schreiber; belegt im Buch Jeremia."
+      "origin": "Hebräisch; Buchstabenpaare im Talmud aufgelistet, von Kommentatoren im Buch Jeremia gelesen."
     },
     "keyword": {
       "description": "Substitution mit Schlüsselwort: erst seine Buchstaben, dann der Rest des Alphabets.",

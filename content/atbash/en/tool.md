@@ -1,9 +1,10 @@
 # About the Atbash cipher
 
 Atbash mirrors the {{term:alphabet}}: A swaps with Z, B with Y, C with
-X, and so on to the middle. It began as a Hebrew scribal cipher — the
-name itself is built from the first, last, second and second-to-last
-Hebrew letters — and appears in the Book of Jeremiah and the Talmud.
+X, and so on to the middle. The name is Hebrew, built from the first,
+last, second and second-to-last letters of the Hebrew alphabet. The
+Talmud lists its letter pairs, and Jewish commentators read it in the
+Book of Jeremiah.
 There is no key, so it is a fixed {{term:substitution}}, and running it
 twice gives the original text back. That is why this page works as an Atbash cipher
 encoder and decoder in one.
@@ -43,32 +44,42 @@ cipher partner sits underneath.
 
 ## Hebrew Atbash in Jeremiah and Jewish tradition
 
-Atbash began with the Hebrew alphabet. Its 22 letters fold into 11
-pairs: א with ת, ב with ש, ג with ר. Pick Hebrew in
-{{control:alphabet-selector}} and the tool mirrors Hebrew text the same
-way it mirrors Latin.
+Atbash is named in Hebrew, and its earliest known examples are Hebrew.
+The 22 letters fold into 11 pairs: א with ת, ב with ש, ג with ר.
+Pick Hebrew in {{control:alphabet-selector}} and the tool mirrors
+Hebrew text the same way it mirrors Latin.
 
 ### Sheshach and Lev-kamai in the Book of Jeremiah
 
-Jeremiah 25:26 and 51:41 name a kingdom called Sheshach (ששך). Mirror
-בבל, Babel, and you get ששך. Jeremiah 51:1 speaks of the people of
-Lev-kamai (לב קמי). Mirrored, it reads כשדים, Kasdim: the Chaldeans.
+Jeremiah 25:26 and 51:41 name a kingdom called Sheshach (ששך). No
+other ancient source names such a place. Mirror בבל, Babel, and
+you get ששך. Jeremiah 51:1 speaks of the people of Lev-kamai (לב קמי).
+Mirrored, it reads כשדים, Kasdim: the Chaldeans.
 
-The Aramaic Targum reads Sheshach as Babel, and so do the commentators
-Rashi (1040–1105) and Radak (about 1160–1235). It was hardly a secret:
-verse 51:41 names Babel openly a few words later. Many scholars see a
-scribal play on words rather than a disguise.
+The Atbash reading comes from Jewish commentary. The Aramaic Targum
+simply translates the names as Babel and the Chaldeans. The medieval
+commentators Rashi (1040–1105) and Radak (about 1160–1235) explain
+them by Atbash.{{flag:tradition}}
+
+Many modern scholars and Bible translations accept the reading for
+Sheshach, since verse 51:41 sets it in parallel with Babel. The NIV,
+for example, notes that "Sheshak is a cryptogram for Babylon". The
+verses never say they use a cipher, though, and nobody knows why the
+writer would have used one.
 
 ### Atbash and Albam in the Talmud
 
 The Babylonian Talmud (Shabbat 104a) reads the alphabet pair by pair,
 א״ת ב״ש ג״ר ד״ק, and draws a moral lesson from each pair. The same page
-then switches to Albam (א״ל ב״ם), the alphabet cut in half.
+then switches to Albam (א״ל ב״ם), the alphabet cut in half. Here the
+Atbash pairs are written out in the text itself.
 
-Sanhedrin 22a tells a story about the writing on Belshazzar's wall in
-the Book of Daniel. The king's wise men could not read it, Rav says,
-because it was written in Atbash. Mirror מנא מנא תקל ופרסין and you get
-`יטת יטת אדך פוגחמט`, the exact letters the Talmud quotes.
+Sanhedrin 22a asks why Belshazzar's wise men, in the Book of Daniel,
+could not read the writing on the wall. Rav answers that it was
+written "in gematria", as `יטת יטת אדך פוגחמט`. Rashi explains these
+letters as Atbash of מנא מנא תקל ופרסין, and the tool gives the same
+result. Shmuel, Rabbi Yohanan and Rav Ashi propose other letter games
+on the same page, so the Talmud records a debate, not one answer.
 
 ### Albam, Atbah and Kabbalah
 
@@ -81,17 +92,23 @@ Hebrew:
   here, ק pairs with ת and ר with ש. ה and נ, left without a partner,
   swap with each other.
 
-Kabbalists count these swaps among the methods of temurah, "exchange".
-They sit next to gematria, where every letter is also a number.
+In Kabbalah these swaps belong to temurah, "exchange": a way of
+reading a text by trading letters. It sits next to gematria, where
+every letter is also a number. Both are methods of interpretation.
+They show what a reader can find in a text, not what its author
+intended.{{flag:tradition}}
 
-### The Baphomet theory
+### The Baphomet hypothesis
 
 In 1984 the Dead Sea Scrolls scholar Hugh Schonfield proposed that
 "Baphomet" is an Atbash code. The Knights Templar were accused of
 worshipping an idol of that name. Written in Hebrew, בפומת mirrors into
-שופיא, which Schonfield read as Sophia, Greek for "wisdom". Most
-historians disagree: the name more likely comes from the Old French
-form of "Muhammad". Type בפומת into the tool and judge for yourself.
+שופיא, which Schonfield read as Sophia, Greek for "wisdom".{{flag:tradition}}
+No document supports this, and historians reject it: the name most
+likely comes from the Old French form of "Muhammad". The tool shows the
+letter swap, but a letter swap alone proves no hidden meaning.
+
+{{note:tradition}}
 
 ### The Hebrew mirror table
 
@@ -126,9 +143,12 @@ and shin the second and second-to-last.
 
 ### Is Atbash in the Bible?
 
-Yes. Commentators find it in three verses of Jeremiah: 25:26 and 51:41,
-where Sheshach stands for Babel, and 51:1, where Lev-kamai stands for
-Kasdim, the Chaldeans.
+The Bible never names Atbash. Jewish commentators such as Rashi and
+Radak read two names in Jeremiah as Atbash: Sheshach (25:26, 51:41) for
+Babel and Lev-kamai (51:1) for Kasdim, the Chaldeans. Many modern
+scholars accept this for Sheshach. It remains an interpretation of the
+text, not a statement the text makes, and not a matter of religious
+doctrine.
 
 ### Can I use Atbash with Hebrew or Greek letters?
 
