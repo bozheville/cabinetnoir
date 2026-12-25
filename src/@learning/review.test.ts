@@ -10,6 +10,10 @@ import { getHistoryReview, getReviewFlags } from './review';
 
 const CIPHERS: string[] = [...encodingsList, ...encryptorsList];
 const LOCALES = ['en', 'fr', 'ua', 'de'];
+// Hebrew ships partial pages (atbash only) — valid in review-status,
+// but excluded from the full-coverage date checks below.
+const PARTIAL_LOCALES = ['he'];
+const KNOWN_LOCALES = [...LOCALES, ...PARTIAL_LOCALES];
 // Content pages that exist per cipher × locale in content/.
 const PAGES = ['how-it-works', 'guides', 'breaking-it', 'history', 'tool'];
 
@@ -26,7 +30,7 @@ describe('review-status config', () => {
         if (locales === null || typeof locales !== 'object') continue;
         expect(PAGES).toContain(page);
         for (const locale of Object.keys(asRecord(locales))) {
-          expect(LOCALES).toContain(locale);
+          expect(KNOWN_LOCALES).toContain(locale);
         }
       }
     }

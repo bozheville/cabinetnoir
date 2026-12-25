@@ -7,6 +7,15 @@
       "de": { "reviewed": true, "autoTranslated": true }
     }
   },
+  "atbash": {
+    "history": {
+      "en": { "reviewed": true, "autoTranslated": false },
+      "fr": { "reviewed": true, "autoTranslated": false },
+      "ua": { "reviewed": true, "autoTranslated": false },
+      "de": { "reviewed": true, "autoTranslated": false },
+      "he": { "reviewed": false, "autoTranslated": true }
+    }
+  },
   "caesar": {
     "history": {
       "en": { "reviewed": true, "autoTranslated": false },
