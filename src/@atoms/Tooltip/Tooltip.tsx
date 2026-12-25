@@ -28,7 +28,7 @@ const InfoButton = styled.button`
   border-radius: 50%;
   background: transparent;
   color: inherit;
-  font-family: Georgia, serif;
+  font-family: Georgia, 'Frank Ruhl Libre', serif;
   font-style: italic;
   font-size: 10px;
   line-height: 1;

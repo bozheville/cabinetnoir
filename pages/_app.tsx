@@ -64,6 +64,24 @@ const GlobalCSS = createGlobalStyle`
 }
 
 @font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("/fonts/Frank_Ruhl_Libre/FrankRuhlLibre-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F;
+}
+
+@font-face {
+  font-family: "Frank Ruhl Libre";
+  src: url("/fonts/Frank_Ruhl_Libre/FrankRuhlLibre-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F;
+}
+
+@font-face {
   font-family: "Roboto-Slab";
   src: url("/fonts/Roboto_Slab/static/RobotoSlab-Regular.ttf");
   font-style: normal;
