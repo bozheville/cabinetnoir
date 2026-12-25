@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import styled from 'styled-components';
 import { useTranslation } from 'next-i18next';
 import { ReleaseInfo, Button } from '@atoms';

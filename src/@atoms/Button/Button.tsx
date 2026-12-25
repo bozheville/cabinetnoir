@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import styled, { css } from 'styled-components';
 import { metal, focusRing, engraved } from '@theme/mixins';
 

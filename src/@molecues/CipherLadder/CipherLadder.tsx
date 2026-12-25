@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'next-i18next';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import styled from 'styled-components';
 
 import { BodyCopy, GreatPrimer, Minion } from '@typography';

@@ -1,7 +1,7 @@
 import React from 'react';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { useTranslation } from 'next-i18next';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import styled from 'styled-components';
 
 import { CipherLadder, Footer, Hero, Roadmap, Seo, StartHereCard } from '@molecues';

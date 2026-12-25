@@ -1,5 +1,5 @@
 import React from 'react';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import { Marked } from 'marked';
 import styled from 'styled-components';
 

@@ -1,5 +1,5 @@
 import { useTranslation } from 'next-i18next';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import React, { useEffect, useMemo, useState } from 'react';
 import styled from 'styled-components';
 

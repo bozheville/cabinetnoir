@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'next-i18next';
-import Link from 'next/link';
+import Link from '@lib/LocaleLink';
 import { useTheme } from 'styled-components';
 import styled from 'styled-components';
 
