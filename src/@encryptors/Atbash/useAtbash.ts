@@ -5,16 +5,35 @@ import { atbashCrypt, AtbashVariant, isVariantSupported } from './atbash-crypt';
 export const defaultAlphabetKey = (locale?: string): string =>
   locale === 'he' ? 'hebrew' : 'latin';
 
-// Until the reader picks an alphabet, the first letter typed decides:
-// Hebrew or Greek text gets its own alphabet, Latin text Latin. Pasting
-// Latin ciphertext on the Hebrew pages (or a practice challenge) then
-// still decrypts.
-export const detectAlphabetKey = (input: string, fallback: string): string => {
-  const letter = input.match(/[\u05D0-\u05EA\u0370-\u03FF\u1F00-\u1FFFA-Za-z]/)?.[0];
-  if (!letter) return fallback;
+const LETTER = /[\u05D0-\u05EA\u05DA\u05DD\u05DF\u05E3\u05E5\u0370-\u03FF\u1F00-\u1FFF\u0400-\u04FFA-Za-z\u00C0-\u00FF]/;
+const LATIN_KEYS = ['latin', 'german', 'french'];
+const CYRILLIC_KEYS = ['russian', 'ukrainian'];
+
+const scriptOf = (letter: string): 'hebrew' | 'greek' | 'cyrillic' | 'latin' => {
   if (/[\u05D0-\u05EA]/.test(letter)) return 'hebrew';
-  if (/[A-Za-z]/.test(letter)) return 'latin';
-  return 'greek';
+  if (/[\u0370-\u03FF\u1F00-\u1FFF]/.test(letter)) return 'greek';
+  if (/[\u0400-\u04FF]/.test(letter)) return 'cyrillic';
+  return 'latin';
+};
+
+const scriptOfKey = (key: string) =>
+  LATIN_KEYS.includes(key) ? 'latin' : CYRILLIC_KEYS.includes(key) ? 'cyrillic' : key;
+
+// The alphabet for a message, from the script of its first letter. The
+// current alphabet stays when it already covers that script (German or
+// French for Latin text, Russian or Ukrainian for Cyrillic).
+export const detectAlphabetKey = (input: string, current: string, locale?: string): string => {
+  const letter = input.match(LETTER)?.[0];
+  if (!letter) return current;
+  const script = scriptOf(letter);
+  if (scriptOfKey(current) === script) return current;
+  if (script === 'cyrillic') {
+    return locale === 'ua' || /[ҐґЄєІіЇї]/.test(input) ? 'ukrainian' : 'russian';
+  }
+  if (script === 'latin') {
+    return /[ÄäÖöÜüß]/.test(input) ? 'german' : 'latin';
+  }
+  return script;
 };
 
 export const useAtbash = ({
@@ -23,8 +42,19 @@ export const useAtbash = ({
   isDecryptMode,
   locale,
 }) => {
-  const [chosenAlphabetKey, setAlphabetKey] = useState<string | null>(null);
-  const alphabetKey = chosenAlphabetKey ?? detectAlphabetKey(input, defaultAlphabetKey(locale));
+  const [alphabetKey, setAlphabetKey] = useState(defaultAlphabetKey(locale));
+  // The first letter typed (or pasted) into an empty box switches the
+  // alphabet to that letter's script; a choice made after that sticks.
+  // (React's "adjust state when a prop changes" pattern, during render.)
+  const hasLetter = LETTER.test(input);
+  const [hadLetter, setHadLetter] = useState(false);
+  if (hasLetter !== hadLetter) {
+    setHadLetter(hasLetter);
+    if (hasLetter) {
+      const detected = detectAlphabetKey(input, alphabetKey, locale);
+      if (detected !== alphabetKey) setAlphabetKey(detected);
+    }
+  }
   const [variant, setVariant] = useState<AtbashVariant>('atbash');
   const [keepSpaces, setKeepSpaces] = useState(false);
   const [keepCase, setKeepCase] = useState(false);
