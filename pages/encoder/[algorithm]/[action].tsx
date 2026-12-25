@@ -9,7 +9,7 @@ import { encodingsList, encryptorsList, selfInverseList } from '@encryptors';
 import { LEARNING_TABS, CRYPTANALYSIS_TAB, hasTab, hasCryptanalysis } from '@learning/config';
 import { MARKDOWN_TOPICS, TOOL_TOPIC, TOOL_TOPIC_BY_ACTION } from '@learning/content';
 import type { HistoryReviewInfo } from '@learning/review';
-import { DEFAULT_LOCALE, SITE_URL, languageTag, ogImagePath, urlFor } from '@lib/sitemap-data';
+import { DEFAULT_LOCALE, SITE_URL, hasEncoderPage, languageTag, ogImagePath, urlFor } from '@lib/sitemap-data';
 import { primaryTrail } from '@hooks/useCipherTrail';
 import { useCipherTrail } from '@hooks/useCipherTrail';
 
@@ -178,7 +178,9 @@ export const getStaticPaths = async ({ locales }) => ({
       ...(hasCryptanalysis(algorithm) ? [CRYPTANALYSIS_TAB] : []),
       ...(LEARNING_TABS as string[]).filter((tab) => hasTab(algorithm, tab as any)),
     ].flatMap((action) =>
-      locales.map((locale) => ({ params: { algorithm, action }, locale }))
+      locales
+        .filter((locale) => hasEncoderPage(algorithm, locale))
+        .map((locale) => ({ params: { algorithm, action }, locale }))
     )
   ),
   fallback: false,

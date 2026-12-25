@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Key-parity check across public/locales/{en,fr,ua}/common.json."""
+"""Key-parity check across public/locales/{en,fr,ua,de}/common.json.
+
+he covers the Atbash pages only and falls back to en: it is checked for
+stray keys (every he key must exist in en), not for completeness.
+"""
 import json
 import sys
 from collections import OrderedDict
@@ -30,6 +34,13 @@ for locale, keys in trees.items():
             print('  missing:', key)
         for key in extra[:20]:
             print('  extra:', key)
+with open('public/locales/he/common.json', encoding='utf-8') as handle:
+    stray = sorted(set(leaves(json.load(handle))) - reference)
+if stray:
+    ok = False
+    print(f'he: {len(stray)} keys not in en')
+    for key in stray[:20]:
+        print('  extra:', key)
 if ok:
     print('parity ok')
     sys.exit(0)

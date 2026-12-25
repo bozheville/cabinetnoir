@@ -2,8 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const {
-  SUPPORTED_LOCALES,
   alternatesFor,
+  localesFor,
   buildSitemapPaths,
   urlFor,
 } = require('../src/@lib/sitemap-data');
@@ -285,7 +285,7 @@ const linksToXML = (paths, useGit) => {
       .map(({ hrefLang, href }) =>
         `\n    <xhtml:link rel="alternate" hreflang="${hrefLang}" href="${href}"/>`)
       .join('');
-    for (const locale of SUPPORTED_LOCALES) {
+    for (const locale of localesFor(pagePath)) {
       xml += `\n  <url>\n    <loc>${urlFor(pagePath, locale)}</loc>`;
       if (useGit) {
         const sources = sourcesFor(pagePath, locale);

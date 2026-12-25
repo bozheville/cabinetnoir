@@ -1,6 +1,6 @@
 import Document, { Html, Head, Main, NextScript } from 'next/document';
 import { ServerStyleSheet } from 'styled-components';
-import { languageTag } from '@lib/sitemap-data';
+import { RTL_LOCALES, languageTag } from '@lib/sitemap-data';
 
 export default class MyDocument extends Document {
   static async getInitialProps(ctx) {
@@ -31,8 +31,9 @@ export default class MyDocument extends Document {
 
   // The /ua route locale is Ukrainian, whose language code is `uk`.
   render() {
+    const locale = this.props.locale || 'en';
     return (
-      <Html lang={languageTag(this.props.locale || 'en')}>
+      <Html lang={languageTag(locale)} dir={RTL_LOCALES.includes(locale) ? 'rtl' : 'ltr'}>
         <Head>
           <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
           <link rel="icon" href="/icon.svg" type="image/svg+xml" />

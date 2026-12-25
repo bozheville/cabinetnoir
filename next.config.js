@@ -17,6 +17,21 @@ module.exports = {
         destination: '/encoder/:algorithm/cryptanalysis',
         permanent: true,
       },
+      // Hebrew exists for the Atbash pages only. Next's locale detection
+      // sends Hebrew browsers from / to /he, so the bare /he goes to the
+      // explicit /en (detection skips prefixed paths: no loop).
+      {
+        source: '/he',
+        destination: '/en',
+        permanent: false,
+        locale: false,
+      },
+      {
+        source: '/he/:path((?!encoder/atbash(?:/|$)).*)',
+        destination: '/:path',
+        permanent: true,
+        locale: false,
+      },
       // One canonical host: www duplicates the whole site otherwise.
       {
         source: '/:path*',
