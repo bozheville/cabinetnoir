@@ -15,7 +15,7 @@ const Card = styled(Paper).attrs({ tone: 'parchment' })`
   max-width: 720px;
   padding: 12px 16px;
   margin: 8px auto;
-  text-align: left;
+  text-align: start;
 `;
 
 const HeaderRow = styled.div`

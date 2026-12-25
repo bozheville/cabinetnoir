@@ -56,7 +56,7 @@ const fadeIn = keyframes`
 const CopiedToast = styled.div`
   position: absolute;
   bottom: 16px;
-  right: 52px;
+  inset-inline-end: 52px;
   z-index: 10;
   padding: 4px 10px;
   border: 1px solid ${({ theme }) => theme.metal.brass.dark};
@@ -196,6 +196,7 @@ const EncryptionInputs: React.FC<EncryptionInputsProps> = ({
         <TextArea
           value={input}
           onChange={handleInputChange}
+          dir="auto"
         />
       </div>
       <div data-guide="output" style={{ display: 'contents' }}>
@@ -207,6 +208,7 @@ const EncryptionInputs: React.FC<EncryptionInputsProps> = ({
           <TextArea
             value={output}
             readOnly={true}
+            dir="auto"
             ref={outputRef}
           />
         )}
@@ -216,7 +218,7 @@ const EncryptionInputs: React.FC<EncryptionInputsProps> = ({
         <IconButton
           label="Copy output"
           onClick={handleCopy}
-          style={{ position: 'absolute', bottom: '8px', right: '8px', zIndex: 10 }}
+          style={{ position: 'absolute', bottom: '8px', insetInlineEnd: '8px', zIndex: 10 }}
         >
           <CopyIcon />
         </IconButton>

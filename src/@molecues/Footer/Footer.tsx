@@ -27,7 +27,7 @@ const BMCWrapper = styled.div`
 
   & > span {
     display: inline-block;
-    padding-right: 8px;
+    padding-inline-end: 8px;
   }
 
   ${({ theme }) => theme.breakpoints.small} {

@@ -29,8 +29,9 @@ const Input = styled.input`
   height: 36px;
   padding: 0 12px;
   border: 1px solid ${({ theme }) => theme.paper.rule};
-  border-right: none;
-  border-radius: ${({ theme }) => theme.radius.paper} 0 0 ${({ theme }) => theme.radius.paper};
+  border-inline-end: none;
+  border-start-start-radius: ${({ theme }) => theme.radius.paper};
+  border-end-start-radius: ${({ theme }) => theme.radius.paper};
   background-color: ${({ theme }) => theme.paper.vellum};
   box-shadow: inset 0 1px 2px rgba(0,0,0,0.18);
   color: ${({ theme }) => theme.ink.primary};

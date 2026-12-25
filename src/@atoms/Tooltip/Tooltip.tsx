@@ -18,7 +18,7 @@ const InfoButton = styled.button`
   appearance: none;
   width: 15px;
   height: 15px;
-  margin-left: 5px;
+  margin-inline-start: 5px;
   padding: 0;
   flex-shrink: 0;
   display: inline-flex;
@@ -55,7 +55,7 @@ const Bubble = styled.span<{
   color: ${({ theme }) => theme.ink.primary};
   font-size: 12px;
   line-height: 1.4;
-  text-align: left;
+  text-align: start;
   white-space: normal;
   visibility: ${({ $visible }) => ($visible ? 'visible' : 'hidden')};
 

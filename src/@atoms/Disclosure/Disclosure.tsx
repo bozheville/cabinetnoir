@@ -23,7 +23,7 @@ const Header = styled.button`
   background: transparent;
   color: ${({ theme }) => theme.ink.cream};
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 
   &:hover {

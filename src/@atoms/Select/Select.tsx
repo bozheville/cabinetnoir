@@ -18,7 +18,8 @@ const NativeSelect = styled.select`
   appearance: none;
   width: 100%;
   height: 36px;
-  padding: 0 36px 0 16px;
+  padding-block: 0;
+  padding-inline: 16px 36px;
   ${metal('brass')}
   ${engraved('metal')}
   font-size: 13px;
@@ -31,7 +32,7 @@ const NativeSelect = styled.select`
 
 const ChevronWrap = styled.span`
   position: absolute;
-  right: 12px;
+  inset-inline-end: 12px;
   top: 50%;
   transform: translateY(-50%) rotate(90deg);
   color: ${({ theme }) => theme.ink.primary};

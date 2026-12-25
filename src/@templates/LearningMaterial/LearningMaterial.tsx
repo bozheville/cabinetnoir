@@ -85,7 +85,7 @@ const AutoNote = styled(Minion)`
   margin-top: 8px;
   padding: 8px 12px;
   border: 1px solid ${({ theme }) => theme.paper.rule};
-  border-left: 2px solid ${({ theme }) => theme.metal.brass.base};
+  border-inline-start: 2px solid ${({ theme }) => theme.metal.brass.base};
   color: ${({ theme }) => theme.ink.creamMuted};
 `;
 

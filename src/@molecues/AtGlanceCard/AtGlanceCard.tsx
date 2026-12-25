@@ -17,7 +17,7 @@ const Card = styled(Paper)`
   max-width: 720px;
   padding: 12px 16px;
   margin: 24px auto 16px;
-  text-align: left;
+  text-align: start;
 `;
 
 const Description = styled(BodyCopy)`

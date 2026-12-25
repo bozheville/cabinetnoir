@@ -9,8 +9,8 @@ import { getTimeline } from '@learning/timelines';
 // Vertical brass rail with copper lozenge markers.
 const List = styled.div`
   margin: 12px 0;
-  border-left: 2px solid ${({ theme }) => theme.metal.brass.base};
-  padding-left: 16px;
+  border-inline-start: 2px solid ${({ theme }) => theme.metal.brass.base};
+  padding-inline-start: 16px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -22,7 +22,7 @@ const EventRow = styled.div`
   &::before {
     content: '';
     position: absolute;
-    left: -22px;
+    inset-inline-start: -22px;
     top: 5px;
     width: 8px;
     height: 8px;

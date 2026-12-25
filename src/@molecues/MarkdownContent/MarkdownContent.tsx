@@ -16,7 +16,7 @@ const Wrapper = styled.div`
   width: 100%;
   margin: 0 auto;
   line-height: 1.6;
-  text-align: left;
+  text-align: start;
   font-family: ${({ theme }) => theme.type.body};
   color: ${({ theme }) => theme.ink.primary};
 
@@ -34,13 +34,13 @@ const Wrapper = styled.div`
 
   ul, ol {
     margin: 8px 0;
-    padding-left: 24px;
+    padding-inline-start: 24px;
   }
 
   blockquote {
     margin: 8px 0;
     padding: 4px 12px;
-    border-left: 2px solid ${({ theme }) => theme.metal.brass.base};
+    border-inline-start: 2px solid ${({ theme }) => theme.metal.brass.base};
     font-style: italic;
     color: ${({ theme }) => theme.ink.secondary};
   }
@@ -76,7 +76,7 @@ const Wrapper = styled.div`
   th, td {
     border: 1px solid ${({ theme }) => theme.paper.rule};
     padding: 4px 8px;
-    text-align: left;
+    text-align: start;
   }
 
   th {
