@@ -6,7 +6,7 @@
 2. C'est toute l'installation — Atbash n'a pas de clé. Le sélecteur
    {{control:alphabet-selector}} choisit seulement quel alphabet est retourné
    (latin par défaut ; le miroir marche aussi sur l'allemand, le
-   français, le russe et l'ukrainien).
+   français, le russe, l'ukrainien, l'hébreu et le grec).
 3. Lisez le texte en miroir dans {{control:output}}.
 
 ## Déchiffrez un message reçu

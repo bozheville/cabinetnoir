@@ -43,6 +43,10 @@ ALLOWLIST = {
     'glossary.rail-fence.name',
     'processing.adfgvx.variants.adfgx',
     'processing.adfgvx.variants.adfgvx',
+    # Proper names of the Hebrew Atbash variants.
+    'processing.atbash.variants.atbash',
+    'processing.atbash.variants.albam',
+    'processing.atbash.variants.atbah',
     'learning.autokey.origin',
     # "France, 1895" is the same in French.
     'learning.bifid.era',

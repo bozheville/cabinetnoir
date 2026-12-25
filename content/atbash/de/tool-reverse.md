@@ -12,7 +12,9 @@ dem falschen, landen die Buchstaben an den falschen Stellen.
   erscheint in {{control:output}}.
 - Wähle in {{control:alphabet-selector}} das Alphabet des Absenders.
   Das französische Alphabet ist hier schlicht A–Z, es entschlüsselt
-  also genau wie das lateinische.
+  also genau wie das lateinische. Hebräisch und Griechisch gibt es
+  auch. Bei Hebräisch schaltet {{control:variant-selector}} auf Albam
+  oder Atbach um.
 - Beim Entschlüsseln gibt es keine Kästchen für Leerzeichen oder
   Großschreibung. Leerzeichen und Großbuchstaben bleiben immer.
   Ziffern, Satzzeichen und Buchstaben außerhalb des Alphabets fallen
@@ -29,8 +31,24 @@ Ausrufezeichen.
 
 Das falsche Alphabet zeigt, wie wichtig die Einstellung ist. Mit dem
 deutschen Alphabet, das 30 Buchstaben hat, ergibt `IVEVIHVNV` den Text
-`QCUCQRCMC`. Mit dem russischen oder ukrainischen Alphabet bleibt die
-Ausgabe leer, weil kein lateinischer Buchstabe übrig bleibt.
+`QCUCQRCMC`. Mit dem russischen, ukrainischen, hebräischen oder
+griechischen Alphabet bleibt die Ausgabe leer, weil kein lateinischer
+Buchstabe übrig bleibt. Umgekehrt gilt dasselbe: Hebräischer
+Geheimtext ergibt mit dem lateinischen Alphabet nichts.
+
+## Hebräisches Atbasch entschlüsseln
+
+Wähle Hebräisch in {{control:alphabet-selector}} und füge ששך ein. Das
+Werkzeug liefert בבל, Babel. So lesen Raschi und der aramäische Targum
+das Wort Scheschach in Jeremia 25,26. Endbuchstaben und Nikkud werden
+vor dem Spiegeln gefaltet, also gilt ך als כ und landet auf ל.
+{{control:final-forms}} legt fest, ob Buchstaben am Wortende im
+Klartext als ך ם ן ף ץ erscheinen.
+
+Probier לב קמי aus Jeremia 51,1: Es ergibt כש דים, Kasdim, die
+Chaldäer. Die Geschichte dieser Verse, den Talmud und die
+Schwesterchiffren Albam und Atbach findest du auf der
+[Seite zum Verschlüsseln mit Atbasch](/encoder/atbash/direct).
 
 ## Die Spiegeltabelle von Atbasch
 

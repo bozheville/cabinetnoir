@@ -39,9 +39,11 @@ Jede Chiffre auf dieser Seite fragt: „Wie lautet der Schlüssel?“
 Atbasch ist das Gegenbeispiel, an dem diese Frage erst klar wird. Ein
 Alphabet lässt sich nur auf genau eine Weise umdrehen, also ist die
 Zuordnung allgemein bekannt. Mit der Alphabetauswahl im Werkzeug
-spielst du denselben Trick mit dem deutschen, französischen, russischen
-oder ukrainischen Alphabet. Der Spiegel funktioniert mit jeder
-geordneten Schrift, und das Alphabet ist die einzige „Wahl“, die
-bleibt.
+spielst du denselben Trick mit dem deutschen, französischen,
+russischen, ukrainischen, hebräischen oder griechischen Alphabet. Der
+Spiegel funktioniert mit jeder geordneten Schrift, und das Alphabet ist
+die einzige „Wahl“, die bleibt. Im Hebräischen, wo die Chiffre
+entstand, kommen zwei feste Geschwister dazu: Albam tauscht die beiden
+Hälften des Alphabets, Atbach paart Buchstaben nach ihrem Zahlenwert.
 
 {{try:atbash-basic}}

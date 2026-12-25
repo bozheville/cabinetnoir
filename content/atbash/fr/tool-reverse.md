@@ -12,7 +12,9 @@ lettres tombent au mauvais endroit.
   clair s'affiche dans {{control:output}}.
 - Choisissez l'alphabet de l'expéditeur dans
   {{control:alphabet-selector}}. L'alphabet français est ici un simple
-  A–Z : il déchiffre exactement comme le latin.
+  A–Z : il déchiffre exactement comme le latin. L'hébreu et le grec
+  sont aussi proposés ; en hébreu, {{control:variant-selector}} passe
+  à l'Albam ou à l'Atbah.
 - Côté déchiffrement, il n'y a pas de cases pour les espaces et la
   casse. Les espaces et les majuscules restent toujours ; les chiffres,
   la ponctuation et les lettres hors de l'alphabet sont supprimés.
@@ -27,8 +29,23 @@ partant de la fin ; V tombe sur E. Écrit avec espaces et majuscules,
 
 Le mauvais alphabet montre l'importance du réglage. Avec l'alphabet
 allemand, qui compte 30 lettres, `IVEVIHVNV` donne `QCUCQRCMC`. Avec
-l'alphabet russe ou ukrainien, le résultat est vide : aucune lettre
-latine ne passe.
+l'alphabet russe, ukrainien, hébreu ou grec, le résultat est vide :
+aucune lettre latine ne passe. L'inverse est vrai aussi : un texte
+chiffré en hébreu ne donne rien avec l'alphabet latin.
+
+## Déchiffrer l'Atbash hébreu
+
+Choisissez l'hébreu dans {{control:alphabet-selector}} et collez ששך.
+L'outil rend בבל, Babel : c'est ainsi que Rachi et le Targum araméen
+lisent Sheshach en Jérémie 25:26. Les lettres finales et le niqqud sont
+ramenés à la forme simple avant le miroir : ך se lit donc comme כ et
+tombe sur ל. {{control:final-forms}} décide si les lettres en fin de
+mot du texte clair s'affichent en ך ם ן ף ץ.
+
+Essayez לב קמי, tiré de Jérémie 51:1 : le texte déchiffré est כש דים,
+Kasdim, les Chaldéens. L'histoire de ces versets, le Talmud et les
+chiffres frères Albam et Atbah sont racontés sur la
+[page de l'encodeur Atbash](/encoder/atbash/direct).
 
 ## La table miroir d'Atbash
 

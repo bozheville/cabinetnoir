@@ -37,8 +37,11 @@ Chaque chiffre de ce site demande « quelle est la clé ? ». Atbash est
 le contre-exemple qui définit la question : il n'existe qu'une seule
 façon de retourner un alphabet, la correspondance est donc publique.
 Le sélecteur d'alphabet de l'outil applique la même astuce aux
-alphabets allemand, français, russe ou ukrainien — l'idée du miroir
-marche sur tout système d'écriture ordonné, et choisir l'alphabet est
-le seul « choix » restant.
+alphabets allemand, français, russe, ukrainien, hébreu ou grec —
+l'idée du miroir marche sur tout système d'écriture ordonné, et
+choisir l'alphabet est le seul « choix » restant. L'hébreu, où le
+chiffre est né, ajoute deux variantes fixes : l'Albam échange les deux
+moitiés de l'alphabet, l'Atbah apparie les lettres selon leur valeur
+numérique.
 
 {{try:atbash-basic}}

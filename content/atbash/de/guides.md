@@ -6,7 +6,8 @@
 2. Mehr musst du nicht einstellen, Atbasch hat keinen Schlüssel.
    {{control:alphabet-selector}} legt nur fest, welches Alphabet
    gespiegelt wird. Standard ist Lateinisch, der Spiegel funktioniert
-   aber auch mit Deutsch, Französisch, Russisch und Ukrainisch.
+   aber auch mit Deutsch, Französisch, Russisch, Ukrainisch, Hebräisch
+   und Griechisch.
 3. Lies den gespiegelten Text in {{control:output}}.
 
 ## Eine erhaltene Nachricht entschlüsseln
