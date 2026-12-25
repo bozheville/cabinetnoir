@@ -39,11 +39,19 @@ const Row = styled.div`
   mask-image: linear-gradient(to right, black 0%, black 85%, transparent 100%);
   -webkit-mask-image: linear-gradient(to right, black 0%, black 85%, transparent 100%);
 
+  [dir='rtl'] & {
+    mask-image: linear-gradient(to left, black 0%, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to left, black 0%, black 85%, transparent 100%);
+  }
+
   ${({ theme }) => theme.breakpoints.tablet} {
     flex-wrap: wrap;
     overflow-x: visible;
-    mask-image: none;
-    -webkit-mask-image: none;
+    &,
+    [dir='rtl'] & {
+      mask-image: none;
+      -webkit-mask-image: none;
+    }
   }
 `;
 
