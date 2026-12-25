@@ -11,7 +11,8 @@ wrong one and the letters land in the wrong places.
   appears in {{control:output}}.
 - Choose the sender's alphabet in {{control:alphabet-selector}}. The
   French alphabet here is plain A–Z, so it decrypts exactly like
-  Latin.
+  Latin. Hebrew and Greek are there too; with Hebrew,
+  {{control:variant-selector}} switches to Albam or Atbah.
 - The decrypt side has no space or case toggles. Spaces and capitals
   always stay; digits, punctuation and letters outside the alphabet
   are dropped.
@@ -26,8 +27,23 @@ wrong one and the letters land in the wrong places.
 
 The wrong alphabet shows how much the setting matters. With the German
 alphabet, which has 30 letters, `IVEVIHVNV` gives `QCUCQRCMC`. With
-the Russian or Ukrainian alphabet the output is empty, because no
-Latin letter survives.
+the Russian, Ukrainian, Hebrew or Greek alphabet the output is empty,
+because no Latin letter survives. The same holds the other way: Hebrew
+ciphertext under the Latin alphabet gives nothing.
+
+## Decrypting Hebrew Atbash
+
+Pick Hebrew in {{control:alphabet-selector}} and paste ששך. The tool
+gives בבל, Babel: the reading Rashi and the Aramaic Targum give for
+Sheshach in Jeremiah 25:26. Final letters and niqqud are folded before
+the mirror, so ך reads as כ and lands on ל. {{control:final-forms}}
+decides whether word-final letters in the plaintext come out as ך ם ן
+ף ץ.
+
+Try לב קמי from Jeremiah 51:1: it decrypts to כש דים, Kasdim, the
+Chaldeans. The story of these verses, the Talmud and the sister
+ciphers Albam and Atbah is on the
+[Atbash cipher encoder page](/encoder/atbash/direct).
 
 ## The Atbash mirror table
 

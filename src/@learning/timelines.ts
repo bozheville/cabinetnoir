@@ -181,6 +181,11 @@ export const TIMELINES: Record<string, TimelineEvent[]> = {
       sourceUrl: 'https://en.wikipedia.org/wiki/Atbash',
     },
     {
+      year: 'c. 500',
+      textKey: 'learning.timeline.atbash.500',
+      sourceUrl: 'https://www.sefaria.org/Shabbat.104a',
+    },
+    {
       year: 'c. 1100',
       textKey: 'learning.timeline.atbash.1100',
       sourceUrl: 'https://en.wikipedia.org/wiki/Atbash',

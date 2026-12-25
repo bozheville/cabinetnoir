@@ -6,7 +6,7 @@
 2. That is the whole setup — Atbash has no key. The
    {{control:alphabet-selector}} only chooses which alphabet gets
    mirrored (Latin by default; the mirror works on German, French,
-   Russian and Ukrainian too).
+   Russian, Ukrainian, Hebrew and Greek too).
 3. Read the mirrored text in {{control:output}}.
 
 ## Decrypt a message you received

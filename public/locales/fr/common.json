@@ -1472,7 +1472,8 @@
       },
       "atbash": {
         "1100": "Les commentateurs médiévaux (Rachi, puis Radak) discutent les passages Atbash de Jérémie, le plus ancien chiffre de substitution attesté.",
-        "586bc": "Le Livre de Jérémie écrit Babylone SHESHACH et les Chaldéens LEV-KAMAI — lectures Atbash confirmées par les commentateurs."
+        "586bc": "Le Livre de Jérémie écrit Babylone SHESHACH et les Chaldéens LEV-KAMAI — lectures Atbash confirmées par les commentateurs.",
+        "500": "Le Talmud de Babylone récite l'alphabet en paires Atbash et Albam (Shabbat 104a) et lit l'inscription du mur de Balthazar en Atbash (Sanhédrin 22a)."
       },
       "morse": {
         "1837": "Samuel Morse et Alfred Vail mettent au point le télégraphe électrique et la première version de leur code.",

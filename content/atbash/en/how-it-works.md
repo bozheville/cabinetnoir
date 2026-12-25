@@ -37,7 +37,10 @@ Every cipher on this site asks "what is the key?" Atbash is the
 counter-example that defines the question: there is exactly one way
 to flip an alphabet, so the mapping is public knowledge. The tool's
 alphabet selector lets you play the same trick on German, French,
-Russian or Ukrainian alphabets — the mirror idea works on any ordered
-writing system, and picking the alphabet is the only "choice" left.
+Russian, Ukrainian, Hebrew or Greek — the mirror idea works on any
+ordered writing system, and picking the alphabet is the only "choice"
+left. Hebrew, where the cipher was born, adds two fixed siblings:
+Albam swaps the two halves of the alphabet, Atbah pairs letters by
+numeric value.
 
 {{try:atbash-basic}}

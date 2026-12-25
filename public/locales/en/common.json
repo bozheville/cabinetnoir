@@ -1646,7 +1646,8 @@
       },
       "atbash": {
         "1100": "Medieval commentators (Rashi, then Radak) discuss the Atbash passages of Jeremiah, the oldest attested substitution cipher.",
-        "586bc": "The Book of Jeremiah writes Babylon as SHESHACH and the Chaldeans as LEV-KAMAI — Atbash readings confirmed by commentators."
+        "586bc": "The Book of Jeremiah writes Babylon as SHESHACH and the Chaldeans as LEV-KAMAI — Atbash readings confirmed by commentators.",
+        "500": "The Babylonian Talmud recites the alphabet in Atbash and Albam pairs (Shabbat 104a) and reads Belshazzar's wall as Atbash (Sanhedrin 22a)."
       },
       "morse": {
         "1837": "Samuel Morse and Alfred Vail develop the electric telegraph and the first version of their code.",
