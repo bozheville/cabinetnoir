@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cabinetnoir.eu</loc>
-    <lastmod>2026-12-23T00:30:09+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/fr</loc>
-    <lastmod>2026-12-23T00:30:09+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/ua</loc>
-    <lastmod>2026-12-23T00:30:09+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/de</loc>
-    <lastmod>2026-12-23T00:29:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua"/>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/sitemap</loc>
-    <lastmod>2026-11-15T18:18:47+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/sitemap"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/sitemap"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/sitemap"/>
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/fr/sitemap</loc>
-    <lastmod>2026-11-15T18:18:47+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/sitemap"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/sitemap"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/sitemap"/>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/ua/sitemap</loc>
-    <lastmod>2026-11-15T18:18:47+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/sitemap"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/sitemap"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/sitemap"/>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/de/sitemap</loc>
-    <lastmod>2026-12-23T00:29:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/sitemap"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/sitemap"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/sitemap"/>
@@ -3240,7 +3240,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/encoder/vigenere/direct</loc>
-    <lastmod>2026-11-13T11:53:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/direct"/>
@@ -3249,7 +3249,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/fr/encoder/vigenere/direct</loc>
-    <lastmod>2026-11-13T11:53:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/direct"/>
@@ -3258,7 +3258,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/ua/encoder/vigenere/direct</loc>
-    <lastmod>2026-11-13T11:53:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/direct"/>
@@ -3267,7 +3267,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/de/encoder/vigenere/direct</loc>
-    <lastmod>2026-12-23T00:30:04+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/direct"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/direct"/>
@@ -3276,7 +3276,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/encoder/vigenere/reverse</loc>
-    <lastmod>2026-11-26T16:04:53+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/reverse"/>
@@ -3285,7 +3285,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/fr/encoder/vigenere/reverse</loc>
-    <lastmod>2026-11-26T16:04:53+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/reverse"/>
@@ -3294,7 +3294,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/ua/encoder/vigenere/reverse</loc>
-    <lastmod>2026-11-26T16:04:53+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/reverse"/>
@@ -3303,7 +3303,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/de/encoder/vigenere/reverse</loc>
-    <lastmod>2026-12-23T00:30:04+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/reverse"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/reverse"/>
@@ -3312,7 +3312,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/encoder/vigenere/cryptanalysis</loc>
-    <lastmod>2026-11-07T11:02:20+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/cryptanalysis"/>
@@ -3321,7 +3321,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/fr/encoder/vigenere/cryptanalysis</loc>
-    <lastmod>2026-11-07T11:02:20+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/cryptanalysis"/>
@@ -3330,7 +3330,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/ua/encoder/vigenere/cryptanalysis</loc>
-    <lastmod>2026-11-07T11:02:20+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/cryptanalysis"/>
@@ -3339,7 +3339,7 @@
   </url>
   <url>
     <loc>https://cabinetnoir.eu/de/encoder/vigenere/cryptanalysis</loc>
-    <lastmod>2026-12-23T00:29:49+01:00</lastmod>
+    <lastmod>2026-12-25T11:47:31+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cabinetnoir.eu/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://cabinetnoir.eu/fr/encoder/vigenere/cryptanalysis"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://cabinetnoir.eu/ua/encoder/vigenere/cryptanalysis"/>
