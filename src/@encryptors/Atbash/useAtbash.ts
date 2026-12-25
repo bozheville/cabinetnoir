@@ -5,13 +5,26 @@ import { atbashCrypt, AtbashVariant, isVariantSupported } from './atbash-crypt';
 export const defaultAlphabetKey = (locale?: string): string =>
   locale === 'he' ? 'hebrew' : 'latin';
 
+// Until the reader picks an alphabet, the first letter typed decides:
+// Hebrew or Greek text gets its own alphabet, Latin text Latin. Pasting
+// Latin ciphertext on the Hebrew pages (or a practice challenge) then
+// still decrypts.
+export const detectAlphabetKey = (input: string, fallback: string): string => {
+  const letter = input.match(/[\u05D0-\u05EA\u0370-\u03FF\u1F00-\u1FFFA-Za-z]/)?.[0];
+  if (!letter) return fallback;
+  if (/[\u05D0-\u05EA]/.test(letter)) return 'hebrew';
+  if (/[A-Za-z]/.test(letter)) return 'latin';
+  return 'greek';
+};
+
 export const useAtbash = ({
   input,
   onProcessingEnd,
   isDecryptMode,
   locale,
 }) => {
-  const [alphabetKey, setAlphabetKey] = useState(defaultAlphabetKey(locale));
+  const [chosenAlphabetKey, setAlphabetKey] = useState<string | null>(null);
+  const alphabetKey = chosenAlphabetKey ?? detectAlphabetKey(input, defaultAlphabetKey(locale));
   const [variant, setVariant] = useState<AtbashVariant>('atbash');
   const [keepSpaces, setKeepSpaces] = useState(false);
   const [keepCase, setKeepCase] = useState(false);
