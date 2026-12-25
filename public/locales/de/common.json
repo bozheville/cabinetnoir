@@ -180,7 +180,9 @@
     "german": "Deutsch",
     "french": "Französisch",
     "russian": "Russisch",
-    "ukrainian": "Ukrainisch"
+    "ukrainian": "Ukrainisch",
+    "hebrew": "Hebräisch",
+    "greek": "Griechisch"
   },
   "processing": {
     "affine": {
@@ -248,7 +250,19 @@
       "short_title": "Atbasch",
       "directAction": "Verschlüsseln",
       "reverseAction": "Entschlüsseln",
-      "messageLabel": "Kryptogramm"
+      "messageLabel": "Kryptogramm",
+      "settings": {
+        "alphabet": "Alphabet",
+        "variant": "Variante",
+        "keep_spaces": "Leerzeichen behalten",
+        "keep_case": "Groß-/Kleinschreibung behalten",
+        "final_forms": "Endbuchstaben"
+      },
+      "variants": {
+        "atbash": "Atbasch (א↔ת)",
+        "albam": "Albam (א↔ל)",
+        "atbah": "Atbach (א↔ט)"
+      }
     },
     "caesar": {
       "title": "Caesar-Verschlüsselung",
@@ -1591,7 +1605,8 @@
       "link-board": "die Verknüpfungstafel",
       "alphabet-ring": "die Alphabetscheibe",
       "merged-ic": "die Englisch-Anzeige",
-      "loose-letters": "die nicht platzierten Buchstaben"
+      "loose-letters": "die nicht platzierten Buchstaben",
+      "final-forms": "das Kästchen „Endbuchstaben“"
     },
     "timeline": {
       "source": "Quelle",
@@ -2189,7 +2204,9 @@
         "keepSpaces": "Leerzeichen behalten: Leerzeichen laufen wie Buchstaben durch das Zickzack, statt entfernt zu werden."
       },
       "atbash": {
-        "alphabet": "Die Alphabetauswahl: Atbasch spiegelt das gewählte Alphabet. Mehr lässt sich an der Chiffre nicht einstellen."
+        "alphabet": "Die Alphabetauswahl: Atbasch spiegelt das gewählte Alphabet. Mehr lässt sich an der Chiffre nicht einstellen.",
+        "variant": "Die hebräische Variante: Atbasch spiegelt das Alphabet, Albam tauscht seine Hälften, Atbach paart Buchstaben, deren Zahlenwerte 10, 100 oder 500 ergeben.",
+        "finalForms": "Schreibt כ מ נ פ צ am Wortende in ihrer Endform (ך ם ן ף ץ), wie im gedruckten Hebräisch."
       },
       "morse": {
         "dot": "Das Zeichen, das in der Ausgabe für das kurze Signal (den Punkt) steht.",

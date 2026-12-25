@@ -1,10 +1,12 @@
 import React from 'react';
 import styled from 'styled-components';
+import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 
 import { alphabetCollection } from '../constants';
 import { CrypterProps } from '../types';
 import { useAtbash } from './useAtbash';
+import { ATBASH_VARIANTS, isVariantSupported } from './atbash-crypt';
 import { Cluster, Select, Stack, Toggle } from '@atoms';
 import Tooltip from '@atoms/Tooltip';
 import { ControlGroup } from '@organisms/ControlPanel';
@@ -14,6 +16,10 @@ const PaneStack = styled(Stack)`
   padding: 0 16px 16px;
 `;
 
+// Alphabets with letter cases; Hebrew has none.
+const CASED_ALPHABETS = ['latin', 'german', 'french', 'russian', 'ukrainian', 'greek'];
+const FINAL_FORM_ALPHABETS = ['hebrew'];
+
 const Atbash: React.FC<CrypterProps> = ({
   input,
   onProcessingEnd,
@@ -21,17 +27,23 @@ const Atbash: React.FC<CrypterProps> = ({
   ...paneProps
 }) => {
   const { t } = useTranslation('common');
+  const { locale } = useRouter();
   const {
+    alphabetKey,
+    variant,
     keepCase,
     keepSpaces,
-    alphabetKey,
+    finalForms,
+    handleAphabetKeyChange,
+    handleVariantChange,
     handleKeepSpacesChange,
     handleKeepCaseChange,
-    handleAphabetKeyChange,
+    handleFinalFormsChange,
   } = useAtbash({
     input,
     onProcessingEnd,
     isDecryptMode,
+    locale,
   });
 
   return (
@@ -40,8 +52,9 @@ const Atbash: React.FC<CrypterProps> = ({
         <ControlGroup>
           <Tooltip content={t('learning.tooltips.atbash.alphabet')}>
             <Select
-              data-guide="alphabet"
-              defaultValue={alphabetKey}
+              data-guide="alphabet-selector"
+              aria-label={t('processing.atbash.settings.alphabet')}
+              value={alphabetKey}
               onChange={handleAphabetKeyChange}
               options={alphabetCollection.map((item) => ({
                 value: item.type,
@@ -50,22 +63,56 @@ const Atbash: React.FC<CrypterProps> = ({
             />
           </Tooltip>
         </ControlGroup>
+        {alphabetKey === 'hebrew' && (
+          <ControlGroup>
+            <Tooltip content={t('learning.tooltips.atbash.variant')}>
+              <Select
+                data-guide="variant-selector"
+                aria-label={t('processing.atbash.settings.variant')}
+                value={variant}
+                onChange={handleVariantChange}
+                options={ATBASH_VARIANTS
+                  .filter((item) => isVariantSupported(alphabetKey, item))
+                  .map((item) => ({
+                    value: item,
+                    label: t(`processing.atbash.variants.${item}`),
+                  }))}
+              />
+            </Tooltip>
+          </ControlGroup>
+        )}
+        {FINAL_FORM_ALPHABETS.includes(alphabetKey) && (
+          <ControlGroup>
+            <Tooltip content={t('learning.tooltips.atbash.finalForms')}>
+              <Toggle
+                data-guide="final-forms"
+                label={t('processing.atbash.settings.final_forms')}
+                checked={finalForms}
+                onChange={handleFinalFormsChange}
+              />
+            </Tooltip>
+          </ControlGroup>
+        )}
         {!isDecryptMode && (
           <>
             <ControlGroup>
               <Toggle
-                label="Keep spaces"
+                data-guide="keep-spaces"
+                label={t('processing.atbash.settings.keep_spaces')}
                 checked={keepSpaces}
                 onChange={handleKeepSpacesChange}
               />
             </ControlGroup>
-            <ControlGroup>
-              <Toggle
-                label="Keep case"
-                checked={keepCase}
-                onChange={handleKeepCaseChange}
-              />
-            </ControlGroup>
+            {CASED_ALPHABETS.includes(alphabetKey) && (
+              <ControlGroup>
+                <Toggle
+                  data-guide="keep-case"
+                  label={t('processing.atbash.settings.keep_case')}
+                  checked={keepCase}
+                  onChange={handleKeepCaseChange}
+                />
+              </ControlGroup>
+            )}
           </>
         )}
       </Cluster>

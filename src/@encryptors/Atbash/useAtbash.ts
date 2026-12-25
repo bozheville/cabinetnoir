@@ -1,40 +1,53 @@
-import { useState } from 'react';
-import { useMonoalphabetic } from '../Monoalphabetic/useMonoalphabetic';
-import { getAlphabet } from '../constants';
-import { reverse } from '@encryptors/utils';
+import { useEffect, useState } from 'react';
+import { atbashCrypt, AtbashVariant, isVariantSupported } from './atbash-crypt';
 
-const DEFAULT_ALPHABET_KEY = 'latin';
-const DEFAULT_ALPHABET = getAlphabet({ key: DEFAULT_ALPHABET_KEY }).value;
-const DEFAULT_TARGET_ALPHABET = reverse(DEFAULT_ALPHABET);
+// The Hebrew pages open on the Hebrew alphabet; every other locale on Latin.
+export const defaultAlphabetKey = (locale?: string): string =>
+  locale === 'he' ? 'hebrew' : 'latin';
 
 export const useAtbash = ({
   input,
   onProcessingEnd,
   isDecryptMode,
+  locale,
 }) => {
-  const [alphabet, setAlphabet] = useState(DEFAULT_ALPHABET);
-  const [targetAlphabet, setTargetAlphabet] = useState(DEFAULT_TARGET_ALPHABET);
-  const [alphabetKey, setAlphabetKey] = useState(DEFAULT_ALPHABET_KEY);
+  const [alphabetKey, setAlphabetKey] = useState(defaultAlphabetKey(locale));
+  const [variant, setVariant] = useState<AtbashVariant>('atbash');
+  const [keepSpaces, setKeepSpaces] = useState(false);
+  const [keepCase, setKeepCase] = useState(false);
+  const [finalForms, setFinalForms] = useState(true);
 
-  const monoalphabeticProps = useMonoalphabetic({
-    input,
-    onProcessingEnd,
-    isDecryptMode,
-    alphabet,
-    targetAlphabet,
-  });
+  useEffect(() => {
+    // Decrypting keeps the layout as typed, like the other substitutions.
+    const output = atbashCrypt({
+      input,
+      alphabetKey,
+      variant: isVariantSupported(alphabetKey, variant) ? variant : 'atbash',
+      keepSpaces: isDecryptMode || keepSpaces,
+      keepCase: isDecryptMode || keepCase,
+      finalForms,
+    });
+    onProcessingEnd({ output });
+  }, [input, isDecryptMode, alphabetKey, variant, keepSpaces, keepCase, finalForms]);
 
   const handleAphabetKeyChange = (event) => {
     const key = event.target.value;
-    const newAlphabet = getAlphabet({ key }).value;
     setAlphabetKey(key);
-    setAlphabet(newAlphabet);
-    setTargetAlphabet(reverse(newAlphabet));
+    if (!isVariantSupported(key, variant)) {
+      setVariant('atbash');
+    }
   };
 
   return {
     alphabetKey,
+    variant,
+    keepSpaces,
+    keepCase,
+    finalForms,
     handleAphabetKeyChange,
-    ...monoalphabeticProps
+    handleVariantChange: (event) => setVariant(event.target.value as AtbashVariant),
+    handleKeepSpacesChange: (event) => setKeepSpaces(event.target.checked),
+    handleKeepCaseChange: (event) => setKeepCase(event.target.checked),
+    handleFinalFormsChange: (event) => setFinalForms(event.target.checked),
   };
 };

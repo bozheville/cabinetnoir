@@ -6,7 +6,9 @@
     "german": "Allemand",
     "french": "Français",
     "russian": "Russe",
-    "ukrainian": "Ukrainien"
+    "ukrainian": "Ukrainien",
+    "hebrew": "Hébreu",
+    "greek": "Grec"
   },
   "processing": {
     "affine": {
@@ -74,7 +76,19 @@
       "short_title": "Atbash",
       "directAction": "Chiffrer",
       "reverseAction": "Déchiffrer",
-      "messageLabel": "Cryptogramme"
+      "messageLabel": "Cryptogramme",
+      "settings": {
+        "alphabet": "Alphabet",
+        "variant": "Variante",
+        "keep_spaces": "Conserver les espaces",
+        "keep_case": "Conserver la casse",
+        "final_forms": "Lettres finales"
+      },
+      "variants": {
+        "atbash": "Atbash (א↔ת)",
+        "albam": "Albam (א↔ל)",
+        "atbah": "Atbah (א↔ט)"
+      }
     },
     "caesar": {
       "title": "Chiffre de César",
@@ -1417,7 +1431,8 @@
       "link-board": "le tableau des liens",
       "alphabet-ring": "l'anneau de l'alphabet",
       "merged-ic": "l'indicateur d'anglais",
-      "loose-letters": "les lettres non placées"
+      "loose-letters": "les lettres non placées",
+      "final-forms": "la case « Lettres finales »"
     },
     "timeline": {
       "source": "Source",
@@ -1990,7 +2005,9 @@
         "shift": "Le décalage b de y = a·x + b — l'ajout à la César appliqué après la multiplication."
       },
       "atbash": {
-        "alphabet": "Le sélecteur d'alphabet : Atbash met en miroir l'alphabet choisi — le seul choix offert par le chiffre."
+        "alphabet": "Le sélecteur d'alphabet : Atbash met en miroir l'alphabet choisi — le seul choix offert par le chiffre.",
+        "variant": "La variante hébraïque : Atbash met l'alphabet en miroir, Albam échange ses deux moitiés, Atbah apparie les lettres dont les valeurs font 10, 100 ou 500.",
+        "finalForms": "Écrire כ מ נ פ צ sous leur forme finale (ך ם ן ף ץ) en fin de mot, comme dans un texte hébreu imprimé."
       },
       "keyword": {
         "keyword": "Le mot-clé construit l'alphabet chiffré : ses lettres d'abord (doublons supprimés), puis les lettres restantes dans l'ordre.",

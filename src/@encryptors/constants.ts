@@ -23,6 +23,14 @@ export const alphabetCollection = [
     type: 'ukrainian',
     value: 'АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ',
   },
+  {
+    type: 'hebrew',
+    value: 'אבגדהוזחטיכלמנסעפצקרשת',
+  },
+  {
+    type: 'greek',
+    value: 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ',
+  },
 ];
 
 

@@ -180,7 +180,9 @@
     "german": "German",
     "french": "French",
     "russian": "Russian",
-    "ukrainian": "Ukrainian"
+    "ukrainian": "Ukrainian",
+    "hebrew": "Hebrew",
+    "greek": "Greek"
   },
   "processing": {
     "affine": {
@@ -248,7 +250,19 @@
       "short_title": "Atbash",
       "directAction": "Encrypt",
       "reverseAction": "Decrypt",
-      "messageLabel": "Cryptogram"
+      "messageLabel": "Cryptogram",
+      "settings": {
+        "alphabet": "Alphabet",
+        "variant": "Variant",
+        "keep_spaces": "Keep spaces",
+        "keep_case": "Keep case",
+        "final_forms": "Final letter forms"
+      },
+      "variants": {
+        "atbash": "Atbash (א↔ת)",
+        "albam": "Albam (א↔ל)",
+        "atbah": "Atbah (א↔ט)"
+      }
     },
     "caesar": {
       "title": "Caesar cipher",
@@ -1591,7 +1605,8 @@
       "link-board": "the link board",
       "alphabet-ring": "the alphabet ring",
       "merged-ic": "the English meter",
-      "loose-letters": "the unplaced letters"
+      "loose-letters": "the unplaced letters",
+      "final-forms": "the \"Final letter forms\" checkbox"
     },
     "timeline": {
       "source": "Source",
@@ -2189,7 +2204,9 @@
         "keepSpaces": "Keep spaces: spaces ride the zigzag like letters instead of being stripped."
       },
       "atbash": {
-        "alphabet": "The alphabet selector: Atbash mirrors the chosen alphabet — the only choice the cipher offers."
+        "alphabet": "The alphabet selector: Atbash mirrors the chosen alphabet — the only choice the cipher offers.",
+        "variant": "The Hebrew variant: Atbash mirrors the alphabet, Albam swaps its two halves, Atbah pairs letters whose values add up to 10, 100 or 500.",
+        "finalForms": "Write כ מ נ פ צ in their word-final shape (ך ם ן ף ץ) at the end of a word, as printed Hebrew does."
       },
       "morse": {
         "dot": "The character playing the short signal (the dot) in the encoded output.",
